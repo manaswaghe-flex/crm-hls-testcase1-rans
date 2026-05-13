@@ -1,14 +1,271 @@
 grid_families:
   - family: 1
-    grids: []
+    label: R.1.TC1.01
+    description: HeldenMesh fixed grid methodology. Corresponds to Helden Series 03.
+    grids:
+      - id: 3a
+        name: h6c1_rans_3a_1
+        source_name: H6C1_RANS_3a
+        mesh_path: meshes/Grid_Family_1/h6c1_rans_3a/h6c1_rans_3a_1.b8.ugrid
+        node_count: 1156796
+        cell_count: 2661338
+        avg_y_plus: 2.0
+        pts_in_bl: 15
+        s_upper: 0.5
+        s_min: 0.01
+        growth_rate: 0.6
+
+      - id: 3b
+        name: h6c1_rans_3b_1
+        source_name: H6C1_RANS_3b
+        mesh_path: meshes/Grid_Family_1/h6c1_rans_3b/h6c1_rans_3b_1.b8.ugrid
+        node_count: 2563947
+        cell_count: 5730017
+        avg_y_plus: 1.5
+        pts_in_bl: 20
+        s_upper: 0.375
+        s_min: 0.0075
+        growth_rate: 0.45
+
+      - id: 3c
+        name: h6c1_rans_3c_1
+        source_name: H6C1_RANS_3c
+        mesh_path: meshes/Grid_Family_1/h6c1_rans_3c/h6c1_rans_3c_1.b8.ugrid
+        node_count: 7925531
+        cell_count: 17156244
+        avg_y_plus: 1.0
+        pts_in_bl: 30
+        s_upper: 0.25
+        s_min: 0.005
+        growth_rate: 0.3
+
+      - id: 3d
+        name: h6c1_rans_3d_1
+        source_name: H6C1_RANS_3d
+        mesh_path: meshes/Grid_Family_1/h6c1_rans_3d/h6c1_rans_3d_1.b8.ugrid
+        node_count: 18023391
+        cell_count: 38396606
+        avg_y_plus: 0.75
+        pts_in_bl: 40
+        s_upper: 0.1875
+        s_min: 0.00375
+        growth_rate: 0.225
+
+      - id: 3e
+        name: h6c1_rans_3e_1
+        source_name: H6C1_RANS_3e
+        mesh_path: meshes/Grid_Family_1/h6c1_rans_3e/h6c1_rans_3e_1.b8.ugrid
+        node_count: 57968323
+        cell_count: 121556755
+        avg_y_plus: 0.5
+        pts_in_bl: 60
+        s_upper: 0.125
+        s_min: 0.0025
+        growth_rate: 0.15
+
+      - id: 3f
+        name: h6c1_rans_3f_1
+        source_name: H6C1_RANS_3f
+        mesh_path: meshes/Grid_Family_1/h6c1_rans_3f/h6c1_rans_3f_1.b8.ugrid
+        node_count: 134413941
+        cell_count: 279592041
+        avg_y_plus: 0.375
+        pts_in_bl: 80
+        s_upper: 0.09375
+        s_min: 0.001875
+        growth_rate: 0.1125
+
+      - id: 3g
+        name: h6c1_rans_3g_1
+        source_name: H6C1_RANS_3g
+        mesh_path: meshes/Grid_Family_1/h6c1_rans_3g/h6c1_rans_3g_1.b8.ugrid
+        node_count: 451567875
+        cell_count: 933874390
+        avg_y_plus: 0.25
+        pts_in_bl: 120
+        s_upper: 0.0625
+        s_min: 0.00125
+        growth_rate: 0.075
 
   - family: 2
-    grids: []
+    label: R.1.TC1.02
+    description: HeldenMesh HeldenAdapt process. Corresponds to Helden Series 04.
+    grids:
+      - id: 4a
+        name: h6c1_rans_4a_1
+        source_name: H6C1_RANS_4a
+        mesh_path: meshes/Grid_Family_2/h6c1_rans_4a/h6c1_rans_4a_1.b8.ugrid
+        node_count: 1113311
+        cell_count: 4188184
+        target_local_y_plus: 2.0
+        length_scale: 2.0
+        s_min: 0.01
+        growth_rate: 2.0
+
+      - id: 4b
+        name: h6c1_rans_4b_1
+        source_name: H6C1_RANS_4b
+        mesh_path: meshes/Grid_Family_2/h6c1_rans_4b/h6c1_rans_4b_1.b8.ugrid
+        node_count: 1948002
+        cell_count: 7184160
+        target_local_y_plus: 1.5
+        length_scale: 1.5
+        s_min: 0.0075
+        growth_rate: 1.5
+
+      - id: 4c
+        name: h6c1_rans_4c_1
+        source_name: H6C1_RANS_4c
+        mesh_path: meshes/Grid_Family_2/h6c1_rans_4c/h6c1_rans_4c_1.b8.ugrid
+        node_count: 4605475
+        cell_count: 16534903
+        target_local_y_plus: 1.0
+        length_scale: 1.0
+        s_min: 0.005
+        growth_rate: 1.0
+
+      - id: 4d
+        name: h6c1_rans_4d_1
+        source_name: H6C1_RANS_4d
+        mesh_path: meshes/Grid_Family_2/h6c1_rans_4d/h6c1_rans_4d_1.b8.ugrid
+        node_count: 9953907
+        cell_count: 34012512
+        target_local_y_plus: 0.75
+        length_scale: 0.75
+        s_min: 0.00375
+        growth_rate: 0.75
+
+      - id: 4e
+        name: h6c1_rans_4e_1
+        source_name: H6C1_RANS_4e
+        mesh_path: meshes/Grid_Family_2/h6c1_rans_4e/h6c1_rans_4e_1.b8.ugrid
+        node_count: 30840679
+        cell_count: 101719719
+        target_local_y_plus: 0.5
+        length_scale: 0.5
+        s_min: 0.0025
+        growth_rate: 0.5
+
+      - id: 4f
+        name: h6c1_rans_4f_1
+        source_name: H6C1_RANS_4f
+        mesh_path: meshes/Grid_Family_2/h6c1_rans_4f/h6c1_rans_4f_1.b8.ugrid
+        node_count: 106917219
+        cell_count: 323271637
+        target_local_y_plus: 0.375
+        length_scale: 0.375
+        s_min: 0.001875
+        growth_rate: 0.375
+
+      - id: 4g
+        name: h6c1_rans_4g_1
+        source_name: H6C1_RANS_4g
+        mesh_path: meshes/Grid_Family_2/h6c1_rans_4g/h6c1_rans_4g_1.b8.ugrid
+        node_count: 224931952
+        cell_count: 732412476
+        target_local_y_plus: 0.25
+        length_scale: 0.25
+        s_min: 0.00125
+        growth_rate: 0.25
 
   - family: 3
-    grids: []
+    label: R.1.TC1.03
+    description: Pointwise hex-dominant grid family. Corresponds to Pointwise version HexVoxel F1.
+    grids:
+      - id: F1_A
+        name: CDS_PW_TC1_F1_Lvl-A
+        source_name: CDS_PW_TC1_F1_Lvl-A
+        mesh_path: meshes/Grid_Family_3/CDS_PW_TC1_F1_Lvl-A/CDS_PW_TC1_F1_Lvl-A.b8.ugrid
+        node_count: 15520444
+        cell_count: 25435031
+        refinement_factor: 0.75
+        target_y_plus: 1.3333333333
+
+      - id: F1_B
+        name: CDS_PW_TC1_F1_Lvl-B
+        source_name: CDS_PW_TC1_F1_Lvl-B
+        mesh_path: meshes/Grid_Family_3/CDS_PW_TC1_F1_Lvl-B/CDS_PW_TC1_F1_Lvl-B.b8.ugrid
+        node_count: 28289287
+        cell_count: 43517347
+        refinement_factor: 1.0
+        target_y_plus: 1.0
+
+      - id: F1_C
+        name: CDS_PW_TC1_F1_Lvl-C
+        source_name: CDS_PW_TC1_F1_Lvl-C
+        mesh_path: meshes/Grid_Family_3/CDS_PW_TC1_F1_Lvl-C/CDS_PW_TC1_F1_Lvl-C.b8.ugrid
+        node_count: 75726976
+        cell_count: 106410939
+        refinement_factor: 1.5
+        target_y_plus: 0.6666666667
+
+      - id: F1_D
+        name: CDS_PW_TC1_F1_Lvl-D
+        source_name: CDS_PW_TC1_F1_Lvl-D
+        mesh_path: meshes/Grid_Family_3/CDS_PW_TC1_F1_Lvl-D/CDS_PW_TC1_F1_Lvl-D.b8.ugrid
+        node_count: 180918004
+        cell_count: 237759230
+        refinement_factor: 2.0
+        target_y_plus: 0.5
+
+      - id: F1_E
+        name: CDS_PW_TC1_F1_Lvl-E
+        source_name: CDS_PW_TC1_F1_Lvl-E
+        mesh_path: meshes/Grid_Family_3/CDS_PW_TC1_F1_Lvl-E/CDS_PW_TC1_F1_Lvl-E.b8.ugrid
+        node_count: 457688006
+        cell_count: 568667444
+        refinement_factor: 3.0
+        target_y_plus: 0.3333333333
 
   - family: 4
-    grids: []
+    label: R.1.TC1.04
+    description: Pointwise hex-dominant boundary-layer grids followed by isotropic tetrahedra in off-body regions. Corresponds to Pointwise version F2 HexIsoTet.
+    grids:
+      - id: F2_A
+        name: CDS_PW_TC1_F2_Lvl-A
+        source_name: CDS_PW_TC1_F2_Lvl-A
+        mesh_path: meshes/Grid_Family_4/CDS_PW_TC1_F2_Lvl-A/CDS_PW_TC1_F2_Lvl-A.b8.ugrid
+        node_count: 13428913
+        cell_count: 27208818
+        refinement_factor: 0.75
+        target_y_plus: 1.3333333333
 
-    
+      - id: F2_B
+        name: CDS_PW_TC1_F2_Lvl-B
+        source_name: CDS_PW_TC1_F2_Lvl-B
+        mesh_path: meshes/Grid_Family_4/CDS_PW_TC1_F2_Lvl-B/CDS_PW_TC1_F2_Lvl-B.b8.ugrid
+        node_count: 24570112
+        cell_count: 46509876
+        refinement_factor: 1.0
+        target_y_plus: 1.0
+
+      - id: F2_C
+        name: CDS_PW_TC1_F2_Lvl-C
+        source_name: CDS_PW_TC1_F2_Lvl-C
+        mesh_path: meshes/Grid_Family_4/CDS_PW_TC1_F2_Lvl-C/CDS_PW_TC1_F2_Lvl-C.b8.ugrid
+        node_count: 66940962
+        cell_count: 116911995
+        refinement_factor: 1.5
+        target_y_plus: 0.6666666667
+
+      - id: F2_D
+        name: CDS_PW_TC1_F2_Lvl-D
+        source_name: CDS_PW_TC1_F2_Lvl-D
+        mesh_path: meshes/Grid_Family_4/CDS_PW_TC1_F2_Lvl-D/CDS_PW_TC1_F2_Lvl-D.b8.ugrid
+        node_count: 164250168
+        cell_count: 265665810
+        refinement_factor: 2.0
+        target_y_plus: 0.5
+
+      - id: F2_E
+        name: CDS_PW_TC1_F2_Lvl-E
+        source_name: CDS_PW_TC1_F2_Lvl-E
+        mesh_path: meshes/Grid_Family_4/CDS_PW_TC1_F2_Lvl-E/CDS_PW_TC1_F2_Lvl-E.b8.ugrid
+        node_count: 418801298
+        cell_count: 678260498
+        refinement_factor: 3.0
+        target_y_plus: 0.3333333333
+
+
+skip_rules:
+  max_nodes: 200000000

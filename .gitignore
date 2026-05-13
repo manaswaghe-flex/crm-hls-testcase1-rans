@@ -157,13 +157,51 @@ ENV/
 env.bak/
 venv.bak/
 
-# Flow360 / local auth or cahce
+# Flow360 / local auth or cahce or secrets
 .flow360/
 .flow_env/
-
+.env
+.env.*
+.envrc
+.flow360_auth.json
+*.key
+*.pem
+*.token
+credentials.json
+secrets.json
 # Spyder project settings
 .spyderproject
 .spyproject
+
+# CFD meshes and large local simulation files
+meshes/
+*.ugrid
+*.b8.ugrid
+*.lb8.ugrid
+*.cgns
+*.h5
+*.hdf5
+*.plt
+*.szplt
+*.vtk
+*.vtu
+*.pvtu
+*.tec
+*.case
+
+# Flow360 / solver generated outputs
+outputs/
+logs/
+*.log
+*.out
+*.err
+*restart*
+*solution*
+*volume_solution*
+*surface_solution*
+
+# Generated processed data
+data/processed/*.csv
 
 # Rope project settings
 .ropeproject

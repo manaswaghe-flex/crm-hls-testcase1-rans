@@ -1,0 +1,60 @@
+study_name: crm_hls_testcase1_rans
+case_name: CRM-HLS Test Case 1
+description: Simplified High-Lift Common Research Model, HLPW6 Test Case 1
+
+units:
+  geometry_length: inch
+  reference_length: inch
+  reference_area: inch^2
+  pressure: psi
+  temperature: rankine
+
+flow_conditions:
+  mach: 0.20
+  reynolds_number_chord: 3.55e6
+  reference_static_temperature_rankine: 518.67
+  reference_static_pressure_psi: 14.696
+
+angles_of_attack_deg:
+  - 10
+  - 15
+  - 20
+  - 25
+  - 30
+  - 35
+
+reference_geometry:
+  mean_aerodynamic_chord_in: 30.0
+  reference_semispan_in: 72.0
+  reference_area_in2: 2160.0
+  moment_reference_center_in:
+    x: 34.8082
+    y: 0.0
+    z: 0.0
+
+geometry:
+  full_scale_units: inch
+  leading_edge_deflection_deg: 30.0
+  trailing_edge_deflection_deg: 37.0
+
+boundary_conditions:
+  free_air: true
+  symmetry_plane:
+    enabled: true
+    location: y = 0.0 inch
+
+skip_rules:
+  max_nodes: 200000000
+
+outputs:
+  surface_fields:
+    - Cp
+    - Cf
+    - yPlus
+    - CfVec
+  force_coefficients:
+    - CL
+    - CD
+    - CMx
+    - CMy
+    - CMz
