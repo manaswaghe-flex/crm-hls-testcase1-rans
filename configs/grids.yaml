@@ -268,4 +268,4 @@ grid_families:
 
 
 skip_rules:
-  max_nodes: 200000000
+  max_nodes: 500000000

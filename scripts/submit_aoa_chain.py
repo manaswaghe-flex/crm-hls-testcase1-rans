@@ -70,6 +70,12 @@ def main() -> None:
     parser.add_argument("--volume-mesh-id")
     parser.add_argument("--submit", action="store_true")
     parser.add_argument("--no-wait", action="store_true", help="Submit only the first case without waiting/forking. Mostly for debugging",)
+    parser.add_argument(
+        "--max-steps",
+        type=int,
+        default=2000,
+        help="Maximum steady solver steps. Default: 2000",
+    )
 
     args = parser.parse_args()
 
@@ -114,7 +120,11 @@ def main() -> None:
 
         print("building Simulation Params...")
         params = build_params(
-            aoa, volume_mesh, int(row["family"])
+            float(row["aoa_deg"]),
+            volume_mesh,
+            int(row["family"]),
+            convergence_limiting_factor=args.convergence_limiting_factor,
+            max_steps=args.max_steps,
         )
 
         print("Submitting case...")

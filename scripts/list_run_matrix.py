@@ -21,7 +21,7 @@ def make_case_name(family: int, grid_id: str, aoa: float) -> str:
 
 def main() -> None:
     grids_path = ROOT / "configs" / "grids.yaml"
-    testcase_path = ROOT / "configs" / "testcase1.yam)l"
+    testcase_path = ROOT / "configs" / "testcase1.yaml"
     aoa_path = ROOT / "configs" / "aoa_sweep.yaml"
 
 

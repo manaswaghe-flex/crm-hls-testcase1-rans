@@ -81,3 +81,4 @@ wcmatch==10.1
 wcwidth==0.7.0
 wheel==0.47.0
 zstandard==0.21.0
+pyvista

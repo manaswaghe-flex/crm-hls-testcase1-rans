@@ -44,8 +44,8 @@ boundary_conditions:
     location: y = 0.0 inch
 
 skip_rules:
-  max_nodes: 200000000
-
+  max_nodes: 500000000
+  
 outputs:
   surface_fields:
     - Cp

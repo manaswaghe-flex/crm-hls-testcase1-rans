@@ -55,7 +55,7 @@ def filter_cases(rows, family=None, grid_id=None, aoa=None, limit=None):
     
     return filtered
 
-def build_params(aoa_deg: float, volume_mesh, family: int):
+def build_params(aoa_deg: float, volume_mesh, family: int, convergence_limiting_factor: float = 0.25, max_steps: int = 2000):
     reynolds_chord = 3.55e6
     mac_in = 30.0
     reynolds_per_inch = reynolds_chord / mac_in
@@ -102,7 +102,15 @@ def build_params(aoa_deg: float, volume_mesh, family: int):
                 fl.Freestream(surfaces=freestream_surfaces),
                 fl.SymmetryPlane(surfaces=symmetry_surfaces),
             ],
-            time_stepping=fl.Steady(max_steps=2000),
+            time_stepping=fl.Steady(
+                max_steps=max_steps,
+                CFL=fl.AdaptiveCFL(
+                    min=0.1,
+                    max=10000.0,
+                    max_relative_change=1.0,
+                    convergence_limiting_factor=convergence_limiting_factor
+                    )
+                    ),
             outputs=[
                 fl.SurfaceOutput(
                     surfaces=output_surfaces,
@@ -120,6 +128,13 @@ def main() -> None:
     parser.add_argument("--limit", type=int)
     parser.add_argument("--submit", action="store_true")
     parser.add_argument("--volume-mesh-id")
+    parser.add_argument(
+        "--convergence-limiting-factor",
+        type=float,
+        default=0.25,
+        help="Adaptive CFL convergence limiting factor. Default: 0.25",
+    )
+    parser.add_argument("--max_steps", type=int, default=2000, help="Maximum steady solver steps. Default is 2000")
     args = parser.parse_args()
 
     rows = load_run_matrix()
@@ -170,7 +185,12 @@ def main() -> None:
             volume_mesh.wait()
 
         print("Building simulation params...")
-        params = build_params(float(row["aoa_deg"]), volume_mesh, int(row["family"]))
+        params = build_params(
+            float(row["aoa_deg"]),
+            volume_mesh, int(row["family"]),
+            convergence_limiting_factor=args.convergence_limiting_factor,
+            max_steps=args.max_steps,
+            )
 
         print("Loading project from uploaded volume mesh...")
         project = fl.Project.from_cloud(volume_mesh.project_id)
