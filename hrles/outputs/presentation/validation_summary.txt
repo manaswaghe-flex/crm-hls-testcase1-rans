@@ -1,0 +1,18 @@
+CRM-HLS HRLES force/residual presentation validation
+presentation: /home/manaswaghe/VScode/tc1-hrles-hybridrans/outputs/presentation/CRM_HLS_HRLES_force_and_residual_histories.pptx
+slides=16
+plot_pictures=12
+shape_bounds=PASS
+libreoffice_pdf_render=PASS
+pdf_pages=16
+visual_review=PASS
+
+Slide order:
+01 title
+02 force-history interpretation
+03-08 force histories: AoA 10, 15, 20, 25, 30, 35
+09 residual-history interpretation
+10-15 residual histories: AoA 10, 15, 20, 25, 30, 35
+16 coverage and provenance
+
+All source figures and CSVs remain unchanged.

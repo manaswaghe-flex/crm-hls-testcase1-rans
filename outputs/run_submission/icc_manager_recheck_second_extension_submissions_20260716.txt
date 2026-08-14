@@ -1,0 +1,135 @@
+ICC manager-recheck second-extension submission summary
+Generated: 2026-07-16T10:25:48-04:00
+
+Plan: /home/manaswaghe/VScode/crm-hls-testcase1-rans/outputs/run_submission/icc_manager_recheck_second_extension_plan_20260716.csv
+Active registry: /home/manaswaghe/VScode/crm-hls-testcase1-rans/data/processed/case_registry.csv
+Consolidated manifest: /home/manaswaghe/VScode/crm-hls-testcase1-rans/outputs/run_submission/icc_manager_recheck_second_extension_submissions_20260716.csv
+
+Submission result:
+- Planned: 76
+- Submitted: 76
+- Skipped existing children: 0
+- Submission or registry-write failures: 0
+- Initial Flow360 response status: pending
+
+Per-family submitted counts:
+- Family 1: 24
+- Family 2: 26
+- Family 3: 14
+- Family 4: 12
+
+Extension allocation:
+- +10,000 pseudo steps (children ending _icc20k): 57
+- +20,000 pseudo steps (children ending _icc30k): 19
+- Total additional pseudo-step budget: 950,000
+- Convergence limiting factor: 0.5 for every child
+
+Validation:
+- PASS: all_76_plan_rows_submitted
+- PASS: all_child_ids_present
+- PASS: child_names_unique
+- PASS: child_ids_unique
+- PASS: family_matches_plan
+- PASS: grid_matches_plan
+- PASS: aoa_matches_plan
+- PASS: parent_name_matches_plan
+- PASS: parent_id_matches_plan
+- PASS: run_steps_match_plan
+- PASS: clf_matches_plan
+- PASS: mesh_path_matches_plan
+- PASS: volume_mesh_id_matches_plan
+- PASS: project_id_matches_plan
+- PASS: registry_has_exactly_76_rows
+- PASS: registry_has_all_child_ids
+- PASS: registry_ids_match_submission
+- PASS: registry_parent_ids_match_submission
+- PASS: registry_family_matches
+- PASS: registry_grid_matches
+- PASS: registry_aoa_matches
+- PASS: registry_project_matches
+- PASS: registry_mesh_matches
+
+Per-family checkpoint CSVs:
+- /home/manaswaghe/VScode/crm-hls-testcase1-rans/outputs/run_submission/icc_manager_recheck_second_extension_submission_family1.csv
+- /home/manaswaghe/VScode/crm-hls-testcase1-rans/outputs/run_submission/icc_manager_recheck_second_extension_submission_family2.csv
+- /home/manaswaghe/VScode/crm-hls-testcase1-rans/outputs/run_submission/icc_manager_recheck_second_extension_submission_family3.csv
+- /home/manaswaghe/VScode/crm-hls-testcase1-rans/outputs/run_submission/icc_manager_recheck_second_extension_submission_family4.csv
+
+Submitted cases:
+family,grid_id,aoa_deg,additional_pseudo_steps,child_case_name,child_case_id,status
+1,3a,15,10000,tc1_f1_3a_aoa15_icc20k,case-8d83e3ba-5785-4742-8564-b4ec37d99a3d,submitted
+1,3a,20,10000,tc1_f1_3a_aoa20_icc20k,case-bb2e3507-69cb-405a-bdd2-eb80856a744e,submitted
+1,3a,25,10000,tc1_f1_3a_aoa25_icc20k,case-ac6826ed-af6b-409c-96b1-9fd88c8298c9,submitted
+1,3a,30,10000,tc1_f1_3a_aoa30_icc20k,case-91556928-f239-4845-a59f-796d94e5312d,submitted
+1,3a,35,10000,tc1_f1_3a_aoa35_icc20k,case-9c007d5c-78ec-46e2-b229-41d8e8cba6f6,submitted
+1,3b,10,10000,tc1_f1_3b_aoa10_icc20k,case-e7896255-4451-4b8a-a74e-758b674d9486,submitted
+1,3b,15,10000,tc1_f1_3b_aoa15_icc20k,case-8ccef5cf-2021-40d2-8b58-8b63e7c73948,submitted
+1,3b,20,10000,tc1_f1_3b_aoa20_icc20k,case-86d36842-0b11-45b1-bc45-f3fa97779a76,submitted
+1,3b,25,10000,tc1_f1_3b_aoa25_icc20k,case-8ac5847a-b3ca-431f-9f30-f0bf836247af,submitted
+1,3b,30,20000,tc1_f1_3b_aoa30_icc30k,case-e679981a-12ef-4f3a-b740-b3c146691791,submitted
+1,3b,35,10000,tc1_f1_3b_aoa35_icc20k,case-04424b45-26c9-4654-ab93-b6f5532dab32,submitted
+1,3c,10,10000,tc1_f1_3c_aoa10_icc20k,case-05d68059-f452-4deb-982c-a2d5039ea6f8,submitted
+1,3c,15,10000,tc1_f1_3c_aoa15_icc20k,case-d309e3a8-6326-4f14-95e2-76aefef62dab,submitted
+1,3c,20,20000,tc1_f1_3c_aoa20_icc30k,case-2e29ceca-b0d4-45cd-b3a8-d1c740562eb9,submitted
+1,3c,25,10000,tc1_f1_3c_aoa25_icc20k,case-eeaea3a1-58a0-4ec1-bbee-c310a16a7676,submitted
+1,3c,30,10000,tc1_f1_3c_aoa30_icc20k,case-748293a8-6c9f-497d-b2ae-0243953e4dd5,submitted
+1,3c,35,10000,tc1_f1_3c_aoa35_icc20k,case-6074c930-4724-4128-ab2f-9b9c02813ebb,submitted
+1,3d,10,10000,tc1_f1_3d_aoa10_icc20k,case-4fe65085-145f-4a08-9a32-d37331130efa,submitted
+1,3d,20,10000,tc1_f1_3d_aoa20_icc20k,case-bf7dce83-7113-4661-9b48-003dd8267c31,submitted
+1,3d,25,10000,tc1_f1_3d_aoa25_icc20k,case-19f11b3f-d45d-4f10-a174-7e89cf04d9f1,submitted
+1,3d,30,10000,tc1_f1_3d_aoa30_icc20k,case-f2e23c02-cc86-4b01-a887-6b5b0cf13729,submitted
+1,3d,35,20000,tc1_f1_3d_aoa35_icc30k,case-072adcbb-9c4b-4eb0-9d2f-79c3559d9c8f,submitted
+1,3e,10,10000,tc1_f1_3e_aoa10_icc20k,case-2bef6354-bf30-482b-b528-7941ad45004d,submitted
+1,3e,30,10000,tc1_f1_3e_aoa30_icc20k,case-e9d750ac-f151-4b2f-be9d-4b7ff31f2094,submitted
+2,4a,15,20000,tc1_f2_4a_aoa15_icc30k,case-cf94ad88-2d75-448b-9ebb-a1a695149da6,submitted
+2,4a,20,20000,tc1_f2_4a_aoa20_icc30k,case-54ec714c-3e59-4674-99a0-5bf2ae9e3aaa,submitted
+2,4a,25,20000,tc1_f2_4a_aoa25_icc30k,case-d5a9165d-e660-44e0-b0cf-1b0206b38fd1,submitted
+2,4a,30,10000,tc1_f2_4a_aoa30_icc20k,case-70fc6dcf-b7d0-4ad0-a572-050101a85f1a,submitted
+2,4b,15,10000,tc1_f2_4b_aoa15_icc20k,case-d67e742b-d802-49d1-a9b8-3eb022cc43fa,submitted
+2,4b,20,10000,tc1_f2_4b_aoa20_icc20k,case-3f9f6d3b-df4b-4808-99d6-e48e16a52f8d,submitted
+2,4b,25,20000,tc1_f2_4b_aoa25_icc30k,case-1bd15caf-ba48-4565-b3ca-46b169d25cc8,submitted
+2,4b,30,10000,tc1_f2_4b_aoa30_icc20k,case-060d1a85-3c1c-4743-9bc3-95e1a46f8535,submitted
+2,4b,35,10000,tc1_f2_4b_aoa35_icc20k,case-2606877b-50fb-4cd7-adb2-b3e9b6ecac5e,submitted
+2,4c,15,10000,tc1_f2_4c_aoa15_icc20k,case-f6abaa23-faa8-4839-8851-26695a161772,submitted
+2,4c,20,20000,tc1_f2_4c_aoa20_icc30k,case-d8348e9e-3fef-4a3e-aea1-ff800a51a230,submitted
+2,4c,25,20000,tc1_f2_4c_aoa25_icc30k,case-aa7e41c9-929b-4c88-a857-71b9fba7209c,submitted
+2,4c,30,20000,tc1_f2_4c_aoa30_icc30k,case-4312906f-dbae-4ca7-ad8f-6f985ca20c0a,submitted
+2,4c,35,10000,tc1_f2_4c_aoa35_icc20k,case-790463f8-8dfb-48f3-a546-9d1a577e4f31,submitted
+2,4d,10,10000,tc1_f2_4d_aoa10_icc20k,case-dd770a06-afb6-43cf-8ccb-5c84eaf4716e,submitted
+2,4d,15,10000,tc1_f2_4d_aoa15_icc20k,case-8fa0eb5e-7db4-48f3-8b8a-7508264254d6,submitted
+2,4d,20,20000,tc1_f2_4d_aoa20_icc30k,case-e31321b7-b618-4470-a47d-0e8bbea8a521,submitted
+2,4d,25,20000,tc1_f2_4d_aoa25_icc30k,case-e168bc0a-e9be-4c71-bb09-187a14c31c40,submitted
+2,4d,30,20000,tc1_f2_4d_aoa30_icc30k,case-4b0fd98e-327f-446b-a541-8cec46d4c6c2,submitted
+2,4d,35,10000,tc1_f2_4d_aoa35_icc20k,case-8c0b23f0-fa47-40fa-b460-36e9869ce348,submitted
+2,4e,10,10000,tc1_f2_4e_aoa10_icc20k,case-f89ce023-a7a0-420d-ac1f-67362fd62f75,submitted
+2,4e,15,10000,tc1_f2_4e_aoa15_icc20k,case-10fbde54-3913-4de7-ac70-ef98fb8296f4,submitted
+2,4e,20,10000,tc1_f2_4e_aoa20_icc20k,case-23139408-77c1-4097-8c1f-1938035971f5,submitted
+2,4e,25,20000,tc1_f2_4e_aoa25_icc30k,case-d757fac8-a622-43a1-8dac-d9eba96cd800,submitted
+2,4e,30,20000,tc1_f2_4e_aoa30_icc30k,case-d31989e1-bda0-4537-b1c4-1bbb31bc9d8c,submitted
+2,4e,35,10000,tc1_f2_4e_aoa35_icc20k,case-6d35d054-92af-494d-af91-448365fc9543,submitted
+3,F1_A,10,10000,tc1_f3_F1_A_aoa10_icc20k,case-05a13131-cabf-4c5d-9b17-ae92b9fa526a,submitted
+3,F1_A,15,10000,tc1_f3_F1_A_aoa15_icc20k,case-8e018497-3802-4c86-b323-3c9f341d517e,submitted
+3,F1_A,20,10000,tc1_f3_F1_A_aoa20_icc20k,case-1d8450c4-5f00-47b7-9141-b8c0cddf89fe,submitted
+3,F1_A,25,20000,tc1_f3_F1_A_aoa25_icc30k,case-e8be2340-ee0e-413f-80d0-bc7a61f3af44,submitted
+3,F1_A,30,10000,tc1_f3_F1_A_aoa30_icc20k,case-cfdc4fc7-bea9-475a-9385-69a509606969,submitted
+3,F1_A,35,10000,tc1_f3_F1_A_aoa35_icc20k,case-00e8aedb-6a5f-4f88-a070-30997cfa6dca,submitted
+3,F1_B,10,10000,tc1_f3_F1_B_aoa10_clf05_icc20k,case-7ce3fd1f-ae41-45cd-a38d-c0ff8e53a41f,submitted
+3,F1_B,15,10000,tc1_f3_F1_B_aoa15_icc20k,case-422a698c-7b0d-4a08-9c55-019aa8afe5dc,submitted
+3,F1_B,20,10000,tc1_f3_F1_B_aoa20_icc20k,case-e3eb9671-1e70-41c4-8247-4066fde4aed8,submitted
+3,F1_B,25,20000,tc1_f3_F1_B_aoa25_clf05_10k_icc30k,case-66eaf8fc-3783-4f7a-917e-c468eefc8d33,submitted
+3,F1_B,30,10000,tc1_f3_F1_B_aoa30_clf05_10k_icc20k,case-45631f9e-808b-4ee9-9b6e-88e1eedfe708,submitted
+3,F1_B,35,10000,tc1_f3_F1_B_aoa35_clf05_15k_from10k_icc20k,case-a8e70872-1b13-43b0-9a79-9bea8426ed9a,submitted
+3,F1_C,20,10000,tc1_f3_F1_C_aoa20_icc20k,case-2d458cf8-dccb-40a3-8e05-d5d51bfaf8a5,submitted
+3,F1_C,25,20000,tc1_f3_F1_C_aoa25_clf05_10k_icc30k,case-72041d4c-ddf3-4783-8d61-30bc95c2450c,submitted
+4,F2_A,10,10000,tc1_f4_F2_A_aoa10_icc20k,case-41260c58-176f-481e-940a-a7bfb9872f8d,submitted
+4,F2_A,15,10000,tc1_f4_F2_A_aoa15_icc20k,case-1dbc2907-153e-431a-9316-00e093a99ad6,submitted
+4,F2_A,20,10000,tc1_f4_F2_A_aoa20_icc20k,case-6331418b-0d8d-4d55-baf3-6303505b3773,submitted
+4,F2_A,30,10000,tc1_f4_F2_A_aoa30_icc20k,case-12cc004f-f3eb-47ef-88b4-6fb78816faf6,submitted
+4,F2_A,35,10000,tc1_f4_F2_A_aoa35_icc20k,case-5b043274-bce4-4ee6-858b-58b471605d3f,submitted
+4,F2_B,10,10000,tc1_f4_F2_B_aoa10_clf05_icc20k,case-7d87ca2a-b372-40ce-8c7f-49373d986e72,submitted
+4,F2_B,15,10000,tc1_f4_F2_B_aoa15_icc20k,case-d405dc5f-671b-427a-ac5f-1b361059c23f,submitted
+4,F2_B,20,10000,tc1_f4_F2_B_aoa20_icc20k,case-51e3f0a4-f2f0-43ea-8f7d-3c27d03f9c85,submitted
+4,F2_B,25,10000,tc1_f4_F2_B_aoa25_10k_icc20k,case-8f5849b4-a655-45fb-b7e1-b9bf98d19048,submitted
+4,F2_B,30,20000,tc1_f4_F2_B_aoa30_clf05_10k_icc30k,case-4760028c-8881-4a4f-ae72-918599824a70,submitted
+4,F2_B,35,10000,tc1_f4_F2_B_aoa35_clf05_10k_icc20k,case-31ee43af-df85-44ea-bdc3-9404d76b6ea6,submitted
+4,F2_C,35,10000,tc1_f4_F2_C_aoa35_10k_icc20k,case-52195d47-aaf0-45ba-8323-dd609e4f92be,submitted

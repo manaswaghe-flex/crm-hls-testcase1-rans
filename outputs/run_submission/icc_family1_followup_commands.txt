@@ -1,0 +1,17 @@
+# Family 1 ICC continuation follow-up commands
+# Run from /home/manaswaghe/VScode/crm-hls-testcase1-rans.
+# These commands were documented after submission; they were not used to pull results in this run.
+
+# 1. Check exactly the 35 submitted child IDs listed in the canonical submission CSV.
+.flow_env/bin/python scripts/operations/check_case_status.py $(awk -F, 'NR > 1 {printf "--case-id %s ", $8}' outputs/run_submission/icc_failed_case_batch_submission_family1.csv)
+
+# 2. After all 35 cases complete, pull force and nonlinear-residual histories and make individual plots.
+# Expected CSV paths for every child are already recorded in the canonical submission CSV.
+.flow_env/bin/python scripts/plotting_analysis/plot_convergence_histories.py --family 1 --case-name-contains _icc10k --plot-forces --plot-residuals --individual
+
+# 3. Refresh the plan-aware best-available values table.
+# Completed extension CSVs are selected when present; retained/pass cases keep their prior best values.
+.flow_env/bin/python scripts/plotting_analysis/audit_hlpw6_icc_gcc.py --continuation-plan outputs/run_submission/icc_failed_case_continuation_plan.csv --best-values-output outputs/run_submission/icc_post_extension_best_available_values.csv --values-only
+
+# 4. After reviewing the refreshed values, regenerate the full ICC/GCC audit if desired.
+.flow_env/bin/python scripts/plotting_analysis/audit_hlpw6_icc_gcc.py --continuation-plan outputs/run_submission/icc_failed_case_continuation_plan.csv --best-values-output outputs/run_submission/icc_post_extension_best_available_values.csv

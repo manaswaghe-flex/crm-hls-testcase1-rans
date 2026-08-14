@@ -1,0 +1,8 @@
+{
+  "cmy_normalization_factor": 2.4,
+  "cmy_normalization_source_length_in": 72.0,
+  "cmy_normalization_status": "corrected",
+  "cmy_normalization_target_length_in": 30.0,
+  "selection_lock": "outputs/submission_validation/final_submission_case_selection.csv",
+  "source_file": "outputs/submission_validation/06_submission_files/relocked_staging/004_FlexCompute_Flow360/004_TC1_R_01/FM.dat"
+}

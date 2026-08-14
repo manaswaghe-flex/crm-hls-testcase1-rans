@@ -1,0 +1,19 @@
+aoa_deg,coefficient,transient_cutoff_CT,stationarity_status,final_two_mean_change_pct,final_three_mean_spread_pct,final_three_RMS_cv_pct,notes
+10,CL,5.75,MARGINALLY_STATIONARY,0.02206277871991645,0.17104942286608674,31.5604204283289,STATIONARY: final-three 1-CT block mean spread <=1% and RMS CV <=20%; MARGINAL: <=2% and <=40%. Diagnostic classification only.
+10,CD,5.75,STATIONARY,0.25354421295463625,0.4591228542781471,18.502826154201713,STATIONARY: final-three 1-CT block mean spread <=1% and RMS CV <=20%; MARGINAL: <=2% and <=40%. Diagnostic classification only.
+10,CMy_corrected,5.75,STATIONARY,0.3374267800142009,0.7710755949793967,15.875300568888031,STATIONARY: final-three 1-CT block mean spread <=1% and RMS CV <=20%; MARGINAL: <=2% and <=40%. Diagnostic classification only.
+15,CL,4.375,STATIONARY,0.06543067218557953,0.4117498387892481,9.46199798710043,STATIONARY: final-three 1-CT block mean spread <=1% and RMS CV <=20%; MARGINAL: <=2% and <=40%. Diagnostic classification only.
+15,CD,4.375,STATIONARY,0.10304963311774332,0.844972150164298,15.442049881050082,STATIONARY: final-three 1-CT block mean spread <=1% and RMS CV <=20%; MARGINAL: <=2% and <=40%. Diagnostic classification only.
+15,CMy_corrected,4.375,MARGINALLY_STATIONARY,0.16607620241734972,1.5609496566487322,8.893501373399891,STATIONARY: final-three 1-CT block mean spread <=1% and RMS CV <=20%; MARGINAL: <=2% and <=40%. Diagnostic classification only.
+20,CL,14.5,DRIFTING,0.025882226697131437,0.146191561001822,54.935887383407376,STATIONARY: final-three 1-CT block mean spread <=1% and RMS CV <=20%; MARGINAL: <=2% and <=40%. Diagnostic classification only.
+20,CD,14.5,DRIFTING,0.16340753600869287,0.37664215764634734,46.328417554631514,STATIONARY: final-three 1-CT block mean spread <=1% and RMS CV <=20%; MARGINAL: <=2% and <=40%. Diagnostic classification only.
+20,CMy_corrected,14.5,DRIFTING,0.7597122040224564,2.0243577782594033,52.47200997941525,STATIONARY: final-three 1-CT block mean spread <=1% and RMS CV <=20%; MARGINAL: <=2% and <=40%. Diagnostic classification only.
+25,CL,14.5,STATIONARY,0.07200234193050148,0.22304148812334967,12.3200195496186,STATIONARY: final-three 1-CT block mean spread <=1% and RMS CV <=20%; MARGINAL: <=2% and <=40%. Diagnostic classification only.
+25,CD,14.5,STATIONARY,0.10921015412095013,0.6471899467015857,6.4031276301252396,STATIONARY: final-three 1-CT block mean spread <=1% and RMS CV <=20%; MARGINAL: <=2% and <=40%. Diagnostic classification only.
+25,CMy_corrected,14.5,DRIFTING,2.255583757300898,6.260529389655574,14.730609343693812,STATIONARY: final-three 1-CT block mean spread <=1% and RMS CV <=20%; MARGINAL: <=2% and <=40%. Diagnostic classification only.
+30,CL,14.5,DRIFTING,0.08301683578360516,0.1662134098153175,57.86165858928843,STATIONARY: final-three 1-CT block mean spread <=1% and RMS CV <=20%; MARGINAL: <=2% and <=40%. Diagnostic classification only.
+30,CD,14.5,DRIFTING,0.4259458425623244,0.4765970109094922,48.259244540900646,STATIONARY: final-three 1-CT block mean spread <=1% and RMS CV <=20%; MARGINAL: <=2% and <=40%. Diagnostic classification only.
+30,CMy_corrected,14.5,DRIFTING,0.3389812024198985,4.712051285257092,32.75983600650736,STATIONARY: final-three 1-CT block mean spread <=1% and RMS CV <=20%; MARGINAL: <=2% and <=40%. Diagnostic classification only.
+35,CL,28.25,DRIFTING,0.6176739445258856,1.5578794489732266,49.66444148698709,STATIONARY: final-three 1-CT block mean spread <=1% and RMS CV <=20%; MARGINAL: <=2% and <=40%. Diagnostic classification only.
+35,CD,28.25,DRIFTING,0.21324945216740504,2.8117273527886004,18.184723469621595,STATIONARY: final-three 1-CT block mean spread <=1% and RMS CV <=20%; MARGINAL: <=2% and <=40%. Diagnostic classification only.
+35,CMy_corrected,28.25,DRIFTING,2.6013136189732022,15.57543110992207,27.33885231608495,STATIONARY: final-three 1-CT block mean spread <=1% and RMS CV <=20%; MARGINAL: <=2% and <=40%. Diagnostic classification only.

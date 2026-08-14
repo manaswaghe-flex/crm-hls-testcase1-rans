@@ -1,0 +1,38 @@
+AoA 15 Pointwise D-grid volume-output forks
+Generated: 2026-08-13
+
+Purpose
+-------
+Produce final-state ParaView volume data for matched F1_D/F2_D Mach and mesh
+slices analogous to slides 9-11 of the HeldenMesh HLPW6 RANS presentation.
+
+Family 3 / F1_D (Series 3 D)
+--------------------------------
+Parent: tc1_f3_F1_D_aoa15_icc10k
+Parent case ID: case-05618ce9-f197-4b25-b894-6829fbd909fe
+Child: tc1_f3_F1_D_aoa15_volume1step
+Child case ID: case-2a047c47-a1a9-4e8f-a6cb-ef585e936f48
+Project ID: prj-396f5817-ffb0-496b-8917-8153cc2d0ed5
+Volume mesh ID: vm-93a50315-b9ea-4e9f-afea-07598b831059
+
+Family 4 / F2_D (Series 4 D)
+--------------------------------
+Parent: tc1_f4_F2_D_aoa15_icc10k
+Parent case ID: case-34974f3f-cf10-45a2-92cd-312ae202d363
+Child: tc1_f4_F2_D_aoa15_volume1step
+Child case ID: case-705384d3-fa11-41a8-b033-c3c493acc8d4
+Project ID: prj-a3de8137-f23c-4278-bb31-92af637a1d49
+Volume mesh ID: vm-a0346758-ffe1-443e-8d9c-01af62f2a170
+
+Common child settings
+---------------------
+Additional pseudo steps: 1
+Convergence limiting factor: 0.5 (preserved from parent)
+Surface output: preserved from parent, final step, ParaView
+Volume output: explicit VolumeOutput named volume_outputs
+Volume fields: Mach
+Volume format: ParaView
+Volume frequency: -1 (final step)
+
+The original parent cases were not modified. Both child IDs were appended to
+data/processed/case_registry.csv at submission time.

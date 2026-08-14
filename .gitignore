@@ -1,47 +1,42 @@
-# Python caches / build artifacts
+# Python caches and build products
 __pycache__/
 *.py[cod]
-*$py.class
 *.so
-build/
-dist/
-*.egg-info/
-.eggs/
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
-.ipynb_checkpoints/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
 
-# Virtual environments / local env
+# Local environments and credentials
 .flow_env/
 .venv/
 venv/
-env/
-ENV/
-.pixi/
-.pdm-python
-.pdm-build/
-
-# Secrets / auth
 .env
 .env.*
 .envrc
 .flow360/
 .flow360_auth.json
+credentials.json
+secrets.json
 *.key
 *.pem
 *.token
-credentials.json
-secrets.json
 
-# Logs / local temporary files
+# Editor, OS, and local cleanup state
+.DS_Store
+.idea/
+.vscode/
+.local/
 *.log
 *.out
 *.err
-.DS_Store
-tempCodeRunnerFile.py
+*.tmp
 
-# Meshes and heavy simulation files
+# Meshes and raw solver products
 meshes/
 *.ugrid
 *.b8.ugrid
@@ -51,46 +46,37 @@ meshes/
 *.hdf5
 *.plt
 *.szplt
-*.tec
-*.case
 *.foam
-*restart*
-*solution*
-*volume_solution*
-*surface_solution*
-
-# Raw/extracted Flow360 surface/VTK outputs - keep local or Google Drive only
-outputs/surface_outputs/
-outputs/surface_results/
 *.pvtu
 *.vtu
 *.vtk
 *.vtp
 *.tar.gz
+*restart*
+*solution*
 
-# Keep useful generated outputs
-!outputs/
-!outputs/convergence/
-!outputs/convergence/**
-!outputs/lift_coefficients/
-!outputs/lift_coefficients/**
-!outputs/skin_friction/
-!outputs/skin_friction/**
-!outputs/**/*.png
-!outputs/**/*.jpg
-!outputs/**/*.jpeg
-!outputs/**/*.pdf
-!outputs/**/*.svg
-!outputs/**/*.csv
+# Cloud-derived caches. Curated images and CSV histories are tracked elsewhere.
+outputs/surface_outputs/
+outputs/surface_results/
+outputs/volume_outputs/
 
-# Keep processed registry/data CSVs
-!data/
-!data/processed/
-!data/processed/**
-!*.pptx
-!*.pdf
+# Regenerable broad plot trees are intentionally excluded.
+outputs/convergence/combined/
+outputs/convergence/grid_c/
+outputs/convergence/individual/
+outputs/repo_cleanup/
+outputs/reference_correction/
 
-# Large Flow360 surface archives - keep local / Google Drive only
-outputs/surface_outputs/raw/**/surfaces.tar.gz
-outputs/surface_results/**/surfaces.tar.gz
-*.tar.gz
+# Presentation builders use these as temporary render/copy directories. The
+# final PPTX/PDF, source figures, manifests, and validation notes are tracked.
+outputs/submission_validation/presentation/assets/
+outputs/submission_validation/presentation/rendered_slides/
+outputs/submission_validation/presentation/*_assets.zip
+
+# Most ICC output is regenerated. Keep the two reviewed inputs used by the
+# current selection/relock workflow under version control.
+outputs/convergence/icc/*
+!outputs/convergence/icc/manager_recheck_all_cases_20260724/
+!outputs/convergence/icc/manager_recheck_all_cases_20260724/**
+!outputs/convergence/icc/pointwise_abc_four_case_extension_recheck_20260806/
+!outputs/convergence/icc/pointwise_abc_four_case_extension_recheck_20260806/**

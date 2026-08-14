@@ -1,0 +1,3 @@
+parent_case_name,parent_case_id,child_case_name,child_case_id,family,grid_id,aoa_deg,target_pseudo_steps,convergence_limiting_factor,status,message
+tc1_f1_3f_aoa35,case-eed6c6c8-ce1b-426a-821a-9c9bd94f72ab,tc1_f1_3f_aoa35_10k,case-ad220e1a-b49d-48c6-afcc-4bc07a97c62f,1,3f,35,10000,0.5,submitted,Submitted forked continuation from tc1_f1_3f_aoa35 to total max_steps target 10000.
+tc1_f2_4f_aoa35,case-5f11f29d-079d-482b-b941-2a9247e4526b,tc1_f2_4f_aoa35_10k,case-f03f592b-a0c5-421b-a5a4-ba81c1a1d2aa,2,4f,35,10000,0.5,submitted,Submitted forked continuation from tc1_f2_4f_aoa35 to total max_steps target 10000.

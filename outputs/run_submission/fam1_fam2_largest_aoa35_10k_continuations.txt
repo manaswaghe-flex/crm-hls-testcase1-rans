@@ -1,0 +1,19 @@
+Family 1 / Family 2 largest-mesh AoA 35 10k continuation submission log
+
+target_pseudo_steps: 10000
+convergence_limiting_factor: 0.5
+continuation_mode: fork_from parent solution, total max_steps target
+
+Commands used:
+- source .flow_env/bin/activate
+- python scripts/operations/submit_fork_from_case.py --case-name tc1_f1_3f_aoa35_10k --family 1 --grid-id 3f --aoa 35 --mesh-path meshes/Grid_Family_1/h6c1_rans_3f/h6c1_rans_3f_1.b8.ugrid --volume-mesh-id vm-29a5da39-b54b-400b-b890-f0fb5e66627c --project-id prj-2e547046-7bc3-42a0-8260-567e77bdcc27 --parent-case-id case-eed6c6c8-ce1b-426a-821a-9c9bd94f72ab --convergence-limiting-factor 0.5 --max-steps 10000 --submit
+- python scripts/operations/submit_fork_from_case.py --case-name tc1_f2_4f_aoa35_10k --family 2 --grid-id 4f --aoa 35 --mesh-path meshes/Grid_Family_2/h6c1_rans_4f/h6c1_rans_4f_1.b8.ugrid --volume-mesh-id vm-5e2f5d88-14fe-40a4-9960-4355e002088a --project-id prj-0105efc8-d58d-472c-ad6f-c6e94c801dbc --parent-case-id case-5f11f29d-079d-482b-b941-2a9247e4526b --convergence-limiting-factor 0.5 --max-steps 10000 --submit
+- python scripts/operations/check_case_status.py --case-name tc1_f1_3f_aoa35_10k
+- python scripts/operations/check_case_status.py --case-name tc1_f2_4f_aoa35_10k
+
+Submitted cases:
+- tc1_f1_3f_aoa35_10k: submitted | child=case-ad220e1a-b49d-48c6-afcc-4bc07a97c62f | parent=tc1_f1_3f_aoa35 (case-eed6c6c8-ce1b-426a-821a-9c9bd94f72ab) | Submitted forked continuation from tc1_f1_3f_aoa35 to total max_steps target 10000.
+- tc1_f2_4f_aoa35_10k: submitted | child=case-f03f592b-a0c5-421b-a5a4-ba81c1a1d2aa | parent=tc1_f2_4f_aoa35 (case-5f11f29d-079d-482b-b941-2a9247e4526b) | Submitted forked continuation from tc1_f2_4f_aoa35 to total max_steps target 10000.
+
+CSV summary: outputs/run_submission/fam1_fam2_largest_aoa35_10k_continuations.csv
+Text summary: outputs/run_submission/fam1_fam2_largest_aoa35_10k_continuations.txt

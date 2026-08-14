@@ -1,0 +1,17 @@
+Generated: 2026-08-10T12:25:59-04:00
+Public commit: 566d364dc6d59091125c83ab20c58ded6f0c3a5b
+Selection lock: outputs/submission_validation/final_submission_case_selection.csv
+Submission selection rows: 120
+Pointwise rows: 48
+Public force rows: 423
+Selected references: 016_TC1_R_03, 027_TC1_R_01
+Stitched histories: 12 force / 12 residual
+PASS_STEADY cases: 1
+PASS_OSCILLATORY cases: 0
+NEEDS_MORE_ITERATIONS cases: 6
+MIXED cases: 5
+Validation errors: 0
+Warnings: 1
+WARNING: FlowViz rendering skipped by command-line option
+Recommendation: READY_WITH_DOCUMENTED_CAVEATS
+Source manifest: outputs/submission_validation/source_manifest.csv

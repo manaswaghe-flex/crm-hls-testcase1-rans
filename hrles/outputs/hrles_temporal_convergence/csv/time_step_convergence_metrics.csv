@@ -1,0 +1,2 @@
+distinct_physical_dt_count,formal_temporal_order_fitted,formal_second_order_temporal_convergence_demonstrated,status,reason
+1,False,False,FORMAL_TIME_STEP_CONVERGENCE_NOT_DEMONSTRATED,"Fewer than three distinct, comparable physical time steps are available."

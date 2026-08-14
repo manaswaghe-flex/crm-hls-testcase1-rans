@@ -1,0 +1,30 @@
+AoA 15 native ParaView slice-output forks for all finest meshes
+Generated: 2026-08-14
+
+The downloaded Pointwise VolumeOutput archives are valid, but each extracted
+single-piece unstructured grid is about 14 GB and the F1_D grid contains about
+181 million points and 238 million cells. ParaView exhausted the workstation's
+26 GiB RAM plus swap while materializing that full grid.
+
+To retain solver-native data and avoid local downsampling, four additional
+one-step children were forked from the accepted AoA 15 solutions with an
+explicit final-step ParaView SliceOutput. Each contains Mach on these matched
+planes in model-inch coordinates:
+
+- airfoil_section: origin (60.0, 62.701, -0.5), normal (0, 1, 0)
+- leading_edge: origin (49.0, 64.0, -1.8), normal (1, 0, 0)
+- bracket_cross_section: origin (50.0, 64.0, -2.0), normal (0, 0, 1)
+
+Children:
+
+- Family 1 / 3f: case-5bb68040-cf3b-4efb-8db1-d72219c8e80b
+- Family 2 / 4f: case-549526be-a82d-4e68-a945-771dbd055508
+- Family 3 / F1_D: case-82abec1a-46f9-4eab-8181-271ef88ec122
+- Family 4 / F2_D: case-0f6d7df0-fdf0-421e-b9c5-591b7916f86c
+
+All four preserve the parent setup, AoA 15, and convergence limiting factor
+0.5, and run exactly one additional pseudo step. The parent cases were not
+modified. At the 2026-08-14 12:30 EDT check, all four children remained pending
+with no start time and no error. They were submitted at 11:49-11:50 EDT. Prior
+one-step runs on the same large Pointwise meshes waited about 5-6.5 hours for
+resources, so this queue state does not indicate a failed submission.

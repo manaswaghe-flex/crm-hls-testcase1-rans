@@ -1,0 +1,55 @@
+AoA 15 HeldenMesh D-grid volume-output forks
+Generated: 2026-08-13
+
+Purpose
+-------
+Produce final-state ParaView volume data for matched Series 3 D / Series 4 D
+Mach and mesh slices analogous to slides 9-11 of the HeldenMesh HLPW6 RANS
+presentation.
+
+Family 1 / Series 3 D
+---------------------
+Parent: tc1_f1_3d_aoa15_icc10k
+Parent case ID: case-4426694d-899f-45ef-ab16-66d4ad01d508
+Selected stitched parent history: 12,000 pseudo steps
+Child: tc1_f1_3d_aoa15_volume1step
+Child case ID: case-f8ed6723-612e-4974-8241-75919ba9aac0
+Project ID: prj-587f21cb-d7b6-4255-baa8-da0f513aa4f3
+Volume mesh ID: vm-f881011b-de29-4d5e-abed-ad81e6716bae
+Final status: completed, downloaded, extracted, and rendered
+
+Family 2 / Series 4 D
+---------------------
+Parent: tc1_f2_4d_aoa15_icc20k
+Parent case ID: case-8fa0eb5e-7db4-48f3-8b8a-7508264254d6
+Selected stitched parent history: 22,000 pseudo steps
+Project ID: prj-48ce56a9-535d-4d04-8b96-e9ca6fa033bf
+Volume mesh ID: vm-c6429a9e-888a-4e22-bfeb-7b8b81ab5975
+
+Initial child: tc1_f2_4d_aoa15_volume1step
+Initial child case ID: case-b4da9e9f-1f79-45ec-8dd7-1d498fde7854
+Initial child status: failed during Flow360 cloud mesh preprocessing before
+the solver ran; no output from this child was used.
+
+Successful retry: tc1_f2_4d_aoa15_volume1step_retry1
+Successful retry case ID: case-0eb79c67-1894-4821-900d-77a6c01ab62c
+Final status: completed, downloaded, extracted, and rendered
+
+The retry was forced to create a fresh case resource from the same accepted
+parent because Flow360 otherwise attempted to reuse the failed preprocessing
+resource. The physics and one-step continuation settings were unchanged.
+
+Common child settings
+---------------------
+Additional pseudo steps: 1
+Convergence limiting factor: 0.5 (preserved from parent)
+Surface output: preserved from parent, final step, ParaView
+Volume output: explicit VolumeOutput named volume_outputs; the successful
+Family 2 retry uses the unique name volume_outputs_retry1
+Volume fields: Mach
+Volume format: ParaView
+Volume frequency: -1 (final step)
+
+The original post-ICC parent cases were not modified. All child IDs, including
+the failed first Family 2 attempt and successful retry, were appended to
+data/processed/case_registry.csv at submission time.

@@ -1,0 +1,63 @@
+#+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+#   HLPW-6 Force/Moment vs. Alpha DATA SUBMITTAL FORM for Test Case 1, March 3rd 2026, RevNew
+#   Author: DJH, adapted from HLPW-5 submission files
+#
+#       NOMENCLATURE:
+#                  N:   Number of unknowns (grid points for node-centered code, grid cells for cell-centered code)
+#                 CL:   Coefficient of lift (total)
+#                 CD:   Coefficient of drag (total)
+#                 CM:   Coefficient of pitching moment (CMy) about moment reference center (MRC) (total)
+#                 DT:   nondimensional time step if run time-accurately (dt*U_freestream/MAC);
+#                         enter -1 if run in steady-state mode (non-time-accurately)
+#             TSTART:   if run time-accurately and averaged in time, this is the starting time when time-averaging
+#                       began = (time after run initiation)*U_freestream/MAC
+#               TAVG:   if run time-accurately and averaged in time, this is the averaging time =
+#                       (averaging time)*U_freestream/MAC
+#        The next four variables are optional, dependent on solver capability to output
+#                CLp:   pressure component of lift coefficient
+#                CLv:   viscous component of lift coefficient
+#                CDp:   pressure component of drag coefficient
+#                CDv:   viscous component of drag coefficient
+#
+#                MAC:   Mean aerodynamic chord = 30 inches
+#                MRC:   x = 34.8082 inches, y = 0.0 inches, z = 0 inches
+#
+#                XXX:   Participant ID (assigned by HLPW committee); e.g., 001, 020, 147
+#                TFG:   TFG the submission should fall under (e.g. R, S, A, H)
+#            DATASET:   Sequential number, should start at 01 for each participant and TFG
+
+#    E.g. TITLE field could be: 001_TC1_S_20 for the 20th submission by participant 1 to the scale resolving TFG
+#
+#    FLOW CONDITIONS:
+#            Angles of Attack: 10, 15, 20, 25, 30, 35 deg
+#                 Mach Number: 0.20
+#             Reynolds Number: 3.55 million (based on MAC)
+#             Freestream Temp: 518.67 R
+#
+#              NOTES: 1. All numerical data fields can be free-formatted
+#                     2. Please use at least 5 decimal places in the numerical values for CL CD CM
+#                     3. If data are NOT provided, please fill data fields with a numerical value of "-999"
+#                     4. If not converged to steady-state (i.e., if run with a scale-resolving simulation
+#                        or run time-accurately), give mean values of CL, CD, and CM
+#
+#   FlexCompute note: HRLES/DDES rows below use the mean over the final 3
+#   convective times.  With 400 time steps per chord, this is the final
+#   1200 physical steps for each AoA.
+#
+#+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+TITLE = "004_TC1_H_01"
+#                                                           <----- Optional ----->
+VARIABLES = "ALPHA" "N" "CL" "CD" "CM" "DT" "TSTART" "TAVG" "CLp" "CLv" "CDp" "CDv"
+
+# Include one zone for each grid in the family that you are reporting (label them appropriately by
+# changing, e.g., "NAMED GRID 1" to a description of the grid used (such as "GRID 2.R.02 R LEVEL")
+# and include the word NOMINAL next to the result you feel is "best")
+
+ZONE T="004 TC1, NOMINAL R.1.TC1.04.F2_D HRLES/DDES"
+ 10.00000000 164250168 1.20305026 0.14767639 -0.10678156 0.00250000 5.75000000 3.00000000 1.20312239 -0.00007213 0.13956006 0.00811633
+ 15.00000000 164250168 1.50218307 0.20676296 -0.07221356 0.00250000 5.75000000 3.00000000 1.50234300 -0.00015993 0.19840115 0.00836181
+ 20.00000000 164250168 1.80916648 0.28321247 -0.05723496 0.00250000 5.75000000 3.00000000 1.80948815 -0.00032166 0.27467515 0.00853732
+ 25.00000000 164250168 2.09699748 0.37312655 -0.05429197 0.00250000 5.75000000 3.00000000 2.09756992 -0.00057244 0.36468940 0.00843715
+ 30.00000000 164250168 2.28263887 0.44642116 -0.01946567 0.00250000 5.75000000 3.00000000 2.28335633 -0.00071746 0.43870642 0.00771474
+ 35.00000000 164250168 1.55880999 0.65311591 0.08626407 0.00250000 17.00000000 3.00000000 1.56017023 -0.00136024 0.64927016 0.00384575

@@ -1,0 +1,5 @@
+grid_id,aoa_deg,parent_case_name,child_case_name,parent_corrected_cmy_final,child_native_cmy_first,absolute_boundary_difference
+F1_A,25.0,tc1_f3_F1_A_aoa25_icc30k,tc1_f3_F1_A_aoa25_icc50k,-0.0007172083703088,-0.000728718682963,1.1510312654200005e-05
+F1_B,25.0,tc1_f3_F1_B_aoa25_clf05_10k_icc30k,tc1_f3_F1_B_aoa25_clf05_10k_icc50k,0.0016913955066288,0.0016626288878723,2.8766618756499978e-05
+F1_B,35.0,tc1_f3_F1_B_aoa35_clf05_15k_from10k_icc20k,tc1_f3_F1_B_aoa35_clf05_15k_from10k_icc40k,0.09024494637689544,0.0902291215940381,1.582478285733213e-05
+F1_C,25.0,tc1_f3_F1_C_aoa25_clf05_10k_icc30k,tc1_f3_F1_C_aoa25_clf05_10k_icc50k,0.0027247622882016,0.0027165108640909,8.251424110700036e-06

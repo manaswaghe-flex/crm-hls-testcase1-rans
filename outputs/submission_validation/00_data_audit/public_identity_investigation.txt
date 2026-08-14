@@ -1,0 +1,15 @@
+Boris/Eduardo identity search in the exact public commit
+
+/tmp/HLPW6-TC1-latest/027_Embraer_Flow360/027_TC1_R_01/Readme.md:4:- Eduardo Molina - Embraer
+/tmp/HLPW6-TC1-latest/027_Embraer_Flow360/027_TC1_R_01/Readme.md:10:eduardo.molina@embraer.com.br
+/tmp/HLPW6-TC1-latest/027_Embraer_Flow360/027_TC1_S_01/Readme.md:4:- Eduardo Molina - Embraer
+/tmp/HLPW6-TC1-latest/027_Embraer_Flow360/027_TC1_S_01/Readme.md:10:eduardo.molina@embraer.com.br
+/tmp/HLPW6-TC1-latest/005_NASA_USM3D/005_TC1_R_01/Readme.md:19:Boris Diskin  	NASA
+/tmp/HLPW6-TC1-latest/033_Embraer_SU2/033_TC1_R_01/Readme.md:4:- Eduardo Molina - Embraer
+/tmp/HLPW6-TC1-latest/033_Embraer_SU2/033_TC1_R_01/Readme.md:10:eduardo.molina@embraer.com.br
+/tmp/HLPW6-TC1-latest/028_Embraer_ScaLES/028_TC1_S_01/readme.md:2:- Eduardo Molina - Embraer
+/tmp/HLPW6-TC1-latest/028_Embraer_ScaLES/028_TC1_S_01/readme.md:8:eduardo.molina@embraer.com.br
+
+Disposition:
+- Boris Diskin is explicitly named under participant 005 NASA USM3D TC1_R. That curve remains excluded from the primary references because the user previously removed 005.
+- Eduardo Molina is explicitly named under 027 Embraer Flow360 TC1_R and 033 Embraer SU2 TC1_R. Participant 027 is already selected; 033 is distinct but not added without a unique requested Eduardo mapping.

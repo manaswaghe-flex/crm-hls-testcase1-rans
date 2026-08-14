@@ -1,0 +1,41 @@
+AoA 15 finest HeldenMesh volume-output forks
+Generated: 2026-08-14
+
+Purpose
+-------
+Produce final-state ParaView volume data for matched Mach and volume-mesh
+slices on the finest HeldenMesh grids: Family 1 / 3f and Family 2 / 4f.
+
+Family 1 / 3f, finest fixed HeldenMesh
+--------------------------------------
+Parent: tc1_f1_3f_aoa15_icc10k
+Parent case ID: case-3edcf6f9-a47e-408c-9fa6-2276645c8976
+Parent stitched pseudo steps: 12000
+Child: tc1_f1_3f_aoa15_volume1step
+Child case ID: case-3f65f6a6-499b-4f58-840b-51dfec9e4838
+Project ID: prj-2e547046-7bc3-42a0-8260-567e77bdcc27
+Volume mesh ID: vm-29a5da39-b54b-400b-b890-f0fb5e66627c
+
+Family 2 / 4f, finest adapted HeldenMesh
+----------------------------------------
+Parent: tc1_f2_4f_aoa15_icc10k
+Parent case ID: case-36674f18-cd2c-4c7b-95bb-509a98e16f8b
+Parent stitched pseudo steps: 12000
+Child: tc1_f2_4f_aoa15_volume1step
+Child case ID: case-ca124e75-b6c9-452c-970a-8c019da8785d
+Project ID: prj-0105efc8-d58d-472c-ad6f-c6e94c801dbc
+Volume mesh ID: vm-5e2f5d88-14fe-40a4-9960-4355e002088a
+
+Common child settings
+---------------------
+Additional pseudo steps: 1
+Convergence limiting factor: 0.5 (preserved from parent)
+Volume output: explicit VolumeOutput named volume_outputs
+Volume fields: Mach
+Volume format: ParaView
+Volume frequency: -1 (final step)
+
+The original parent cases were not modified. Both child IDs were appended to
+data/processed/case_registry.csv at submission time. At this writing both
+children are pending in Flow360; this file will be updated after download and
+render validation.

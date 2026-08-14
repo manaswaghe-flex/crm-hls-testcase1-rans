@@ -1,0 +1,100 @@
+scripts/operations/submit_fork_from_case.py:156:            f"Current ICC plan: {DEFAULT_PLAN_PATH}"
+scripts/reference_correction_workflow.py:847:        return "STEADY", "All provisional steady ICC checks pass."
+scripts/reference_correction_workflow.py:864:    new_path = REPO_ROOT / "outputs" / "convergence" / "icc" / "icc_coefficient_status.csv"
+scripts/reference_correction_workflow.py:871:        / "icc"
+scripts/reference_correction_workflow.py:1082:                "outputs/convergence/icc/icc_coefficient_status.csv; "
+scripts/reference_correction_workflow.py:1083:                "outputs/convergence/icc/icc_window_metrics.csv"
+scripts/reference_correction_workflow.py:1087:                "regenerated canonical ICC/GCC products for corrected CMy."
+scripts/reference_correction_workflow.py:1460:convergence, Grid C, grid-convergence, ICC/GCC, stitched-history, HLPW6 export,
+scripts/reference_correction_workflow.py:1489:## 6. ICC/GCC
+scripts/reference_correction_workflow.py:1491:Canonical ICC and GCC products were regenerated from corrected histories using
+scripts/reference_correction_workflow.py:1495:- CMy ICC rows audited: {len(icc_comparison)}
+scripts/reference_correction_workflow.py:1506:corrected canonical ICC/GCC products. Their disposition is recorded in
+scripts/reference_correction_workflow.py:1546:- Frozen dated ICC manager-recheck snapshots were archived and marked
+scripts/plotting_analysis/plot_finest_family_alpha_sweeps.py:135:            "outputs/convergence/icc/**/latest_result_quality.csv is used."
+scripts/plotting_analysis/plot_finest_family_alpha_sweeps.py:148:        (REPO_ROOT / "outputs" / "convergence" / "icc").glob(
+scripts/plotting_analysis/build_submission_validation_package.py:92:    / "icc"
+scripts/plotting_analysis/build_submission_validation_package.py:379:    patterns = "CMy|moment_length|moment length|ICC|grid convergence|CfVec|Cp|F1_D|F2_D"
+scripts/plotting_analysis/build_submission_validation_package.py:1313:                    residual_out["notes"] = "Residuals monitored only; coefficient histories determine ICC."
+scripts/plotting_analysis/build_submission_validation_package.py:1378:                    notes="Residuals are not used to determine ICC pass/fail.",
+scripts/plotting_analysis/build_submission_validation_package.py:1644:                "notes": "ICC advisory; failure does not invalidate the solution.",
+scripts/plotting_analysis/build_submission_validation_package.py:1702:                "notes": "Relative ICC arithmetic must be invariant under a constant nonzero scale factor.",
+scripts/plotting_analysis/build_submission_validation_package.py:1709:        VALIDATION_ERRORS.append("CMy ICC scale-invariance validation failed")
+scripts/plotting_analysis/build_submission_validation_package.py:1716:        "# Formal HLPW ICC Audit",
+scripts/plotting_analysis/build_submission_validation_package.py:1724:        f"- `PASS_OSCILLATORY`: {pass_osc} (none can be assigned without independent evidence of established oscillations)",
+scripts/plotting_analysis/build_submission_validation_package.py:1739:            "ICC is advisory. Passing does not prove the exact grid solution; failing does not invalidate a solution. "
+scripts/plotting_analysis/build_submission_validation_package.py:1749:        (metrics_path, "Formal W20/W10/W05 ICC window metrics"),
+scripts/plotting_analysis/build_submission_validation_package.py:1750:        (coefficient_path, "Per-coefficient ICC requirements, numbers, and pass/fail"),
+scripts/plotting_analysis/build_submission_validation_package.py:1751:        (case_path, "Per-case overall ICC summary"),
+scripts/plotting_analysis/build_submission_validation_package.py:1752:        (invariance_path, "CMy ICC constant-scale invariance validation"),
+scripts/plotting_analysis/build_submission_validation_package.py:1753:        (summary, "Human-readable formal ICC summary"),
+scripts/plotting_analysis/build_submission_validation_package.py:1905:            "Residuals monitored; coefficient histories determine ICC.",
+scripts/plotting_analysis/build_submission_validation_package.py:1932:            table_lines.append(f"{display} | {'; '.join(parts)} | ICC {overall_row['overall_icc_status']}")
+scripts/plotting_analysis/build_submission_validation_package.py:1943:        fig.suptitle(f"Full stitched iterative convergence with provisional ICC: AoA {aoa} deg")
+scripts/plotting_analysis/build_submission_validation_package.py:1955:            description=f"Full-range stitched coefficient/residual histories with ICC overlays, AoA {aoa}",
+scripts/plotting_analysis/build_submission_validation_package.py:2326:            "Iterative Convergence Criteria|last 20%|last 10%|last 5%|slope convergence|established oscillations|\\bICC\\b",
+scripts/plotting_analysis/build_submission_validation_package.py:2340:        + "\n\nConclusion: no official executable ICC implementation or exact numerical zero-slope threshold was found.\n",
+scripts/plotting_analysis/build_submission_validation_package.py:2364:        (search_path, "Search for official ICC formulas and thresholds"),
+scripts/plotting_analysis/build_submission_validation_package.py:2425:        "No official executable numerical definition of 'essentially zero slope' was found; all ICC labels are PROVISIONAL_ICC.",
+scripts/plotting_analysis/build_submission_validation_package.py:2430:        open_issues.append(f"All {fallback_count} FlowViz scalar images use completed ancestor surface archives because selected ICC leaf cases have no local surface archives.")
+scripts/plotting_analysis/build_submission_validation_package.py:2472:                "## Iterative convergence and ICC",
+scripts/plotting_analysis/build_submission_validation_package.py:2476:                "ICC is advisory. Passing does not prove the exact grid solution, and failing does not invalidate a solution; a failure indicates more iterations may help.",
+scripts/plotting_analysis/build_submission_validation_package.py:2501:                    "All package-level validation checks passed, but the provisional ICC interpretation, documented fallbacks, and any non-flattening/post-stall sequences must accompany submission review."
+scripts/plotting_analysis/build_submission_validation_package.py:2540:                "- `03_iterative_convergence/`: stitched histories and ICC-overlay figures.",
+scripts/plotting_analysis/build_submission_validation_package.py:2557:                "- ICC is advisory and labeled provisional because no official executable zero-slope threshold was found.",
+scripts/plotting_analysis/relock_submission_validation.py:48:LATEST_DIR = OUTPUTS_DIR / "convergence" / "icc" / "manager_recheck_all_cases_20260724"
+scripts/plotting_analysis/relock_submission_validation.py:53:    / "icc"
+scripts/plotting_analysis/relock_submission_validation.py:522:        if "icc" in text.casefold():
+scripts/plotting_analysis/relock_submission_validation.py:607:                "contains_ICC_status": any("icc" in column or "overall_status" in column for column in lowered),
+scripts/plotting_analysis/plot_finest_family_icc_comparison.py:2:"""Compare pre-ICC and post-ICC force sweeps for each finest grid family."""
+scripts/plotting_analysis/plot_finest_family_icc_comparison.py:51:# F1_D/AoA35 has a valid 20k continuation but no completed ICC child. Include
+scripts/plotting_analysis/plot_finest_family_icc_comparison.py:52:# that converged non-ICC endpoint in the alpha sweep without inventing an ICC delta.
+scripts/plotting_analysis/plot_finest_family_icc_comparison.py:87:            "Make finest-grid CL/CD/CMy alpha sweeps comparing the latest pre-ICC "
+scripts/plotting_analysis/plot_finest_family_icc_comparison.py:88:            "result with the deepest completed post-ICC result."
+scripts/plotting_analysis/plot_finest_family_icc_comparison.py:128:                    f"No valid pre-ICC result for family {family} at AoA {aoa:g}"
+scripts/plotting_analysis/plot_finest_family_icc_comparison.py:133:                    f"No post-ICC force result for family {family} at AoA {aoa:g}"
+scripts/plotting_analysis/plot_finest_family_icc_comparison.py:139:                post_status = "20k non-ICC fallback"
+scripts/plotting_analysis/plot_finest_family_icc_comparison.py:141:                    f"selected converged non-ICC continuation {pre.case_name}; "
+scripts/plotting_analysis/plot_finest_family_icc_comparison.py:142:                    "no completed ICC result is available"
+scripts/plotting_analysis/plot_finest_family_icc_comparison.py:155:                post_status = "completed ICC result"
+scripts/plotting_analysis/plot_finest_family_icc_comparison.py:181:                post_status = "unavailable: no completed ICC result"
+scripts/plotting_analysis/plot_finest_family_icc_comparison.py:281:        [row["post_icc_status"] == "20k non-ICC fallback" for row in family_rows]
+scripts/plotting_analysis/plot_finest_family_icc_comparison.py:299:        label="Pre-ICC best available",
+scripts/plotting_analysis/plot_finest_family_icc_comparison.py:311:        label="Completed ICC / noted fallback",
+scripts/plotting_analysis/plot_finest_family_icc_comparison.py:323:            label="20k non-ICC fallback",
+scripts/plotting_analysis/plot_finest_family_icc_comparison.py:328:                "ICC unavailable",
+scripts/plotting_analysis/plot_finest_family_icc_comparison.py:341:        f"Finest Grid ({node_count / 1_000_000:.1f}M nodes), Pre-ICC vs Post-ICC"
+scripts/plotting_analysis/plot_finest_family_icc_comparison.py:413:    print(f"Pre-ICC to post-ICC {coefficient} changes")
+scripts/plotting_analysis/plot_finest_family_icc_comparison.py:432:        row for row in rows if row["post_icc_status"] == "20k non-ICC fallback"
+scripts/plotting_analysis/plot_finest_family_icc_comparison.py:436:        f"Compared {len(rows) - len(unavailable) - len(fallbacks)} completed ICC "
+scripts/plotting_analysis/plot_finest_family_icc_comparison.py:437:        f"point(s); included {len(fallbacks)} non-ICC 20k fallback; "
+scripts/plotting_analysis/audit_hlpw6_icc_gcc.py:45:ICC_DIR = OUTPUTS_DIR / "convergence" / "icc"
+scripts/plotting_analysis/audit_hlpw6_icc_gcc.py:91:            "Optional ICC continuation plan. Extended child results are selected when both "
+scripts/plotting_analysis/audit_hlpw6_icc_gcc.py:106:            "Write the plan-aware best-available values CSV without regenerating ICC/GCC "
+scripts/plotting_analysis/audit_hlpw6_icc_gcc.py:399:            selection_reason = "case passed the provisional ICC audit; retained current best result"
+scripts/plotting_analysis/audit_hlpw6_icc_gcc.py:624:        classification_reason = "All provisional steady ICC checks pass."
+scripts/plotting_analysis/audit_hlpw6_icc_gcc.py:761:                "notes": "ICC is advisory; failure indicates additional iterations may help.",
+scripts/plotting_analysis/audit_hlpw6_icc_gcc.py:1019:        Line2D([0], [0], color="0.2", marker="o", markerfacecolor="0.2", linestyle="none", label="steady ICC pass"),
+scripts/plotting_analysis/audit_hlpw6_icc_gcc.py:1029:            label="oscillatory ICC candidate",
+scripts/plotting_analysis/audit_hlpw6_icc_gcc.py:1031:        Line2D([0], [0], color="0.2", marker="o", markerfacecolor="white", linestyle="none", label="ICC needs more iterations"),
+scripts/plotting_analysis/audit_hlpw6_icc_gcc.py:1034:    title = "Flow360 grid convergence with provisional ICC status"
+scripts/plotting_analysis/audit_hlpw6_icc_gcc.py:1038:    note = "Error bars are +/-1 population standard deviation over W20; they are iterative variation, not mesh uncertainty." if errorbars else "Filled/half/open markers indicate steady pass, oscillatory candidate, or ICC needs more iterations."
+scripts/plotting_analysis/audit_hlpw6_icc_gcc.py:1061:        "| Family | AoA | Finest grid | CL / ICC | CD / ICC | CMy / ICC |",
+scripts/plotting_analysis/audit_hlpw6_icc_gcc.py:1161:    """Build a readable case/coefficient table with every ICC gate and metric."""
+scripts/plotting_analysis/audit_hlpw6_icc_gcc.py:1345:        "# HLPW6 Iterative Convergence Criteria Audit",
+scripts/plotting_analysis/audit_hlpw6_icc_gcc.py:1349:        "No official ICC computation script, spreadsheet, or complete numerical definition of 'essentially zero slope' was found in the local workshop or working repositories. These results are therefore labeled **PROVISIONAL_ICC**.",
+scripts/plotting_analysis/audit_hlpw6_icc_gcc.py:1355:        f"1. Cases satisfying steady ICC ({len(steady_cases)}): {markdown_list(steady_cases)}.",
+scripts/plotting_analysis/audit_hlpw6_icc_gcc.py:1356:        f"2. Defensible oscillatory ICC candidates ({len(oscillatory_cases)}): {markdown_list(oscillatory_cases)}.",
+scripts/plotting_analysis/audit_hlpw6_icc_gcc.py:1360:        "ICC is advisory rather than a grade. `NEEDS_MORE_ITERATIONS` means additional iterations could improve the convergence evidence; it does not invalidate the solution.",
+scripts/plotting_analysis/audit_hlpw6_icc_gcc.py:1406:        "`GCC_SUPPORTED` requires a flattening finest-three sequence and acceptable provisional ICC at all three points. `GCC_TREND_ONLY` has a flattening shape but incomplete ICC support.",
+scripts/plotting_analysis/audit_hlpw6_icc_gcc.py:1411:        f"2. Flattening trends without full ICC support ({len(trend_only)}): {markdown_list(sequence_names(trend_only))}.",
+scripts/plotting_analysis/audit_hlpw6_icc_gcc.py:1430:                f"- CD ICC classifications: `{'; '.join(f1['icc_states'])}`",
+scripts/plotting_analysis/audit_hlpw6_icc_gcc.py:1449:            "Do not use open-marker points (provisional ICC needs more iterations) for strong mesh-convergence claims. `GCC_TREND_ONLY` curves may show a useful grid trend, but their finest-three iterative convergence support is incomplete.",
+scripts/plotting_analysis/audit_hlpw6_icc_gcc.py:1548:    print("official ICC implementation found: no")
+scripts/plotting_analysis/audit_hlpw6_icc_gcc.py:1549:    print("official ICC path: none; using PROVISIONAL_ICC")
+scripts/plotting_analysis/audit_hlpw6_icc_gcc.py:1551:    print(f"detailed ICC requirements/cases CSV: {ICC_REQUIREMENTS_CASES_CSV}")
+scripts/plotting_analysis/audit_hlpw6_icc_gcc.py:1552:    print(f"steady ICC pass count: {steady_count}")
+scripts/plotting_analysis/audit_hlpw6_icc_gcc.py:1553:    print(f"oscillatory ICC candidate count: {oscillatory_count}")
+scripts/plotting_analysis/audit_hlpw6_icc_gcc.py:1563:    print(f"ICC output path: {ICC_DIR}")
+
+Conclusion: no official executable ICC implementation or exact numerical zero-slope threshold was found.

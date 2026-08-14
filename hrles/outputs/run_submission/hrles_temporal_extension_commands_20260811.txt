@@ -1,0 +1,23 @@
+Commands executed from /home/manaswaghe/VScode/tc1-hrles-hybridrans
+
+.flow_env/bin/python scripts/fork_unsteady_extend_cases.py --parent-set hrles_ddes_meters_400tpc_3500steps --child-set hrles_ddes_meters_400tpc_6300steps --aoa 25 30 --extra-steps 2800 --step-size-seconds 2.749776e-05 --output-format paraview --surface-frequency 40 --name-suffix 'temporal-evidence-7CT dt0p0025CT paraview'
+
+.flow_env/bin/python scripts/fork_unsteady_extend_cases.py --parent-set hrles_ddes_meters_400tpc_3500steps_plus_4500steps --child-set hrles_ddes_meters_400tpc_10800steps --aoa 35 --extra-steps 2800 --step-size-seconds 2.749776e-05 --output-format paraview --surface-frequency 40 --name-suffix 'temporal-evidence-7CT dt0p0025CT paraview'
+
+.flow_env/bin/python scripts/fork_unsteady_extend_cases.py --parent-set hrles_ddes_meters_400tpc_3500steps_plus_4500steps --child-set hrles_ddes_meters_aoa35_dt0p005_7ct --aoa 35 --extra-steps 1400 --step-size-seconds 5.499552e-05 --output-format paraview --surface-frequency 20 --name-suffix 'matched-7CT dt0p005CT paraview'
+
+.flow_env/bin/python scripts/fork_unsteady_extend_cases.py --parent-set hrles_ddes_meters_400tpc_3500steps_plus_4500steps --child-set hrles_ddes_meters_aoa35_dt0p00125_7ct --aoa 35 --extra-steps 5600 --step-size-seconds 1.374888e-05 --output-format paraview --surface-frequency 80 --name-suffix 'matched-7CT dt0p00125CT paraview'
+
+.flow_env/bin/python scripts/fork_unsteady_extend_cases.py --parent-set hrles_ddes_meters_400tpc_7000steps --child-set hrles_ddes_meters_400tpc_11000steps --aoa 20 25 30 --extra-steps 4000 --step-size-seconds 2.749776e-05 --output-format paraview --surface-frequency 40 --name-suffix 'production-temporal-extension-10CT paraview'
+
+.flow_env/bin/python scripts/fork_unsteady_extend_cases.py --parent-set hrles_ddes_meters_400tpc_12500steps --child-set hrles_ddes_meters_400tpc_16500steps --aoa 35 --extra-steps 4000 --step-size-seconds 2.749776e-05 --output-format paraview --surface-frequency 40 --name-suffix 'production-temporal-extension-10CT paraview'
+
+The first three matched-study assets later returned HTTP 409 and were absent
+from the project tree. The following clean replacements were submitted with
+the same verified settings:
+
+.flow_env/bin/python scripts/fork_unsteady_extend_cases.py --parent-set hrles_ddes_meters_400tpc_3500steps_plus_4500steps --child-set hrles_ddes_meters_400tpc_10800steps --aoa 35 --extra-steps 2800 --step-size-seconds 2.749776e-05 --output-format paraview --surface-frequency 40 --name-suffix 'temporal-evidence-7CT dt0p0025CT paraview' --force
+
+.flow_env/bin/python scripts/fork_unsteady_extend_cases.py --parent-set hrles_ddes_meters_400tpc_3500steps_plus_4500steps --child-set hrles_ddes_meters_aoa35_dt0p005_7ct --aoa 35 --extra-steps 1400 --step-size-seconds 5.499552e-05 --output-format paraview --surface-frequency 20 --name-suffix 'matched-7CT dt0p005CT paraview' --force
+
+.flow_env/bin/python scripts/fork_unsteady_extend_cases.py --parent-set hrles_ddes_meters_400tpc_3500steps_plus_4500steps --child-set hrles_ddes_meters_aoa35_dt0p00125_7ct --aoa 35 --extra-steps 5600 --step-size-seconds 1.374888e-05 --output-format paraview --surface-frequency 80 --name-suffix 'matched-7CT dt0p00125CT paraview' --force

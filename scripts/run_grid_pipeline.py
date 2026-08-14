@@ -4,7 +4,10 @@ import subprocess
 import sys
 
 
-ROOT = Path(__file__).resolve().parents[1]
+from common_paths import REPO_ROOT
+
+
+ROOT = REPO_ROOT
 
 
 def run_command(command: list[str]) -> None:
@@ -38,7 +41,7 @@ def main() -> None:
 
     chain_command = [
         sys.executable,
-        "scripts/submit_aoa_chain.py",
+        "scripts/operations/submit_aoa_chain.py",
         "--family",
         str(args.family),
         "--grid-id",
@@ -59,10 +62,10 @@ def main() -> None:
         return
 
     if not args.skip_collect:
-        run_command([sys.executable, "scripts/collect_lift_coefficients.py"])
+        run_command([sys.executable, "scripts/plotting_analysis/collect_lift_coeffs.py"])
 
     if not args.skip_plot:
-        run_command([sys.executable, "scripts/plot_lift_coefficients.py"])
+        run_command([sys.executable, "scripts/plotting_analysis/plot_lift_coeffs.py"])
 
     print()
     print("Pipeline complete.")

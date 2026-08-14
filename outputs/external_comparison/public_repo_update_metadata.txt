@@ -1,0 +1,20 @@
+Public HLPW6-TC1 repository update metadata
+updated_at: 2026-07-28T11:36:31-04:00
+existing_checkout: /home/manaswaghe/VScode/HLPW6-TC1
+local_commit_before_fetch: 19205442413c810bd58cf87530054f7585dd4d19
+existing_checkout_branch: main
+existing_checkout_status_entries: 2
+configured_origin_url: https://github.com/manaswaghe-flex/HLPW6-TC1.git
+configured_origin_latest_commit: f46a94645fe41129d68119191000da43377e1ee1
+official_remote_url: https://github.com/High-Lift-Prediction-Workshop/HLPW6-TC1.git
+latest_official_commit: 566d364dc6d59091125c83ab20c58ded6f0c3a5b
+latest_official_log: 566d364 (HEAD, official/main) Merge pull request #40 from elmiligui/main
+repository_root_used: /tmp/HLPW6-TC1-latest
+checkout_mode: temporary detached worktree
+existing_checkout_modified: no
+fast_forward_pull_used: no (existing checkout was dirty and diverged)
+authoritative_source: official workshop main branch
+public_tc1_r_fm_files_parsed: 16
+public_tc1_r_rows_written: 423
+parse_warning_count: 0
+note: configured origin is a personal fork and did not contain participants 016/027 at its fetched main; official/main was fetched to a separate ref and used without modifying the working checkout

@@ -1,258 +1,130 @@
-# CRM-HLS Test Case 1 RANS Workflow
+# CRM-HLS / HLPW6 Test Case 1 RANS And HRLES/DDES
 
-This repository contains the Python/Flow360 workflow for running CRM-HLS / HLPW6 Test Case 1 RANS simulations across multiple grid families and angles of attack.
+Flow360 workflow, provenance data, and submission-validation evidence for the
+CRM High-Lift / HLPW6 Test Case 1 RANS and HRLES/DDES studies.
 
-The workflow supports:
+The repository covers four grid families at angles of attack from 10 to 35
+degrees. It includes case submission and continuation tools, the active cloud
+case registry, the locked submission selection, selected force and residual
+histories, HLPW6 exporters, validation plots, FlowViz images, and presentation
+material.
 
-- Local `.b8.ugrid` volume mesh uploads to Flow360
-- Full-scale inch-based CRM-HLS reference geometry
-- AoA sweeps from `10` to `35` degrees
-- Forked AoA chains to reduce runtime
-- Family-level sequential submission
-- Case registry tracking
-- Lift coefficient extraction from Flow360 total force outputs
-- CL vs AoA plotting
-- Flow360 convergence history download and plotting
+The RANS package is the reviewed, locked submission-validation workflow. The
+separate [`hrles/`](hrles/README.md) mini-workspace contains the scale-resolving
+case chains, completed histories, temporal-convergence evidence, visualization,
+and follow-on run ledger needed to continue the HRLES study.
 
----
+## Start Here
 
-## Convergence History Plots
+1. Read [the handoff note](docs/handoff.md) for the current technical state and
+   known limitations.
+2. Read [the workflow guide](docs/workflows.md) before running a script. It
+   distinguishes local analysis from commands that create or query Flow360
+   resources.
+3. Read [the data and results guide](docs/data_and_results.md) before replacing
+   a CSV or regenerating an output.
+4. Read [the submission guide](docs/submission.md) before changing any HLPW6
+   `.dat` file.
+5. Read [the handoff validation](docs/handoff_validation.md) for the checks run
+   immediately before publication.
+6. Read [the HRLES handoff](hrles/README.md) before using any hybrid result or
+   running a cloud-capable HRLES script.
 
-Plot all convergence histories for all cases and all AoAs:
+## Quick Setup
 
-```bash
-python scripts/plot_convergence_histories.py
-```
-
-Plot only largest meshes across all AoAs:
-
-```bash
-python scripts/plot_convergence_histories.py --largest-only
-```
-
-Plot largest meshes at AoA 35:
-
-```bash
-python scripts/plot_convergence_histories.py --largest-only --aoa 35
-```
-
-Plot combined CL force convergence for largest meshes at each AoA:
+Python 3.12 is the currently validated interpreter.
 
 ```bash
-python scripts/plot_convergence_histories.py \
-  --largest-only \
-  --plot-forces \
-  --combined \
-  --force-fields CL
+python3.12 -m venv .flow_env
+source .flow_env/bin/activate
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
+make check
 ```
 
-Plot combined CL force convergence for Pointwise meshes at each AoA:
+ParaView is a separate system dependency. `pvpython` or `pvbatch` is required
+only for the volume-slice rendering workflow.
+
+Flow360 commands also require valid local Flow360 credentials. Credentials,
+meshes, raw surface archives, and raw volume archives are deliberately not
+stored in Git.
+
+## Repository Map
+
+| Path | Purpose |
+| --- | --- |
+| `configs/` | Flow conditions, boundaries, grid definitions, and AoA sweep |
+| `data/processed/run_matrix.csv` | Intended 132-case baseline matrix, including optional 3g/4g grids |
+| `data/processed/case_registry.csv` | Active registry of baseline, continuation, and visualization cases |
+| `data/processed/final_submission_case_selection.csv` | Locked 120-case submission selection and provenance |
+| `data/processed/lift_coefficients.csv` | Latest processed force summary |
+| `data/reference/` | Workshop reference input used by the CPCF exporter |
+| `scripts/operations/` | Flow360 status, registration, submission, continuation, and download tools |
+| `scripts/export/` | HLPW6 `.dat` exporters |
+| `scripts/plotting_analysis/` | Analysis, plotting, rendering, and presentation builders |
+| `tests/` | Unit tests for CMy normalization and submission selection |
+| `outputs/convergence/csv/` | The 120 locked force histories and 120 matching residual histories |
+| `outputs/hlpw6_submission/` | Canonical HLPW6 submission files and FlowViz images |
+| `outputs/submission_validation/` | Curated submission evidence, ICC metrics, manifests, and deck |
+| `outputs/volume_slices/` | AoA 15 HeldenMesh D and Pointwise A rendered comparisons and deck |
+| `outputs/run_submission/` | Cloud case-creation and continuation provenance |
+| `hrles/` | Self-contained HRLES/DDES continuation workspace and curated evidence |
+
+See [the script catalog](scripts/README.md) and [the output catalog](outputs/README.md)
+for file-level guidance.
+
+## Current Lock
+
+- Selection version: `relock-2026-08-10T12:13:11-04:00`
+- Selected submission cases: 120
+- Primary Pointwise validation cases: 48
+- Selected histories retained in Git: 120 force CSVs and 120 residual CSVs
+- CMy conversion: Flow360's 72-inch reference is converted to the required
+  30-inch reference with a factor of `72 / 30 = 2.4`
+- ICC status in the lock: 38 steady passes, 3 oscillatory passes, and 79
+  provisional failures under the documented criteria
+
+ICC is advisory. A failure means more iterations may improve the convergence
+evidence; it does not automatically invalidate a result.
+
+## Current HRLES Snapshot
+
+- Nominal grid: Pointwise `R.1.TC1.04.F2_D`
+- Completed histories retained locally: 17.5 CT at AoA 10-30 and 31.25 CT at
+  AoA 35
+- Reporting convention in reviewed plots: mean over the final 3 CT
+- Follow-on production and matched-time-step case IDs: retained in
+  `hrles/config/flow360_cases.yaml`
+- Temporal-convergence conclusion at snapshot: insufficient evidence for a
+  final claim; several production extensions were still pending
+- Hybrid `FM.dat`: retained as a historical draft and explicitly not locked
+
+## Common Read-Only Commands
 
 ```bash
-python scripts/plot_convergence_histories.py \
-  --families 3 4 \
-  --plot-forces \
-  --combined \
-  --force-fields CL
+# Inspect a cloud case without submitting anything.
+python scripts/operations/check_case_status.py --case-name tc1_f4_F2_D_aoa35_20k
+
+# Regenerate the locked validation package.
+python scripts/plotting_analysis/build_submission_validation_package.py \
+  --selection-lock data/processed/final_submission_case_selection.csv \
+  --overwrite
+
+# Run tests and syntax checks.
+make check
 ```
 
-Plot combined CL, CD, and CMy force convergence on the same Pointwise figure for each AoA:
+Run `python <script> --help` before any operation script. Submission scripts
+have real cloud side effects unless a documented list-only or dry-run mode is
+used.
 
-```bash
-python scripts/plot_convergence_histories.py \
-  --families 3 4 \
-  --plot-forces \
-  --combined \
-  --force-fields CL CD CMy \
-  --combine-force-fields
-```
+## Result Policy
 
-Plot raw Pointwise force histories explicitly:
+The repository tracks compact histories, provenance tables, final RANS
+deliverables, the HRLES continuation dataset, and curated evidence. It does not
+track meshes, credentials, extracted VTK trees, or Flow360 surface/volume
+archives. Those products are reproducible from recorded case IDs.
 
-```bash
-python scripts/plot_convergence_histories.py \
-  --families 3 4 \
-  --plot-forces \
-  --combined \
-  --force-fields CL CD CMy \
-  --combine-force-fields \
-  --force-convergence-mode raw
-```
-
-Plot Pointwise force convergence as absolute relative change from each final value:
-
-```bash
-python scripts/plot_convergence_histories.py \
-  --families 3 4 \
-  --plot-forces \
-  --combined \
-  --force-fields CL CD CMy \
-  --combine-force-fields \
-  --force-convergence-mode abs-relative-final
-```
-
-Compare the AoA 25 Pointwise B-grid 10k reruns against their baselines:
-
-```bash
-python scripts/plot_convergence_histories.py \
-  --case-name-contains _10k \
-  --compare-baseline \
-  --plot-forces \
-  --combined \
-  --force-fields CL CD CMy \
-  --combine-force-fields \
-  --force-convergence-mode subtract-final
-```
-
-Compare the F2_B CLF 0.5 sweep against its baseline cases:
-
-```bash
-python scripts/plot_convergence_histories.py \
-  --case-name-contains _clf05 \
-  --compare-baseline \
-  --plot-forces \
-  --combined \
-  --force-fields CL CD CMy \
-  --combine-force-fields \
-  --force-convergence-mode subtract-final
-```
-
-Compare the Family 4 F2_D AoA 35 2k, 10k, and 20k force histories:
-
-```bash
-python scripts/plot_convergence_histories.py \
-  --family 4 \
-  --grid-id F2_D \
-  --aoa 35 \
-  --plot-forces \
-  --combined \
-  --force-fields CL CD CMy \
-  --combine-force-fields \
-  --force-convergence-mode subtract-final \
-  --compare-step-counts
-```
-
-Plot only density/continuity and turbulence residuals for largest meshes, all AoAs:
-
-```bash
-python scripts/plot_convergence_histories.py \
-  --largest-only \
-  --plot-residuals \
-  --residual-fields cont nuHat
-```
-
-The residual field names also match Flow360-prefixed dataframe columns such as `0_cont` and `5_nuHat`.
-
-Plot only density/continuity and turbulence residuals for largest meshes at AoA 35:
-
-```bash
-python scripts/plot_convergence_histories.py \
-  --largest-only \
-  --aoa 35 \
-  --plot-residuals \
-  --residual-fields cont nuHat
-```
-
-Plot one grid across all AoAs:
-
-```bash
-python scripts/plot_convergence_histories.py --family 1 --grid-id 3g
-```
-
-Plot one case:
-
-```bash
-python scripts/plot_convergence_histories.py --case-id case-xxx
-```
-
----
-
-## Surface Output Export
-
-Export one case:
-
-```bash
-python scripts/export_surface_outputs.py --case-id case-xxx
-```
-
-Export one mesh chain, all AoAs:
-
-```bash
-python scripts/export_surface_outputs.py --family 1 --grid-id 3e
-```
-
-Export one mesh at one AoA:
-
-```bash
-python scripts/export_surface_outputs.py --family 1 --grid-id 3e --aoa 35
-```
-
-Export largest meshes, all AoAs:
-
-```bash
-python scripts/export_surface_outputs.py --largest-only
-```
-
-Export largest meshes at AoA 35:
-
-```bash
-python scripts/export_surface_outputs.py --largest-only --aoa 35
-```
-
-List what would be exported:
-
-```bash
-python scripts/export_surface_outputs.py --largest-only --list-only
-```
-
-Extract already-downloaded files only:
-
-```bash
-python scripts/export_surface_outputs.py --largest-only --extract-only
-```
-
-Open the `paraview_file` path from `outputs/surface_outputs/surface_output_index.csv` in ParaView. Use Surface coloring by `CfVec` or `Cf`. For separation visualization, use `CfVec` magnitude or LIC/vector visualization if available.
-
----
-
-## Repository Layout
-
-```text
-crm-hls-testcase1-rans/
-  README.md
-  .gitignore
-
-  configs/
-    grids.yaml
-    testcase1.yaml
-    aoa_sweep.yaml
-    boundaries.yaml
-
-  scripts/
-    list_run_matrix.py
-    inspect_mesh.py
-    submit_cases.py
-    submit_aoa_chain.py
-    submit_family_chain.py
-    run_grid_pipeline.py
-    check_case_status.py
-    collect_lift_coefficients.py
-    plot_lift_coefficients.py
-
-  docs/
-    assumptions.md
-
-  src/
-    crm_hls_tc1/
-
-  data/
-    processed/
-
-  outputs/
-    lift_coefficients/
-
-  meshes/
-    Grid_Family_1/
-    Grid_Family_2/
-    Grid_Family_3/
-    Grid_Family_4/
+The local cleanup quarantine is `.local/handoff_archive/2026-08-14/`. It is not
+part of Git and can be removed after the handoff has been independently
+verified.

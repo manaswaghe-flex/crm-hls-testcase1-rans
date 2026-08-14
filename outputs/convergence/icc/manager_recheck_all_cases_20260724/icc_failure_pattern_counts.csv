@@ -1,0 +1,8 @@
+failed_requirements,case_count
+W20_SLOPE,55
+NONE,41
+SD,10
+W20_SLOPE+SD,9
+MEAN+W20_SLOPE+SD,3
+MEAN,1
+MEAN+W20_SLOPE,1

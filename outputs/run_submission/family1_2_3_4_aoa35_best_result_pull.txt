@@ -1,0 +1,11 @@
+Family 1-4 AoA 35 best-case result pull
+Generated: 2026-06-29T17:08:27
+
+Targets:
+- tc1_f1_3f_aoa35_10k (case-ad220e1a-b49d-48c6-afcc-4bc07a97c62f): downloaded | status=Flow360Status.COMPLETED, caseStatus=completed, success=True | force_rows=1001 residual_rows=1001 | final_step=9999.0 | CL=2.05346770534547 CD=0.547739525010978 CMy=0.0222762329623684 | force downloaded; residual downloaded
+- tc1_f2_4f_aoa35_10k (case-f03f592b-a0c5-421b-a5a4-ba81c1a1d2aa): downloaded | status=Flow360Status.COMPLETED, caseStatus=completed, success=True | force_rows=1001 residual_rows=1001 | final_step=9999.0 | CL=1.59817133959976 CD=0.5963219754349 CMy=0.041515414603767 | force downloaded; residual downloaded
+- tc1_f3_F1_D_aoa35_20k (case-79820062-42f6-43e0-b5a0-f2825a95cb74): downloaded | status=Flow360Status.COMPLETED, caseStatus=completed, success=True | force_rows=2001 residual_rows=2001 | final_step=19999.0 | CL=1.61055275324061 CD=0.587428912263099 CMy=0.0395118094166322 | force downloaded; residual downloaded
+- tc1_f4_F2_D_aoa35_20k (case-6c7bb442-366c-4f17-a768-46fb30fcea66): downloaded | status=Flow360Status.COMPLETED, caseStatus=completed, success=True | force_rows=2001 residual_rows=2001 | final_step=19999.0 | CL=1.58970905908195 CD=0.586119564914693 CMy=0.0396447573055712 | force downloaded; residual downloaded
+
+CSV summary: /home/manaswaghe/VScode/crm-hls-testcase1-rans/outputs/run_submission/family1_2_3_4_aoa35_best_result_pull.csv
+Text summary: /home/manaswaghe/VScode/crm-hls-testcase1-rans/outputs/run_submission/family1_2_3_4_aoa35_best_result_pull.txt
