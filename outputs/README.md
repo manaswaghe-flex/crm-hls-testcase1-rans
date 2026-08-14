@@ -15,3 +15,6 @@ Test Case 1. Broad generated plot trees and raw solver archives are excluded.
 
 Raw surface and volume downloads are reproducible from case IDs and are ignored
 by Git.
+
+HRLES/DDES results live under `hrles/outputs/` so their draft submission state
+and time-accurate provenance remain distinct from the locked RANS package.

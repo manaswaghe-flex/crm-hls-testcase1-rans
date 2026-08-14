@@ -50,3 +50,15 @@ The following are intentionally ignored:
 
 Regenerate only the subset needed for a specific review. Do not force-add these
 caches to Git.
+
+## HRLES/DDES Data
+
+`hrles/results/` retains the parent and continuation force/residual segments
+behind the completed 7,000-step AoA 10-30 histories and 12,500-step AoA 35
+history. `hrles/outputs/` retains compact reviewed plots, metrics, provenance,
+and the editable history presentation.
+
+The HRLES source workspace's 12+ GB of ParaView surface archives and raw
+VTU/PVTU time sequences are excluded. Case IDs, render provenance, and recovery
+instructions are in `hrles/config/flow360_cases.yaml` and
+`hrles/HANDOFF_EXCLUSIONS.md`.

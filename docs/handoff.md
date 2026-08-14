@@ -24,6 +24,26 @@ The durable state is:
   presentation, and staged copies used to validate the submission.
 - `outputs/run_submission/`: records of continuation and visualization forks.
 
+## HRLES/DDES Continuation Workspace
+
+The repository also contains a curated HRLES handoff under `hrles/`. It keeps
+the nominal F2_D project/mesh IDs, base and continuation chains, raw force and
+residual segments, temporal-convergence evidence, CfVec views, hybrid history
+deck, and extension/time-step-study ledger.
+
+The HRLES snapshot is not equivalent to the locked RANS submission:
+
+- completed local histories cover 17.5 CT for AoA 10-30 and 31.25 CT for AoA
+  35;
+- the reviewed plots report final-3-CT statistics;
+- production extensions for AoA 20, 25, 30, and 35 and matched AoA 35
+  200/400/800-steps-per-CT branches were documented as pending on 2026-08-11;
+- the retained hybrid `004_TC1_H_01/FM.dat` was generated from shorter
+  histories and is clearly marked as a historical draft.
+
+Read `hrles/README.md` and recheck all cloud statuses before promoting any new
+case or replacing the hybrid FM draft.
+
 ## Important Technical Decisions
 
 ### Pitching moment
@@ -62,11 +82,13 @@ a grading rule.
 - Raw or extracted volume archives
 - VTK/PVTU/VTU files
 - Broad regenerable plot directories
+- HRLES ParaView archives and raw VTU/PVTU time sequences
 
-These products were removed from the handoff because they accounted for more
-than 48 GB and can be recovered from cloud case IDs. The original local copies
-are temporarily quarantined under `.local/handoff_archive/2026-08-14/` on the
-machine where the cleanup was performed.
+The excluded RANS products accounted for more than 48 GB; their original local
+copies are temporarily quarantined under
+`.local/handoff_archive/2026-08-14/`. The excluded HRLES surface/ParaView data
+remain in the separate local source workspace and can also be recovered from
+the recorded cloud case IDs.
 
 ## Recommended Next Work
 
@@ -82,6 +104,9 @@ machine where the cleanup was performed.
    and create a new lock version. Never overwrite the old cloud case.
 6. Re-download surface or volume data only for a specific analysis. Keep those
    caches outside Git.
+7. For HRLES, query the pending production/time-step cases, pull completed
+   histories, rerun temporal convergence, and create a reviewed hybrid lock
+   before submission.
 
 ## Local Cleanup Record
 

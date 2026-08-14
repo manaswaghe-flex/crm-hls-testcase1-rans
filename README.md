@@ -1,13 +1,18 @@
-# CRM-HLS / HLPW6 Test Case 1 RANS
+# CRM-HLS / HLPW6 Test Case 1 RANS And HRLES/DDES
 
 Flow360 workflow, provenance data, and submission-validation evidence for the
-CRM High-Lift / HLPW6 Test Case 1 RANS study.
+CRM High-Lift / HLPW6 Test Case 1 RANS and HRLES/DDES studies.
 
 The repository covers four grid families at angles of attack from 10 to 35
 degrees. It includes case submission and continuation tools, the active cloud
 case registry, the locked submission selection, selected force and residual
 histories, HLPW6 exporters, validation plots, FlowViz images, and presentation
 material.
+
+The RANS package is the reviewed, locked submission-validation workflow. The
+separate [`hrles/`](hrles/README.md) mini-workspace contains the scale-resolving
+case chains, completed histories, temporal-convergence evidence, visualization,
+and follow-on run ledger needed to continue the HRLES study.
 
 ## Start Here
 
@@ -22,6 +27,8 @@ material.
    `.dat` file.
 5. Read [the handoff validation](docs/handoff_validation.md) for the checks run
    immediately before publication.
+6. Read [the HRLES handoff](hrles/README.md) before using any hybrid result or
+   running a cloud-capable HRLES script.
 
 ## Quick Setup
 
@@ -61,6 +68,7 @@ stored in Git.
 | `outputs/submission_validation/` | Curated submission evidence, ICC metrics, manifests, and deck |
 | `outputs/volume_slices/` | AoA 15 HeldenMesh D and Pointwise A rendered comparisons and deck |
 | `outputs/run_submission/` | Cloud case-creation and continuation provenance |
+| `hrles/` | Self-contained HRLES/DDES continuation workspace and curated evidence |
 
 See [the script catalog](scripts/README.md) and [the output catalog](outputs/README.md)
 for file-level guidance.
@@ -78,6 +86,18 @@ for file-level guidance.
 
 ICC is advisory. A failure means more iterations may improve the convergence
 evidence; it does not automatically invalidate a result.
+
+## Current HRLES Snapshot
+
+- Nominal grid: Pointwise `R.1.TC1.04.F2_D`
+- Completed histories retained locally: 17.5 CT at AoA 10-30 and 31.25 CT at
+  AoA 35
+- Reporting convention in reviewed plots: mean over the final 3 CT
+- Follow-on production and matched-time-step case IDs: retained in
+  `hrles/config/flow360_cases.yaml`
+- Temporal-convergence conclusion at snapshot: insufficient evidence for a
+  final claim; several production extensions were still pending
+- Hybrid `FM.dat`: retained as a historical draft and explicitly not locked
 
 ## Common Read-Only Commands
 
@@ -100,10 +120,10 @@ used.
 
 ## Result Policy
 
-The repository tracks compact histories, provenance tables, final deliverables,
-and curated evidence. It does not track meshes, credentials, extracted VTK
-trees, or Flow360 surface/volume archives. Those products are reproducible from
-the case IDs in the active registry and submission records.
+The repository tracks compact histories, provenance tables, final RANS
+deliverables, the HRLES continuation dataset, and curated evidence. It does not
+track meshes, credentials, extracted VTK trees, or Flow360 surface/volume
+archives. Those products are reproducible from recorded case IDs.
 
 The local cleanup quarantine is `.local/handoff_archive/2026-08-14/`. It is not
 part of Git and can be removed after the handoff has been independently

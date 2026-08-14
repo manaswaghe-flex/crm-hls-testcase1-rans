@@ -107,3 +107,31 @@ pvpython scripts/plotting_analysis/render_aoa15_d_grid_volume_slices_paraview.py
 
 Raw archives and extracted VTK files are intentionally ignored. Curated PNGs,
 manifests, and the final presentation are tracked.
+
+## HRLES/DDES Workflow
+
+The HRLES mini-workspace has its own path-stable tools and case configuration:
+
+```bash
+# Local analysis only.
+python hrles/scripts/analyze_hrles_temporal_convergence.py --help
+python hrles/scripts/plot_hrles_best_available_force_histories.py --help
+
+# Local export into an explicit staging path.
+python hrles/scripts/export_hlpw6_hybrid_fm_dat.py --help
+
+# Cloud continuation. Always inspect and use --dry-run first.
+python hrles/scripts/fork_unsteady_extend_cases.py --help
+
+# Inspect the local-only result-rebuild option without a Flow360 query.
+python hrles/scripts/pull_new_results_and_regenerate_plots.py \
+  --local-results-only --help
+```
+
+`hrles/scripts/run_unsteady_ddes_400tpc_meters_3500steps.py` submits cases as
+soon as it is executed and has no dry-run mode. It is retained to document the
+base numerical setup, not as a smoke-test command.
+
+The HRLES hybrid FM file is not locked. Export to a temporary or staging path,
+review its diagnostics and temporal window, and only then consider replacing
+the historical draft.

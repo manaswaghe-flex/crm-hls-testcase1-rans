@@ -1,17 +1,18 @@
 PYTHON ?= python
+PYTHON_DIRS = scripts hrles/scripts tests
 
 .PHONY: check compile format format-check test
 
 check: format-check compile test
 
 format:
-	find scripts tests -type f -name '*.py' -exec $(PYTHON) -m black --quiet {} \;
+	find $(PYTHON_DIRS) -type f -name '*.py' -exec $(PYTHON) -m black --quiet {} \;
 
 format-check:
-	find scripts tests -type f -name '*.py' -exec $(PYTHON) -m black --quiet --check {} \;
+	find $(PYTHON_DIRS) -type f -name '*.py' -exec $(PYTHON) -m black --quiet --check {} \;
 
 compile:
-	$(PYTHON) -m compileall -q scripts tests
+	$(PYTHON) -m compileall -q $(PYTHON_DIRS)
 
 test:
 	$(PYTHON) -m pytest

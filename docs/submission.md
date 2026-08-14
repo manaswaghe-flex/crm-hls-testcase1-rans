@@ -64,3 +64,16 @@ hiding them.
 7. Export to a staging directory.
 8. Compare row manifests, checksums, and CMy sidecars.
 9. Promote the staged files only after review.
+
+## HRLES Hybrid Draft
+
+The separate file under
+`hrles/outputs/hlpw6_submission/004_FlexCompute_Flow360/004_TC1_H_01/` is not
+part of the locked RANS package and is not submission-ready. Its values predate
+the longest completed histories retained in the handoff, and additional
+production/time-step cases were still pending in the latest local analysis.
+
+Use `hrles/outputs/hlpw6_submission/README.md` as the required preflight note.
+Do not copy the hybrid FM draft into an official workshop repository until the
+cloud cases are refreshed, temporal convergence is reassessed, and a separate
+hybrid selection lock is reviewed.
