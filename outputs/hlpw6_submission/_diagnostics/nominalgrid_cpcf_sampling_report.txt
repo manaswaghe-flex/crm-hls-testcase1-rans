@@ -1,0 +1,204 @@
+mode: write
+selection lock: outputs/submission_validation/final_submission_case_selection.csv
+parsed pressure rows count: 24 (expected 24)
+
+pressure rows by row_type and element:
+  chordwise Slat: SA, SB, SC, SD, SE, SF, SG
+  chordwise Wing: WA, WB, WC, WD, WE, WF, WG
+  chordwise Flap: FA, FB, FC
+  spanwise Wing: WSA, WSB, WSC, WSD, WSE, WSF
+  spanwise Flap: FSF
+
+AoA/case mapping:
+  AoA 10: tc1_f4_F2_D_aoa10
+  AoA 15: tc1_f4_F2_D_aoa15
+  AoA 20: tc1_f4_F2_D_aoa20
+  AoA 25: tc1_f4_F2_D_aoa25
+  AoA 30: tc1_f4_F2_D_aoa30
+  AoA 35: tc1_f4_F2_D_aoa35_20k
+
+surface files read per case and inferred/configured mapping:
+  tc1_f4_F2_D_aoa10:
+    surface_1.pvtu: bounds=(28.3842, 59.0581, 3.64523, 36.6439, -3.61798, 0.539497); arrays=Cf;CfVec;Cp;yPlus; inferred=Flap; configured=Flap; status=configured
+    surface_2.pvtu: bounds=(25.2308, 57.3089, 3.6, 36, -0.317692, 0.850228); arrays=Cf;CfVec;Cp;yPlus; inferred=Other; configured=Other; status=configured
+    surface_3.pvtu: bounds=(-2.78927, 55.4673, -2.28996e-08, 72.0004, -3.19221, 0.0720015); arrays=Cf;CfVec;Cp;yPlus; inferred=Slat; configured=Slat; status=configured
+    surface_4.pvtu: bounds=(5.32073, 53.3024, 5.61433, 66.3639, -2.91345, -0.775151); arrays=Cf;CfVec;Cp;yPlus; inferred=Other; configured=Other; status=configured
+    surface_6.pvtu: bounds=(1.38459, 84.6275, -2.28996e-08, 73.4038, -1.21444, 1.65471); arrays=Cf;CfVec;Cp;yPlus; inferred=Wing; configured=Wing; status=configured
+  tc1_f4_F2_D_aoa15:
+    surface_1.pvtu: bounds=(28.3842, 59.0581, 3.64523, 36.6439, -3.61798, 0.539497); arrays=Cf;CfVec;Cp;yPlus; inferred=Flap; configured=Flap; status=configured
+    surface_2.pvtu: bounds=(25.2308, 57.3089, 3.6, 36, -0.317692, 0.850228); arrays=Cf;CfVec;Cp;yPlus; inferred=Other; configured=Other; status=configured
+    surface_3.pvtu: bounds=(-2.78927, 55.4673, -2.28996e-08, 72.0004, -3.19221, 0.0720015); arrays=Cf;CfVec;Cp;yPlus; inferred=Slat; configured=Slat; status=configured
+    surface_4.pvtu: bounds=(5.32073, 53.3024, 5.61433, 66.3639, -2.91345, -0.775151); arrays=Cf;CfVec;Cp;yPlus; inferred=Other; configured=Other; status=configured
+    surface_6.pvtu: bounds=(1.38459, 84.6275, -2.28996e-08, 73.4038, -1.21444, 1.65471); arrays=Cf;CfVec;Cp;yPlus; inferred=Wing; configured=Wing; status=configured
+  tc1_f4_F2_D_aoa20:
+    surface_1.pvtu: bounds=(28.3842, 59.0581, 3.64523, 36.6439, -3.61798, 0.539497); arrays=Cf;CfVec;Cp;yPlus; inferred=Flap; configured=Flap; status=configured
+    surface_2.pvtu: bounds=(25.2308, 57.3089, 3.6, 36, -0.317692, 0.850228); arrays=Cf;CfVec;Cp;yPlus; inferred=Other; configured=Other; status=configured
+    surface_3.pvtu: bounds=(-2.78927, 55.4673, -2.28996e-08, 72.0004, -3.19221, 0.0720015); arrays=Cf;CfVec;Cp;yPlus; inferred=Slat; configured=Slat; status=configured
+    surface_4.pvtu: bounds=(5.32073, 53.3024, 5.61433, 66.3639, -2.91345, -0.775151); arrays=Cf;CfVec;Cp;yPlus; inferred=Other; configured=Other; status=configured
+    surface_6.pvtu: bounds=(1.38459, 84.6275, -2.28996e-08, 73.4038, -1.21444, 1.65471); arrays=Cf;CfVec;Cp;yPlus; inferred=Wing; configured=Wing; status=configured
+  tc1_f4_F2_D_aoa25:
+    surface_1.pvtu: bounds=(28.3842, 59.0581, 3.64523, 36.6439, -3.61798, 0.539497); arrays=Cf;CfVec;Cp;yPlus; inferred=Flap; configured=Flap; status=configured
+    surface_2.pvtu: bounds=(25.2308, 57.3089, 3.6, 36, -0.317692, 0.850228); arrays=Cf;CfVec;Cp;yPlus; inferred=Other; configured=Other; status=configured
+    surface_3.pvtu: bounds=(-2.78927, 55.4673, -2.28996e-08, 72.0004, -3.19221, 0.0720015); arrays=Cf;CfVec;Cp;yPlus; inferred=Slat; configured=Slat; status=configured
+    surface_4.pvtu: bounds=(5.32073, 53.3024, 5.61433, 66.3639, -2.91345, -0.775151); arrays=Cf;CfVec;Cp;yPlus; inferred=Other; configured=Other; status=configured
+    surface_6.pvtu: bounds=(1.38459, 84.6275, -2.28996e-08, 73.4038, -1.21444, 1.65471); arrays=Cf;CfVec;Cp;yPlus; inferred=Wing; configured=Wing; status=configured
+  tc1_f4_F2_D_aoa30:
+    surface_1.pvtu: bounds=(28.3842, 59.0581, 3.64523, 36.6439, -3.61798, 0.539497); arrays=Cf;CfVec;Cp;yPlus; inferred=Flap; configured=Flap; status=configured
+    surface_2.pvtu: bounds=(25.2308, 57.3089, 3.6, 36, -0.317692, 0.850228); arrays=Cf;CfVec;Cp;yPlus; inferred=Other; configured=Other; status=configured
+    surface_3.pvtu: bounds=(-2.78927, 55.4673, -2.28996e-08, 72.0004, -3.19221, 0.0720015); arrays=Cf;CfVec;Cp;yPlus; inferred=Slat; configured=Slat; status=configured
+    surface_4.pvtu: bounds=(5.32073, 53.3024, 5.61433, 66.3639, -2.91345, -0.775151); arrays=Cf;CfVec;Cp;yPlus; inferred=Other; configured=Other; status=configured
+    surface_6.pvtu: bounds=(1.38459, 84.6275, -2.28996e-08, 73.4038, -1.21444, 1.65471); arrays=Cf;CfVec;Cp;yPlus; inferred=Wing; configured=Wing; status=configured
+  tc1_f4_F2_D_aoa35_20k:
+    surface_1.pvtu: bounds=(28.3842, 59.0581, 3.64523, 36.6439, -3.61798, 0.539497); arrays=Cf;CfVec;Cp;yPlus; inferred=Flap; configured=Flap; status=configured
+    surface_2.pvtu: bounds=(25.2308, 57.3089, 3.6, 36, -0.317692, 0.850228); arrays=Cf;CfVec;Cp;yPlus; inferred=Other; configured=Other; status=configured
+    surface_3.pvtu: bounds=(-2.78927, 55.4673, -2.28996e-08, 72.0004, -3.19221, 0.0720015); arrays=Cf;CfVec;Cp;yPlus; inferred=Slat; configured=Slat; status=configured
+    surface_4.pvtu: bounds=(5.32073, 53.3024, 5.61433, 66.3639, -2.91345, -0.775151); arrays=Cf;CfVec;Cp;yPlus; inferred=Other; configured=Other; status=configured
+    surface_6.pvtu: bounds=(1.38459, 84.6275, -2.28996e-08, 73.4038, -1.21444, 1.65471); arrays=Cf;CfVec;Cp;yPlus; inferred=Wing; configured=Wing; status=configured
+
+per AoA/belt sampled point counts:
+  AoA 10 SA: 407 points; x=(5.83109,9.96572) y=(11.2195,12.0272) z=(-3.19221,0.0720015); projection_distance=1.7261266e-05; status=sampled
+  AoA 10 SB: 362 points; x=(11.0257,15.1604) y=(18.0675,18.8752) z=(-3.19221,0.0720015); projection_distance=1.7026417e-05; status=sampled
+  AoA 10 SC: 399 points; x=(23.278,27.4126) y=(34.2195,35.0272) z=(-3.19221,0.0720015); projection_distance=1.6458592e-05; status=sampled
+  AoA 10 SD: 388 points; x=(32.3807,36.5154) y=(46.2195,47.0272) z=(-3.19221,0.0720015); projection_distance=1.6030359e-05; status=sampled
+  AoA 10 SE: 409 points; x=(36.8593,40.9939) y=(52.1235,52.9312) z=(-3.19221,0.0720015); projection_distance=1.5828732e-05; status=sampled
+  AoA 10 SF: 392 points; x=(41.4835,45.6181) y=(58.2195,59.0272) z=(-3.19221,0.0720015); projection_distance=1.5610991e-05; status=sampled
+  AoA 10 SG: 404 points; x=(49.8277,53.9623) y=(69.2195,70.0272) z=(-3.19221,0.0720015); projection_distance=1.5227685e-05; status=sampled
+  AoA 10 WA: 536 points; x=(8.9702,33.4606) y=(10,10) z=(-1.21425,1.65469); projection_distance=0; status=sampled
+  AoA 10 WB: 516 points; x=(14.1648,38.6552) y=(16.848,16.848) z=(-1.21433,1.65471); projection_distance=0; status=sampled
+  AoA 10 WC: 563 points; x=(26.4171,50.9075) y=(33,33) z=(-1.2144,1.65471); projection_distance=0; status=sampled
+  AoA 10 WD: 738 points; x=(35.5199,64.1359) y=(45,45) z=(-1.21442,1.65469); projection_distance=0; status=sampled
+  AoA 10 WE: 974 points; x=(39.9984,68.6145) y=(50.904,50.904) z=(-1.21443,1.6547); projection_distance=0; status=sampled
+  AoA 10 WF: 782 points; x=(44.6226,73.2387) y=(57,57) z=(-1.21443,1.65461); projection_distance=0; status=sampled
+  AoA 10 WG: 847 points; x=(52.9668,81.5828) y=(68,68) z=(-1.21439,1.6547); projection_distance=0; status=sampled
+  AoA 10 FA: 309 points; x=(33.1966,38.855) y=(10,10) z=(-3.61797,0.539443); projection_distance=0; status=sampled
+  AoA 10 FB: 315 points; x=(38.3912,44.0496) y=(16.848,16.848) z=(-3.61797,0.539442); projection_distance=0; status=sampled
+  AoA 10 FC: 333 points; x=(50.6435,56.3019) y=(33,33) z=(-3.61798,0.539438); projection_distance=0; status=sampled
+  AoA 10 WSA: 1280 points; x=(5.1354,59.3395) y=(1.0349,72.4915) z=(1.09503,1.15504); projection_distance=0.00028960353; status=sampled
+  AoA 10 WSB: 1169 points; x=(9.46992,63.6716) y=(1.01568,72.4691) z=(1.47611,1.54279); projection_distance=0.00042064613; status=sampled
+  AoA 10 WSC: 1129 points; x=(13.824,68.0345) y=(1.02053,72.4856) z=(1.57695,1.65275); projection_distance=0.00013089627; status=sampled
+  AoA 10 WSD: 1047 points; x=(18.2321,72.4536) y=(1.01731,72.4968) z=(1.49348,1.59602); projection_distance=0.00035595349; status=sampled
+  AoA 10 WSE: 1018 points; x=(22.5456,76.7525) y=(1.01005,72.4703) z=(1.1686,1.33405); projection_distance=0.00045284612; status=sampled
+  AoA 10 WSF: 608 points; x=(53.7982,81.2964) y=(36,72.2506) z=(0.421077,0.765282); projection_distance=1.4413827e-05; status=sampled
+  AoA 10 FSF: 1306 points; x=(29.2787,53.7127) y=(3.67623,35.8873) z=(-0.287821,0.507222); projection_distance=1.9116126e-05; status=sampled
+  AoA 15 SA: 407 points; x=(5.83109,9.96572) y=(11.2195,12.0272) z=(-3.19221,0.0720015); projection_distance=1.7261266e-05; status=sampled
+  AoA 15 SB: 362 points; x=(11.0257,15.1604) y=(18.0675,18.8752) z=(-3.19221,0.0720015); projection_distance=1.7026417e-05; status=sampled
+  AoA 15 SC: 399 points; x=(23.278,27.4126) y=(34.2195,35.0272) z=(-3.19221,0.0720015); projection_distance=1.6458592e-05; status=sampled
+  AoA 15 SD: 388 points; x=(32.3807,36.5154) y=(46.2195,47.0272) z=(-3.19221,0.0720015); projection_distance=1.6030359e-05; status=sampled
+  AoA 15 SE: 409 points; x=(36.8593,40.9939) y=(52.1235,52.9312) z=(-3.19221,0.0720015); projection_distance=1.5828732e-05; status=sampled
+  AoA 15 SF: 392 points; x=(41.4835,45.6181) y=(58.2195,59.0272) z=(-3.19221,0.0720015); projection_distance=1.5610991e-05; status=sampled
+  AoA 15 SG: 404 points; x=(49.8277,53.9623) y=(69.2195,70.0272) z=(-3.19221,0.0720015); projection_distance=1.5227685e-05; status=sampled
+  AoA 15 WA: 536 points; x=(8.9702,33.4606) y=(10,10) z=(-1.21425,1.65469); projection_distance=0; status=sampled
+  AoA 15 WB: 516 points; x=(14.1648,38.6552) y=(16.848,16.848) z=(-1.21433,1.65471); projection_distance=0; status=sampled
+  AoA 15 WC: 563 points; x=(26.4171,50.9075) y=(33,33) z=(-1.2144,1.65471); projection_distance=0; status=sampled
+  AoA 15 WD: 738 points; x=(35.5199,64.1359) y=(45,45) z=(-1.21442,1.65469); projection_distance=0; status=sampled
+  AoA 15 WE: 974 points; x=(39.9984,68.6145) y=(50.904,50.904) z=(-1.21443,1.6547); projection_distance=0; status=sampled
+  AoA 15 WF: 782 points; x=(44.6226,73.2387) y=(57,57) z=(-1.21443,1.65461); projection_distance=0; status=sampled
+  AoA 15 WG: 847 points; x=(52.9668,81.5828) y=(68,68) z=(-1.21439,1.6547); projection_distance=0; status=sampled
+  AoA 15 FA: 309 points; x=(33.1966,38.855) y=(10,10) z=(-3.61797,0.539443); projection_distance=0; status=sampled
+  AoA 15 FB: 315 points; x=(38.3912,44.0496) y=(16.848,16.848) z=(-3.61797,0.539442); projection_distance=0; status=sampled
+  AoA 15 FC: 333 points; x=(50.6435,56.3019) y=(33,33) z=(-3.61798,0.539438); projection_distance=0; status=sampled
+  AoA 15 WSA: 1280 points; x=(5.1354,59.3395) y=(1.0349,72.4915) z=(1.09503,1.15504); projection_distance=0.00028960353; status=sampled
+  AoA 15 WSB: 1169 points; x=(9.46992,63.6716) y=(1.01568,72.4691) z=(1.47611,1.54279); projection_distance=0.00042064613; status=sampled
+  AoA 15 WSC: 1129 points; x=(13.824,68.0345) y=(1.02053,72.4856) z=(1.57695,1.65275); projection_distance=0.00013089627; status=sampled
+  AoA 15 WSD: 1047 points; x=(18.2321,72.4536) y=(1.01731,72.4968) z=(1.49348,1.59602); projection_distance=0.00035595349; status=sampled
+  AoA 15 WSE: 1018 points; x=(22.5456,76.7525) y=(1.01005,72.4703) z=(1.1686,1.33405); projection_distance=0.00045284612; status=sampled
+  AoA 15 WSF: 608 points; x=(53.7982,81.2964) y=(36,72.2506) z=(0.421077,0.765282); projection_distance=1.4413827e-05; status=sampled
+  AoA 15 FSF: 1306 points; x=(29.2787,53.7127) y=(3.67623,35.8873) z=(-0.287821,0.507222); projection_distance=1.9116126e-05; status=sampled
+  AoA 20 SA: 407 points; x=(5.83109,9.96572) y=(11.2195,12.0272) z=(-3.19221,0.0720015); projection_distance=1.7261266e-05; status=sampled
+  AoA 20 SB: 362 points; x=(11.0257,15.1604) y=(18.0675,18.8752) z=(-3.19221,0.0720015); projection_distance=1.7026417e-05; status=sampled
+  AoA 20 SC: 399 points; x=(23.278,27.4126) y=(34.2195,35.0272) z=(-3.19221,0.0720015); projection_distance=1.6458592e-05; status=sampled
+  AoA 20 SD: 388 points; x=(32.3807,36.5154) y=(46.2195,47.0272) z=(-3.19221,0.0720015); projection_distance=1.6030359e-05; status=sampled
+  AoA 20 SE: 409 points; x=(36.8593,40.9939) y=(52.1235,52.9312) z=(-3.19221,0.0720015); projection_distance=1.5828732e-05; status=sampled
+  AoA 20 SF: 392 points; x=(41.4835,45.6181) y=(58.2195,59.0272) z=(-3.19221,0.0720015); projection_distance=1.5610991e-05; status=sampled
+  AoA 20 SG: 404 points; x=(49.8277,53.9623) y=(69.2195,70.0272) z=(-3.19221,0.0720015); projection_distance=1.5227685e-05; status=sampled
+  AoA 20 WA: 536 points; x=(8.9702,33.4606) y=(10,10) z=(-1.21425,1.65469); projection_distance=0; status=sampled
+  AoA 20 WB: 516 points; x=(14.1648,38.6552) y=(16.848,16.848) z=(-1.21433,1.65471); projection_distance=0; status=sampled
+  AoA 20 WC: 563 points; x=(26.4171,50.9075) y=(33,33) z=(-1.2144,1.65471); projection_distance=0; status=sampled
+  AoA 20 WD: 738 points; x=(35.5199,64.1359) y=(45,45) z=(-1.21442,1.65469); projection_distance=0; status=sampled
+  AoA 20 WE: 974 points; x=(39.9984,68.6145) y=(50.904,50.904) z=(-1.21443,1.6547); projection_distance=0; status=sampled
+  AoA 20 WF: 782 points; x=(44.6226,73.2387) y=(57,57) z=(-1.21443,1.65461); projection_distance=0; status=sampled
+  AoA 20 WG: 847 points; x=(52.9668,81.5828) y=(68,68) z=(-1.21439,1.6547); projection_distance=0; status=sampled
+  AoA 20 FA: 309 points; x=(33.1966,38.855) y=(10,10) z=(-3.61797,0.539443); projection_distance=0; status=sampled
+  AoA 20 FB: 315 points; x=(38.3912,44.0496) y=(16.848,16.848) z=(-3.61797,0.539442); projection_distance=0; status=sampled
+  AoA 20 FC: 333 points; x=(50.6435,56.3019) y=(33,33) z=(-3.61798,0.539438); projection_distance=0; status=sampled
+  AoA 20 WSA: 1280 points; x=(5.1354,59.3395) y=(1.0349,72.4915) z=(1.09503,1.15504); projection_distance=0.00028960353; status=sampled
+  AoA 20 WSB: 1169 points; x=(9.46992,63.6716) y=(1.01568,72.4691) z=(1.47611,1.54279); projection_distance=0.00042064613; status=sampled
+  AoA 20 WSC: 1129 points; x=(13.824,68.0345) y=(1.02053,72.4856) z=(1.57695,1.65275); projection_distance=0.00013089627; status=sampled
+  AoA 20 WSD: 1047 points; x=(18.2321,72.4536) y=(1.01731,72.4968) z=(1.49348,1.59602); projection_distance=0.00035595349; status=sampled
+  AoA 20 WSE: 1018 points; x=(22.5456,76.7525) y=(1.01005,72.4703) z=(1.1686,1.33405); projection_distance=0.00045284612; status=sampled
+  AoA 20 WSF: 608 points; x=(53.7982,81.2964) y=(36,72.2506) z=(0.421077,0.765282); projection_distance=1.4413827e-05; status=sampled
+  AoA 20 FSF: 1306 points; x=(29.2787,53.7127) y=(3.67623,35.8873) z=(-0.287821,0.507222); projection_distance=1.9116126e-05; status=sampled
+  AoA 25 SA: 407 points; x=(5.83109,9.96572) y=(11.2195,12.0272) z=(-3.19221,0.0720015); projection_distance=1.7261266e-05; status=sampled
+  AoA 25 SB: 362 points; x=(11.0257,15.1604) y=(18.0675,18.8752) z=(-3.19221,0.0720015); projection_distance=1.7026417e-05; status=sampled
+  AoA 25 SC: 399 points; x=(23.278,27.4126) y=(34.2195,35.0272) z=(-3.19221,0.0720015); projection_distance=1.6458592e-05; status=sampled
+  AoA 25 SD: 388 points; x=(32.3807,36.5154) y=(46.2195,47.0272) z=(-3.19221,0.0720015); projection_distance=1.6030359e-05; status=sampled
+  AoA 25 SE: 409 points; x=(36.8593,40.9939) y=(52.1235,52.9312) z=(-3.19221,0.0720015); projection_distance=1.5828732e-05; status=sampled
+  AoA 25 SF: 392 points; x=(41.4835,45.6181) y=(58.2195,59.0272) z=(-3.19221,0.0720015); projection_distance=1.5610991e-05; status=sampled
+  AoA 25 SG: 404 points; x=(49.8277,53.9623) y=(69.2195,70.0272) z=(-3.19221,0.0720015); projection_distance=1.5227685e-05; status=sampled
+  AoA 25 WA: 536 points; x=(8.9702,33.4606) y=(10,10) z=(-1.21425,1.65469); projection_distance=0; status=sampled
+  AoA 25 WB: 516 points; x=(14.1648,38.6552) y=(16.848,16.848) z=(-1.21433,1.65471); projection_distance=0; status=sampled
+  AoA 25 WC: 563 points; x=(26.4171,50.9075) y=(33,33) z=(-1.2144,1.65471); projection_distance=0; status=sampled
+  AoA 25 WD: 738 points; x=(35.5199,64.1359) y=(45,45) z=(-1.21442,1.65469); projection_distance=0; status=sampled
+  AoA 25 WE: 974 points; x=(39.9984,68.6145) y=(50.904,50.904) z=(-1.21443,1.6547); projection_distance=0; status=sampled
+  AoA 25 WF: 782 points; x=(44.6226,73.2387) y=(57,57) z=(-1.21443,1.65461); projection_distance=0; status=sampled
+  AoA 25 WG: 847 points; x=(52.9668,81.5828) y=(68,68) z=(-1.21439,1.6547); projection_distance=0; status=sampled
+  AoA 25 FA: 309 points; x=(33.1966,38.855) y=(10,10) z=(-3.61797,0.539443); projection_distance=0; status=sampled
+  AoA 25 FB: 315 points; x=(38.3912,44.0496) y=(16.848,16.848) z=(-3.61797,0.539442); projection_distance=0; status=sampled
+  AoA 25 FC: 333 points; x=(50.6435,56.3019) y=(33,33) z=(-3.61798,0.539438); projection_distance=0; status=sampled
+  AoA 25 WSA: 1280 points; x=(5.1354,59.3395) y=(1.0349,72.4915) z=(1.09503,1.15504); projection_distance=0.00028960353; status=sampled
+  AoA 25 WSB: 1169 points; x=(9.46992,63.6716) y=(1.01568,72.4691) z=(1.47611,1.54279); projection_distance=0.00042064613; status=sampled
+  AoA 25 WSC: 1129 points; x=(13.824,68.0345) y=(1.02053,72.4856) z=(1.57695,1.65275); projection_distance=0.00013089627; status=sampled
+  AoA 25 WSD: 1047 points; x=(18.2321,72.4536) y=(1.01731,72.4968) z=(1.49348,1.59602); projection_distance=0.00035595349; status=sampled
+  AoA 25 WSE: 1018 points; x=(22.5456,76.7525) y=(1.01005,72.4703) z=(1.1686,1.33405); projection_distance=0.00045284612; status=sampled
+  AoA 25 WSF: 608 points; x=(53.7982,81.2964) y=(36,72.2506) z=(0.421077,0.765282); projection_distance=1.4413827e-05; status=sampled
+  AoA 25 FSF: 1306 points; x=(29.2787,53.7127) y=(3.67623,35.8873) z=(-0.287821,0.507222); projection_distance=1.9116126e-05; status=sampled
+  AoA 30 SA: 407 points; x=(5.83109,9.96572) y=(11.2195,12.0272) z=(-3.19221,0.0720015); projection_distance=1.7261266e-05; status=sampled
+  AoA 30 SB: 362 points; x=(11.0257,15.1604) y=(18.0675,18.8752) z=(-3.19221,0.0720015); projection_distance=1.7026417e-05; status=sampled
+  AoA 30 SC: 399 points; x=(23.278,27.4126) y=(34.2195,35.0272) z=(-3.19221,0.0720015); projection_distance=1.6458592e-05; status=sampled
+  AoA 30 SD: 388 points; x=(32.3807,36.5154) y=(46.2195,47.0272) z=(-3.19221,0.0720015); projection_distance=1.6030359e-05; status=sampled
+  AoA 30 SE: 409 points; x=(36.8593,40.9939) y=(52.1235,52.9312) z=(-3.19221,0.0720015); projection_distance=1.5828732e-05; status=sampled
+  AoA 30 SF: 392 points; x=(41.4835,45.6181) y=(58.2195,59.0272) z=(-3.19221,0.0720015); projection_distance=1.5610991e-05; status=sampled
+  AoA 30 SG: 404 points; x=(49.8277,53.9623) y=(69.2195,70.0272) z=(-3.19221,0.0720015); projection_distance=1.5227685e-05; status=sampled
+  AoA 30 WA: 536 points; x=(8.9702,33.4606) y=(10,10) z=(-1.21425,1.65469); projection_distance=0; status=sampled
+  AoA 30 WB: 516 points; x=(14.1648,38.6552) y=(16.848,16.848) z=(-1.21433,1.65471); projection_distance=0; status=sampled
+  AoA 30 WC: 563 points; x=(26.4171,50.9075) y=(33,33) z=(-1.2144,1.65471); projection_distance=0; status=sampled
+  AoA 30 WD: 738 points; x=(35.5199,64.1359) y=(45,45) z=(-1.21442,1.65469); projection_distance=0; status=sampled
+  AoA 30 WE: 974 points; x=(39.9984,68.6145) y=(50.904,50.904) z=(-1.21443,1.6547); projection_distance=0; status=sampled
+  AoA 30 WF: 782 points; x=(44.6226,73.2387) y=(57,57) z=(-1.21443,1.65461); projection_distance=0; status=sampled
+  AoA 30 WG: 847 points; x=(52.9668,81.5828) y=(68,68) z=(-1.21439,1.6547); projection_distance=0; status=sampled
+  AoA 30 FA: 309 points; x=(33.1966,38.855) y=(10,10) z=(-3.61797,0.539443); projection_distance=0; status=sampled
+  AoA 30 FB: 315 points; x=(38.3912,44.0496) y=(16.848,16.848) z=(-3.61797,0.539442); projection_distance=0; status=sampled
+  AoA 30 FC: 333 points; x=(50.6435,56.3019) y=(33,33) z=(-3.61798,0.539438); projection_distance=0; status=sampled
+  AoA 30 WSA: 1280 points; x=(5.1354,59.3395) y=(1.0349,72.4915) z=(1.09503,1.15504); projection_distance=0.00028960353; status=sampled
+  AoA 30 WSB: 1169 points; x=(9.46992,63.6716) y=(1.01568,72.4691) z=(1.47611,1.54279); projection_distance=0.00042064613; status=sampled
+  AoA 30 WSC: 1129 points; x=(13.824,68.0345) y=(1.02053,72.4856) z=(1.57695,1.65275); projection_distance=0.00013089627; status=sampled
+  AoA 30 WSD: 1047 points; x=(18.2321,72.4536) y=(1.01731,72.4968) z=(1.49348,1.59602); projection_distance=0.00035595349; status=sampled
+  AoA 30 WSE: 1018 points; x=(22.5456,76.7525) y=(1.01005,72.4703) z=(1.1686,1.33405); projection_distance=0.00045284612; status=sampled
+  AoA 30 WSF: 608 points; x=(53.7982,81.2964) y=(36,72.2506) z=(0.421077,0.765282); projection_distance=1.4413827e-05; status=sampled
+  AoA 30 FSF: 1306 points; x=(29.2787,53.7127) y=(3.67623,35.8873) z=(-0.287821,0.507222); projection_distance=1.9116126e-05; status=sampled
+  AoA 35 SA: 407 points; x=(5.83109,9.96572) y=(11.2195,12.0272) z=(-3.19221,0.0720015); projection_distance=1.7261266e-05; status=sampled
+  AoA 35 SB: 362 points; x=(11.0257,15.1604) y=(18.0675,18.8752) z=(-3.19221,0.0720015); projection_distance=1.7026417e-05; status=sampled
+  AoA 35 SC: 399 points; x=(23.278,27.4126) y=(34.2195,35.0272) z=(-3.19221,0.0720015); projection_distance=1.6458592e-05; status=sampled
+  AoA 35 SD: 388 points; x=(32.3807,36.5154) y=(46.2195,47.0272) z=(-3.19221,0.0720015); projection_distance=1.6030359e-05; status=sampled
+  AoA 35 SE: 409 points; x=(36.8593,40.9939) y=(52.1235,52.9312) z=(-3.19221,0.0720015); projection_distance=1.5828732e-05; status=sampled
+  AoA 35 SF: 392 points; x=(41.4835,45.6181) y=(58.2195,59.0272) z=(-3.19221,0.0720015); projection_distance=1.5610991e-05; status=sampled
+  AoA 35 SG: 404 points; x=(49.8277,53.9623) y=(69.2195,70.0272) z=(-3.19221,0.0720015); projection_distance=1.5227685e-05; status=sampled
+  AoA 35 WA: 536 points; x=(8.9702,33.4606) y=(10,10) z=(-1.21425,1.65469); projection_distance=0; status=sampled
+  AoA 35 WB: 516 points; x=(14.1648,38.6552) y=(16.848,16.848) z=(-1.21433,1.65471); projection_distance=0; status=sampled
+  AoA 35 WC: 563 points; x=(26.4171,50.9075) y=(33,33) z=(-1.2144,1.65471); projection_distance=0; status=sampled
+  AoA 35 WD: 738 points; x=(35.5199,64.1359) y=(45,45) z=(-1.21442,1.65469); projection_distance=0; status=sampled
+  AoA 35 WE: 974 points; x=(39.9984,68.6145) y=(50.904,50.904) z=(-1.21443,1.6547); projection_distance=0; status=sampled
+  AoA 35 WF: 782 points; x=(44.6226,73.2387) y=(57,57) z=(-1.21443,1.65461); projection_distance=0; status=sampled
+  AoA 35 WG: 847 points; x=(52.9668,81.5828) y=(68,68) z=(-1.21439,1.6547); projection_distance=0; status=sampled
+  AoA 35 FA: 309 points; x=(33.1966,38.855) y=(10,10) z=(-3.61797,0.539443); projection_distance=0; status=sampled
+  AoA 35 FB: 315 points; x=(38.3912,44.0496) y=(16.848,16.848) z=(-3.61797,0.539442); projection_distance=0; status=sampled
+  AoA 35 FC: 333 points; x=(50.6435,56.3019) y=(33,33) z=(-3.61798,0.539438); projection_distance=0; status=sampled
+  AoA 35 WSA: 1280 points; x=(5.1354,59.3395) y=(1.0349,72.4915) z=(1.09503,1.15504); projection_distance=0.00028960353; status=sampled
+  AoA 35 WSB: 1169 points; x=(9.46992,63.6716) y=(1.01568,72.4691) z=(1.47611,1.54279); projection_distance=0.00042064613; status=sampled
+  AoA 35 WSC: 1129 points; x=(13.824,68.0345) y=(1.02053,72.4856) z=(1.57695,1.65275); projection_distance=0.00013089627; status=sampled
+  AoA 35 WSD: 1047 points; x=(18.2321,72.4536) y=(1.01731,72.4968) z=(1.49348,1.59602); projection_distance=0.00035595349; status=sampled
+  AoA 35 WSE: 1018 points; x=(22.5456,76.7525) y=(1.01005,72.4703) z=(1.1686,1.33405); projection_distance=0.00045284612; status=sampled
+  AoA 35 WSF: 608 points; x=(53.7982,81.2964) y=(36,72.2506) z=(0.421077,0.765282); projection_distance=1.4413827e-05; status=sampled
+  AoA 35 FSF: 1306 points; x=(29.2787,53.7127) y=(3.67623,35.8873) z=(-0.287821,0.507222); projection_distance=1.9116126e-05; status=sampled
+
+warnings: 0

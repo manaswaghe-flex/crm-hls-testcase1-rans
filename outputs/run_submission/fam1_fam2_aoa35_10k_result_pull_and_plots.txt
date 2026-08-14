@@ -1,0 +1,32 @@
+Family 1 / Family 2 AoA 35 10k result pull and plot summary
+
+Commands used:
+- source .flow_env/bin/activate
+- python scripts/operations/check_case_status.py --case-name tc1_f1_3f_aoa35_10k
+- python scripts/operations/check_case_status.py --case-name tc1_f2_4f_aoa35_10k
+- python scripts/plotting_analysis/plot_convergence_histories.py --help
+- inline Python helper: exact case-id pull via case.results.total_forces.as_dataframe() and case.results.nonlinear_residuals.as_dataframe()
+- inline Python plotting helper: generated AoA 35 2k/10k/20k lunch-and-learn comparison plots
+
+Cases:
+- tc1_f1_3f_aoa35_10k (case-ad220e1a-b49d-48c6-afcc-4bc07a97c62f): status=completed, force_rows=1001, residual_rows=1001, final_pseudo_step=9999.0, CL=2.05346770534547, CD=0.547739525010978, CMy=0.0222762329623684
+- tc1_f2_4f_aoa35_10k (case-f03f592b-a0c5-421b-a5a4-ba81c1a1d2aa): status=completed, force_rows=1001, residual_rows=1001, final_pseudo_step=9999.0, CL=1.59817133959976, CD=0.5963219754349, CMy=0.041515414603767
+
+Plots written:
+- outputs/convergence/combined/forces/aoa35_long_run_all_families/forces_family1_3f_aoa35_2k_vs_10k_CL.png
+- outputs/convergence/combined/forces/aoa35_long_run_all_families/forces_family1_3f_aoa35_2k_vs_10k_CD.png
+- outputs/convergence/combined/forces/aoa35_long_run_all_families/forces_family1_3f_aoa35_2k_vs_10k_CMy.png
+- outputs/convergence/combined/residuals/aoa35_long_run_all_families/residuals_family1_3f_aoa35_2k_vs_10k.png
+- outputs/convergence/combined/forces/aoa35_long_run_all_families/forces_family2_4f_aoa35_2k_vs_10k_CL.png
+- outputs/convergence/combined/forces/aoa35_long_run_all_families/forces_family2_4f_aoa35_2k_vs_10k_CD.png
+- outputs/convergence/combined/forces/aoa35_long_run_all_families/forces_family2_4f_aoa35_2k_vs_10k_CMy.png
+- outputs/convergence/combined/residuals/aoa35_long_run_all_families/residuals_family2_4f_aoa35_2k_vs_10k.png
+- outputs/convergence/combined/forces/aoa35_long_run_all_families/forces_largest_meshes_aoa35_2k_10k_20k_CL.png
+- outputs/convergence/combined/forces/aoa35_long_run_all_families/forces_largest_meshes_aoa35_2k_10k_20k_CD.png
+- outputs/convergence/combined/forces/aoa35_long_run_all_families/forces_largest_meshes_aoa35_2k_10k_20k_CMy.png
+
+Missing/skipped curves:
+- none
+
+CSV summary: outputs/run_submission/fam1_fam2_aoa35_10k_result_pull_and_plots.csv
+Text summary: outputs/run_submission/fam1_fam2_aoa35_10k_result_pull_and_plots.txt

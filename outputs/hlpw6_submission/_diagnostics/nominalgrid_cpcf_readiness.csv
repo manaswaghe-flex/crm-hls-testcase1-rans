@@ -1,0 +1,7 @@
+aoa_deg,candidate_cases,selected_case,case_id,registry_status,surface_paths,tar_gz_count,vtu_count,pvtu_count,csv_count,other_count,tar_members,tar_sample,vtk_inspected,point_arrays,cell_arrays,has_pressure_like,has_skin_friction_like,ready_for_cpcf_raw_surface
+10,tc1_f4_F2_D_aoa10,tc1_f4_F2_D_aoa10,case-73a81257-5f0b-4c32-ba29-46a0259f8ce4,found,,0,0,0,0,0,,,,,,False,False,False
+15,tc1_f4_F2_D_aoa15,tc1_f4_F2_D_aoa15,case-1d55bfd2-8236-4a26-84b0-75856cc8bdfc,found,,0,0,0,0,0,,,,,,False,False,False
+20,tc1_f4_F2_D_aoa20,tc1_f4_F2_D_aoa20,case-b0d080c6-20fd-4ae8-819a-a7c4cee16f5a,found,,0,0,0,0,0,,,,,,False,False,False
+25,tc1_f4_F2_D_aoa25,tc1_f4_F2_D_aoa25,case-2724953f-e6d6-4237-a440-66f5f3a97932,found,,0,0,0,0,0,,,,,,False,False,False
+30,tc1_f4_F2_D_aoa30,tc1_f4_F2_D_aoa30,case-1d5426ff-9cfe-4518-95e3-5e5d38f8bd69,found,,0,0,0,0,0,,,,,,False,False,False
+35,tc1_f4_F2_D_aoa35_20k;tc1_f4_F2_D_aoa35_10k;tc1_f4_F2_D_aoa35,tc1_f4_F2_D_aoa35_20k,case-6c7bb442-366c-4f17-a768-46fb30fcea66,found,,0,0,0,0,0,,,,,,False,False,False

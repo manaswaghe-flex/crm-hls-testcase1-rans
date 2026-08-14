@@ -1,0 +1,22 @@
+# Build Validation
+
+- PPTX: `outputs/volume_slices/presentation/AoA15_HeldenD_vs_PointwiseA_volume_slices.pptx`
+- Slides: 8
+- Pictures: 6
+- Source/deck asset rows: 6
+- PPTX size: 25318757 bytes
+- PPTX SHA256: `1af3d42b7f1c0b56a5cfa6edd4d448b0eede3f0c8393b9cc719dc0ffa7ab07be`
+- PDF: `outputs/volume_slices/presentation/AoA15_HeldenD_vs_PointwiseA_volume_slices.pdf`
+- PDF size: 5228916 bytes
+- PDF SHA256: `3693119c360c962d9fcd3129931c9f790880b1be8318d91fc37af48a5aa8589f`
+- Rendered slide images: 8
+- Preview montage: `outputs/volume_slices/presentation/AoA15_HeldenD_vs_PointwiseA_slide_montage.png`
+- Source asset presence: PASS
+- PPTX structure: PASS
+- PPTX ZIP integrity: PASS
+- LibreOffice PDF render: PASS
+- Slide count after PDF render: PASS (8)
+- Full-slide visual inspection: PASS
+- Text overflow or clipping: none observed
+- Image overlap or blank panels: none observed
+- Helden D and Pointwise A are separated on all six data slides

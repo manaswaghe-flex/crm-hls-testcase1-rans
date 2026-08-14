@@ -1,0 +1,13 @@
+family,grid,aoa_deg,correction_factor,absolute_metrics_scaled_by_2p4,relative_metrics_unchanged,pass_fail_unchanged,raw_coefficient_status,corrected_coefficient_status,validation_status,notes
+3,F1_D,10,2.4,True,True,True,PASS_STEADY,PASS_STEADY,PASS,Relative ICC arithmetic must be invariant under a constant nonzero scale factor.
+3,F1_D,15,2.4,True,True,True,NEEDS_MORE_ITERATIONS,NEEDS_MORE_ITERATIONS,PASS,Relative ICC arithmetic must be invariant under a constant nonzero scale factor.
+3,F1_D,20,2.4,True,True,True,NEEDS_MORE_ITERATIONS,NEEDS_MORE_ITERATIONS,PASS,Relative ICC arithmetic must be invariant under a constant nonzero scale factor.
+3,F1_D,25,2.4,True,True,True,NEEDS_MORE_ITERATIONS,NEEDS_MORE_ITERATIONS,PASS,Relative ICC arithmetic must be invariant under a constant nonzero scale factor.
+3,F1_D,30,2.4,True,True,True,PASS_STEADY,PASS_STEADY,PASS,Relative ICC arithmetic must be invariant under a constant nonzero scale factor.
+3,F1_D,35,2.4,True,True,True,NEEDS_MORE_ITERATIONS,NEEDS_MORE_ITERATIONS,PASS,Relative ICC arithmetic must be invariant under a constant nonzero scale factor.
+4,F2_D,10,2.4,True,True,True,NEEDS_MORE_ITERATIONS,NEEDS_MORE_ITERATIONS,PASS,Relative ICC arithmetic must be invariant under a constant nonzero scale factor.
+4,F2_D,15,2.4,True,True,True,NEEDS_MORE_ITERATIONS,NEEDS_MORE_ITERATIONS,PASS,Relative ICC arithmetic must be invariant under a constant nonzero scale factor.
+4,F2_D,20,2.4,True,True,True,NEEDS_MORE_ITERATIONS,NEEDS_MORE_ITERATIONS,PASS,Relative ICC arithmetic must be invariant under a constant nonzero scale factor.
+4,F2_D,25,2.4,True,True,True,NEEDS_MORE_ITERATIONS,NEEDS_MORE_ITERATIONS,PASS,Relative ICC arithmetic must be invariant under a constant nonzero scale factor.
+4,F2_D,30,2.4,True,True,True,NEEDS_MORE_ITERATIONS,NEEDS_MORE_ITERATIONS,PASS,Relative ICC arithmetic must be invariant under a constant nonzero scale factor.
+4,F2_D,35,2.4,True,True,True,NEEDS_MORE_ITERATIONS,NEEDS_MORE_ITERATIONS,PASS,Relative ICC arithmetic must be invariant under a constant nonzero scale factor.

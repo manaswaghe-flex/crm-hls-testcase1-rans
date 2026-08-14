@@ -1,0 +1,39 @@
+path,file_type,raw_or_derived,contains_CMy,contains_old_reference_vector,already_corrected,correction_action,notes
+scripts/archive/one_off/pull_grid_c_10k_continuation_results.py,py,derived_or_source,True,False,False,use centralized normalization utility where CMy is consumed,CMx/CMz and CL/CD must remain unchanged
+scripts/cmy_normalization.py,py,derived_or_source,True,False,True,use centralized normalization utility where CMy is consumed,CMx/CMz and CL/CD must remain unchanged
+scripts/export/export_hlpw6_fm_dat.py,py,derived_or_source,True,False,True,use centralized normalization utility where CMy is consumed,CMx/CMz and CL/CD must remain unchanged
+scripts/export/export_hlpw6_gridconvergence_fm_dat.py,py,derived_or_source,True,False,True,use centralized normalization utility where CMy is consumed,CMx/CMz and CL/CD must remain unchanged
+scripts/export/export_hlpw6_nominalgrid_iterative_dat.py,py,derived_or_source,True,False,False,use centralized normalization utility where CMy is consumed,CMx/CMz and CL/CD must remain unchanged
+scripts/operations/submit_cases.py,py,active_configuration_or_script,True,False,False,"future cases use [72,30,72]; historical data corrected downstream",CMx/CMz and CL/CD must remain unchanged
+scripts/plot_grid_c_convergence_families3_4.py,py,derived_or_source,True,False,False,use centralized normalization utility where CMy is consumed,CMx/CMz and CL/CD must remain unchanged
+scripts/plotting_analysis/audit_hlpw6_icc_gcc.py,py,derived_or_source,True,False,True,use centralized normalization utility where CMy is consumed,CMx/CMz and CL/CD must remain unchanged
+scripts/plotting_analysis/build_submission_validation_package.py,py,derived_or_source,True,True,True,use centralized normalization utility where CMy is consumed,CMx/CMz and CL/CD must remain unchanged
+scripts/plotting_analysis/collect_lift_coeffs.py,py,derived_or_source,True,False,False,use centralized normalization utility where CMy is consumed,CMx/CMz and CL/CD must remain unchanged
+scripts/plotting_analysis/generate_aoa35_stitched_force_convergence.py,py,derived_or_source,True,False,False,use centralized normalization utility where CMy is consumed,CMx/CMz and CL/CD must remain unchanged
+scripts/plotting_analysis/generate_presentation_force_histories.py,py,derived_or_source,True,False,False,use centralized normalization utility where CMy is consumed,CMx/CMz and CL/CD must remain unchanged
+scripts/plotting_analysis/plot_convergence_histories.py,py,derived_or_source,True,False,True,use centralized normalization utility where CMy is consumed,CMx/CMz and CL/CD must remain unchanged
+scripts/plotting_analysis/plot_finest_family_alpha_sweeps.py,py,derived_or_source,True,False,False,use centralized normalization utility where CMy is consumed,CMx/CMz and CL/CD must remain unchanged
+scripts/plotting_analysis/plot_finest_family_icc_comparison.py,py,derived_or_source,True,False,False,use centralized normalization utility where CMy is consumed,CMx/CMz and CL/CD must remain unchanged
+scripts/plotting_analysis/plot_flow360_vs_embraer_rans_hrles.py,py,derived_or_source,True,False,False,use centralized normalization utility where CMy is consumed,CMx/CMz and CL/CD must remain unchanged
+scripts/plotting_analysis/plot_grid_convergence_hlpw6_comparison.py,py,derived_or_source,True,False,True,use centralized normalization utility where CMy is consumed,CMx/CMz and CL/CD must remain unchanged
+scripts/plotting_analysis/plot_selected_reference_force_sweeps.py,py,derived_or_source,True,False,True,use centralized normalization utility where CMy is consumed,CMx/CMz and CL/CD must remain unchanged
+scripts/plotting_analysis/relock_submission_validation.py,py,derived_or_source,True,False,True,use centralized normalization utility where CMy is consumed,CMx/CMz and CL/CD must remain unchanged
+scripts/reference_correction_workflow.py,py,derived_or_source,True,True,True,use centralized normalization utility where CMy is consumed,CMx/CMz and CL/CD must remain unchanged
+scripts/submission_selection.py,py,derived_or_source,True,False,True,use centralized normalization utility where CMy is consumed,CMx/CMz and CL/CD must remain unchanged
+configs/testcase1.yaml,yaml,active_configuration_or_script,True,False,False,"future cases use [72,30,72]; historical data corrected downstream",CMx/CMz and CL/CD must remain unchanged
+data/processed/lift_coefficients.csv,csv,derived_or_source,True,False,True,use centralized normalization utility where CMy is consumed,CMx/CMz and CL/CD must remain unchanged
+outputs/hlpw6_submission/004_FlexCompute_Flow360/004_TC1_R_01/FM.dat,dat,derived_submission,True,False,True,audit/regenerate in staging,CMx/CMz and CL/CD must remain unchanged
+outputs/hlpw6_submission/004_FlexCompute_Flow360/004_TC1_R_01/FM.dat.cmy_normalization.json,json,derived_submission,False,False,True,audit/regenerate in staging,CMx/CMz and CL/CD must remain unchanged
+outputs/hlpw6_submission/004_FlexCompute_Flow360/004_TC1_R_01/gridconvergence_FM.dat,dat,derived_submission,True,False,True,audit/regenerate in staging,CMx/CMz and CL/CD must remain unchanged
+outputs/hlpw6_submission/004_FlexCompute_Flow360/004_TC1_R_01/gridconvergence_FM.dat.cmy_normalization.json,json,derived_submission,False,False,True,audit/regenerate in staging,CMx/CMz and CL/CD must remain unchanged
+outputs/hlpw6_submission/004_FlexCompute_Flow360/004_TC1_R_01/nominalgrid_iterative.dat,dat,derived_submission,True,False,True,audit/regenerate in staging,CMx/CMz and CL/CD must remain unchanged
+outputs/hlpw6_submission/004_FlexCompute_Flow360/004_TC1_R_01/nominalgrid_iterative.dat.cmy_normalization.json,json,derived_submission,False,False,True,audit/regenerate in staging,CMx/CMz and CL/CD must remain unchanged
+outputs/hlpw6_submission/_diagnostics/FM_selection.csv,csv,derived_submission,False,False,True,audit/regenerate in staging,CMx/CMz and CL/CD must remain unchanged
+outputs/hlpw6_submission/_diagnostics/nominalgrid_iterative_selection.csv,csv,derived_submission,False,False,True,audit/regenerate in staging,CMx/CMz and CL/CD must remain unchanged
+outputs/hlpw6_submission/clean_package/reproducibility_bundle/scripts/cmy_normalization.py,py,derived_submission,True,False,True,audit/regenerate in staging,CMx/CMz and CL/CD must remain unchanged
+outputs/hlpw6_submission/clean_package/reproducibility_bundle/scripts/export_hlpw6_fm_dat.py,py,derived_submission,True,False,True,audit/regenerate in staging,CMx/CMz and CL/CD must remain unchanged
+outputs/hlpw6_submission/clean_package/reproducibility_bundle/scripts/export_hlpw6_gridconvergence_fm_dat.py,py,derived_submission,True,False,True,audit/regenerate in staging,CMx/CMz and CL/CD must remain unchanged
+outputs/hlpw6_submission/clean_package/reproducibility_bundle/scripts/export_hlpw6_nominalgrid_iterative_dat.py,py,derived_submission,True,False,False,audit/regenerate in staging,CMx/CMz and CL/CD must remain unchanged
+outputs/hlpw6_submission/clean_package/submission_only/004_FlexCompute_Flow360/004_TC1_R_01/FM.dat,dat,derived_submission,True,False,True,audit/regenerate in staging,CMx/CMz and CL/CD must remain unchanged
+outputs/hlpw6_submission/clean_package/submission_only/004_FlexCompute_Flow360/004_TC1_R_01/gridconvergence_FM.dat,dat,derived_submission,True,False,True,audit/regenerate in staging,CMx/CMz and CL/CD must remain unchanged
+outputs/hlpw6_submission/clean_package/submission_only/004_FlexCompute_Flow360/004_TC1_R_01/nominalgrid_iterative.dat,dat,derived_submission,True,False,True,audit/regenerate in staging,CMx/CMz and CL/CD must remain unchanged

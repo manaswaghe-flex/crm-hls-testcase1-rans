@@ -1,0 +1,90 @@
+# ICC failed-case family batch commands
+#
+# This file records both the original and manager-recheck continuation commands.
+# The active fork script defaults to no cloud action and requires --submit explicitly.
+# The manager-recheck second-extension commands were executed on 2026-07-16.
+# They remain commented below as a provenance record, not as commands to rerun.
+
+# Expected extension counts:
+#   Family 1: 35
+#   Family 2: 32
+#   Family 3: 24
+#   Family 4: 22
+#   Total:   113
+
+## SAFE PREFLIGHT COMMANDS
+
+.flow_env/bin/python scripts/operations/submit_fork_from_case.py --plan-csv outputs/run_submission/icc_failed_case_continuation_plan.csv --family 1 --dry-run
+.flow_env/bin/python scripts/operations/submit_fork_from_case.py --plan-csv outputs/run_submission/icc_failed_case_continuation_plan.csv --family 2 --dry-run
+.flow_env/bin/python scripts/operations/submit_fork_from_case.py --plan-csv outputs/run_submission/icc_failed_case_continuation_plan.csv --family 3 --dry-run
+.flow_env/bin/python scripts/operations/submit_fork_from_case.py --plan-csv outputs/run_submission/icc_failed_case_continuation_plan.csv --family 4 --dry-run
+
+## SUBMISSION COMMANDS - INTENTIONALLY COMMENTED AND NOT RUN
+# Review each family's preflight summary before uncommenting one family at a time.
+
+# .flow_env/bin/python scripts/operations/submit_fork_from_case.py --plan-csv outputs/run_submission/icc_failed_case_continuation_plan.csv --family 1 --submit
+# .flow_env/bin/python scripts/operations/submit_fork_from_case.py --plan-csv outputs/run_submission/icc_failed_case_continuation_plan.csv --family 2 --submit
+# .flow_env/bin/python scripts/operations/submit_fork_from_case.py --plan-csv outputs/run_submission/icc_failed_case_continuation_plan.csv --family 3 --submit
+# .flow_env/bin/python scripts/operations/submit_fork_from_case.py --plan-csv outputs/run_submission/icc_failed_case_continuation_plan.csv --family 4 --submit
+
+# Optional fail-fast behavior for a submission command:
+#   add --stop-on-error
+#
+# Default batch behavior:
+# - validates every selected plan row before any cloud action
+# - skips child names already present in the active registry
+# - submits each independent parent-to-child fork asynchronously
+# - appends each successful child to the active registry immediately
+# - checkpoints a family summary CSV after every attempted submission
+# - continues after an individual failure unless --stop-on-error is provided
+
+
+## MANAGER-RECHECK SECOND EXTENSIONS - PREPARED 2026-07-16
+
+# Reviewed plan:
+#   outputs/run_submission/icc_manager_recheck_second_extension_plan_20260716.csv
+#
+# Scope:
+# - only the 76 completed _icc10k children that do not pass the manager-revised ICC;
+# - excludes the 2 completed passing children;
+# - excludes all 37 first extensions that are still pending/uploaded.
+#
+# Step estimate:
+# - 57 cases pass mean agreement and W20 standard deviation for CL/CD/CMy but fail
+#   strict W20/W10/W05 slope ordering: add 10,000 steps as the next checkpoint;
+# - 19 cases still fail mean agreement or W20 standard deviation: add 20,000 steps
+#   before the next audit.
+#
+# Family counts (10k-more / 20k-more / total):
+# - Family 1: 21 / 3 / 24
+# - Family 2: 14 / 12 / 26
+# - Family 3: 11 / 3 / 14
+# - Family 4: 11 / 1 / 12
+# - Total:    57 / 19 / 76
+#
+# These are checkpoint lengths, not guaranteed pass-time predictions. Strict nested-window
+# slope ordering is noise-sensitive, and large relative CMy metrics can be dominated by a
+# near-zero mean. Re-run the manager-revised ICC after these children complete.
+#
+# Preflight result on 2026-07-16: PASS for all 76 rows; zero existing-child skips.
+# Submission result on 2026-07-16: 76 submitted, zero skips, zero submission or
+# registry-write failures. Initial Flow360 response status was pending for every child.
+# The 76 case IDs were written to data/processed/case_registry.csv and consolidated in:
+#   outputs/run_submission/icc_manager_recheck_second_extension_submissions_20260716.csv
+
+### SAFE SECOND-EXTENSION PREFLIGHT COMMANDS
+
+.flow_env/bin/python scripts/operations/submit_fork_from_case.py --plan-csv outputs/run_submission/icc_manager_recheck_second_extension_plan_20260716.csv --family 1 --dry-run --summary-csv outputs/run_submission/icc_manager_recheck_second_extension_preflight_family1.csv
+.flow_env/bin/python scripts/operations/submit_fork_from_case.py --plan-csv outputs/run_submission/icc_manager_recheck_second_extension_plan_20260716.csv --family 2 --dry-run --summary-csv outputs/run_submission/icc_manager_recheck_second_extension_preflight_family2.csv
+.flow_env/bin/python scripts/operations/submit_fork_from_case.py --plan-csv outputs/run_submission/icc_manager_recheck_second_extension_plan_20260716.csv --family 3 --dry-run --summary-csv outputs/run_submission/icc_manager_recheck_second_extension_preflight_family3.csv
+.flow_env/bin/python scripts/operations/submit_fork_from_case.py --plan-csv outputs/run_submission/icc_manager_recheck_second_extension_plan_20260716.csv --family 4 --dry-run --summary-csv outputs/run_submission/icc_manager_recheck_second_extension_preflight_family4.csv
+
+### SECOND-EXTENSION SUBMISSION COMMANDS - EXECUTED 2026-07-16
+
+# .flow_env/bin/python scripts/operations/submit_fork_from_case.py --plan-csv outputs/run_submission/icc_manager_recheck_second_extension_plan_20260716.csv --family 1 --submit --summary-csv outputs/run_submission/icc_manager_recheck_second_extension_submission_family1.csv
+# .flow_env/bin/python scripts/operations/submit_fork_from_case.py --plan-csv outputs/run_submission/icc_manager_recheck_second_extension_plan_20260716.csv --family 2 --submit --summary-csv outputs/run_submission/icc_manager_recheck_second_extension_submission_family2.csv
+# .flow_env/bin/python scripts/operations/submit_fork_from_case.py --plan-csv outputs/run_submission/icc_manager_recheck_second_extension_plan_20260716.csv --family 3 --submit --summary-csv outputs/run_submission/icc_manager_recheck_second_extension_submission_family3.csv
+# .flow_env/bin/python scripts/operations/submit_fork_from_case.py --plan-csv outputs/run_submission/icc_manager_recheck_second_extension_plan_20260716.csv --family 4 --submit --summary-csv outputs/run_submission/icc_manager_recheck_second_extension_submission_family4.csv
+
+# One-command all-family submission, after all four preflight summaries are reviewed:
+# for family in 1 2 3 4; do .flow_env/bin/python scripts/operations/submit_fork_from_case.py --plan-csv outputs/run_submission/icc_manager_recheck_second_extension_plan_20260716.csv --family "$family" --submit --summary-csv "outputs/run_submission/icc_manager_recheck_second_extension_submission_family${family}.csv" || exit 1; done

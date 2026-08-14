@@ -1,0 +1,53 @@
+AoA 15 Pointwise A-grid native slice-output forks
+Generated: 2026-08-14
+
+Purpose
+-------
+Produce matched ParaView Mach and mesh views for the non-finest Pointwise A
+grids at AoA 15: Family 3 / F1_A and Family 4 / F2_A.
+
+Family 3 / F1_A
+----------------
+Parent: tc1_f3_F1_A_aoa15_icc20k
+Parent ID: case-8e018497-3802-4c86-b323-3c9f341d517e
+Parent stitched history: about 22,000 pseudo steps
+Child: tc1_f3_F1_A_aoa15_slices1step
+Child ID: case-e49bc18d-6d06-4fac-b1ae-8b85be67b0bd
+
+Family 4 / F2_A
+----------------
+Parent: tc1_f4_F2_A_aoa15_icc20k
+Parent ID: case-1dbc2907-153e-431a-9316-00e093a99ad6
+Parent stitched history: about 22,000 pseudo steps
+Child: tc1_f4_F2_A_aoa15_slices1step
+Child ID: case-b60839fd-9f26-47fe-9af2-d3d8eb0f157c
+
+Common child settings
+---------------------
+Additional pseudo steps: 1
+Convergence limiting factor: 0.5, preserved from parent
+Output: native ParaView SliceOutput containing Mach at the final step
+Planes:
+- airfoil_section: origin (60.0, 62.701, -0.5), normal (0, 1, 0)
+- leading_edge: origin (49.0, 64.0, -1.8), normal (1, 0, 0)
+- bracket_cross_section: origin (50.0, 64.0, -2.0), normal (0, 0, 1)
+
+Completion and outputs
+----------------------
+Both children completed successfully with success=True and no reported error.
+The parent cases were not modified, and both children were appended to the
+active case registry.
+
+F1_A slice archive:
+outputs/volume_outputs/raw_slices/tc1_f3_F1_A_aoa15_slices1step/slices.tar.gz
+Size: 10,792,279 bytes
+SHA256: 47d64174e94b0a0f1079f0cd3506f348d6056f78946f851a0391b5e3bc5192ae
+
+F2_A slice archive:
+outputs/volume_outputs/raw_slices/tc1_f4_F2_A_aoa15_slices1step/slices.tar.gz
+Size: 14,717,923 bytes
+SHA256: 6653f541c3f017e5d1984922d3d93507ec7f1d05c6fe65a872717ad9e55eb99c
+
+Each archive contains three native ParaView PVTU/VTU slice pairs. The rendered
+panels and contact sheets are under:
+outputs/volume_slices/aoa15_pointwise_a/

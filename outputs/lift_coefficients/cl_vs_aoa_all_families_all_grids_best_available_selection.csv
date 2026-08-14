@@ -1,0 +1,121 @@
+family,grid_id,label,aoa_deg,selected_case_name,source_csv,CL_final,final_pseudo_step,reason
+1,3a,R.1.TC1.01.3a,10,tc1_f1_3a_aoa10,outputs/convergence/csv/forces/tc1_f1_3a_aoa10_total_forces.csv,1.19594054575066,1999.0,original
+1,3a,R.1.TC1.01.3a,15,tc1_f1_3a_aoa15,outputs/convergence/csv/forces/tc1_f1_3a_aoa15_total_forces.csv,1.51438533614777,1999.0,original
+1,3a,R.1.TC1.01.3a,20,tc1_f1_3a_aoa20,outputs/convergence/csv/forces/tc1_f1_3a_aoa20_total_forces.csv,1.77675430439225,1999.0,original
+1,3a,R.1.TC1.01.3a,25,tc1_f1_3a_aoa25,outputs/convergence/csv/forces/tc1_f1_3a_aoa25_total_forces.csv,1.81750110263894,1999.0,original
+1,3a,R.1.TC1.01.3a,30,tc1_f1_3a_aoa30,outputs/convergence/csv/forces/tc1_f1_3a_aoa30_total_forces.csv,1.9813303873496,1999.0,original
+1,3a,R.1.TC1.01.3a,35,tc1_f1_3a_aoa35,outputs/convergence/csv/forces/tc1_f1_3a_aoa35_total_forces.csv,1.60923558189161,1999.0,original
+1,3b,R.1.TC1.01.3b,10,tc1_f1_3b_aoa10,outputs/convergence/csv/forces/tc1_f1_3b_aoa10_total_forces.csv,1.22764240807972,1999.0,original
+1,3b,R.1.TC1.01.3b,15,tc1_f1_3b_aoa15,outputs/convergence/csv/forces/tc1_f1_3b_aoa15_total_forces.csv,1.54801865557187,1999.0,original
+1,3b,R.1.TC1.01.3b,20,tc1_f1_3b_aoa20,outputs/convergence/csv/forces/tc1_f1_3b_aoa20_total_forces.csv,1.83336520337037,1999.0,original
+1,3b,R.1.TC1.01.3b,25,tc1_f1_3b_aoa25,outputs/convergence/csv/forces/tc1_f1_3b_aoa25_total_forces.csv,2.05405862499091,1999.0,original
+1,3b,R.1.TC1.01.3b,30,tc1_f1_3b_aoa30,outputs/convergence/csv/forces/tc1_f1_3b_aoa30_total_forces.csv,1.99864847109581,1999.0,original
+1,3b,R.1.TC1.01.3b,35,tc1_f1_3b_aoa35,outputs/convergence/csv/forces/tc1_f1_3b_aoa35_total_forces.csv,1.6822316963369,1999.0,original
+1,3c,R.1.TC1.01.3c,10,tc1_f1_3c_aoa10,outputs/convergence/csv/forces/tc1_f1_3c_aoa10_total_forces.csv,1.24169271137866,1999.0,original
+1,3c,R.1.TC1.01.3c,15,tc1_f1_3c_aoa15,outputs/convergence/csv/forces/tc1_f1_3c_aoa15_total_forces.csv,1.55844243268064,1999.0,original
+1,3c,R.1.TC1.01.3c,20,tc1_f1_3c_aoa20,outputs/convergence/csv/forces/tc1_f1_3c_aoa20_total_forces.csv,1.85475325323128,1999.0,original
+1,3c,R.1.TC1.01.3c,25,tc1_f1_3c_aoa25,outputs/convergence/csv/forces/tc1_f1_3c_aoa25_total_forces.csv,2.10071155549679,1999.0,original
+1,3c,R.1.TC1.01.3c,30,tc1_f1_3c_aoa30,outputs/convergence/csv/forces/tc1_f1_3c_aoa30_total_forces.csv,2.09533677152422,1999.0,original
+1,3c,R.1.TC1.01.3c,35,tc1_f1_3c_aoa35,outputs/convergence/csv/forces/tc1_f1_3c_aoa35_total_forces.csv,2.03142531303744,1999.0,original
+1,3d,R.1.TC1.01.3d,10,tc1_f1_3d_aoa10,outputs/convergence/csv/forces/tc1_f1_3d_aoa10_total_forces.csv,1.24611560227178,1999.0,original
+1,3d,R.1.TC1.01.3d,15,tc1_f1_3d_aoa15,outputs/convergence/csv/forces/tc1_f1_3d_aoa15_total_forces.csv,1.5606193899098,1999.0,original
+1,3d,R.1.TC1.01.3d,20,tc1_f1_3d_aoa20,outputs/convergence/csv/forces/tc1_f1_3d_aoa20_total_forces.csv,1.8612947971086,1999.0,original
+1,3d,R.1.TC1.01.3d,25,tc1_f1_3d_aoa25,outputs/convergence/csv/forces/tc1_f1_3d_aoa25_total_forces.csv,2.12075047874984,1999.0,original
+1,3d,R.1.TC1.01.3d,30,tc1_f1_3d_aoa30,outputs/convergence/csv/forces/tc1_f1_3d_aoa30_total_forces.csv,2.16542837343151,1999.0,original
+1,3d,R.1.TC1.01.3d,35,tc1_f1_3d_aoa35,outputs/convergence/csv/forces/tc1_f1_3d_aoa35_total_forces.csv,2.19350671213761,1999.0,original
+1,3e,R.1.TC1.01.3e,10,tc1_f1_3e_aoa10,outputs/convergence/csv/forces/tc1_f1_3e_aoa10_total_forces.csv,1.24649722930265,1999.0,original
+1,3e,R.1.TC1.01.3e,15,tc1_f1_3e_aoa15,outputs/convergence/csv/forces/tc1_f1_3e_aoa15_total_forces.csv,1.55732373506137,1999.0,original
+1,3e,R.1.TC1.01.3e,20,tc1_f1_3e_aoa20,outputs/convergence/csv/forces/tc1_f1_3e_aoa20_total_forces.csv,1.85777578364149,1999.0,original
+1,3e,R.1.TC1.01.3e,25,tc1_f1_3e_aoa25,outputs/convergence/csv/forces/tc1_f1_3e_aoa25_total_forces.csv,2.12824335205589,1999.0,original
+1,3e,R.1.TC1.01.3e,30,tc1_f1_3e_aoa30,outputs/convergence/csv/forces/tc1_f1_3e_aoa30_total_forces.csv,2.29621566837693,1999.0,original
+1,3e,R.1.TC1.01.3e,35,tc1_f1_3e_aoa35,outputs/convergence/csv/forces/tc1_f1_3e_aoa35_total_forces.csv,2.26860323294971,1999.0,original
+1,3f,R.1.TC1.01.3f,10,tc1_f1_3f_aoa10,outputs/convergence/csv/forces/tc1_f1_3f_aoa10_total_forces.csv,1.25148751000105,1999.0,original
+1,3f,R.1.TC1.01.3f,15,tc1_f1_3f_aoa15,outputs/convergence/csv/forces/tc1_f1_3f_aoa15_total_forces.csv,1.55459693252639,1999.0,original
+1,3f,R.1.TC1.01.3f,20,tc1_f1_3f_aoa20,outputs/convergence/csv/forces/tc1_f1_3f_aoa20_total_forces.csv,1.84991891298922,1999.0,original
+1,3f,R.1.TC1.01.3f,25,tc1_f1_3f_aoa25,outputs/convergence/csv/forces/tc1_f1_3f_aoa25_total_forces.csv,2.12269989773669,1999.0,original
+1,3f,R.1.TC1.01.3f,30,tc1_f1_3f_aoa30,outputs/convergence/csv/forces/tc1_f1_3f_aoa30_total_forces.csv,2.31204999402997,1999.0,original
+1,3f,R.1.TC1.01.3f,35,tc1_f1_3f_aoa35_10k,outputs/convergence/csv/forces/tc1_f1_3f_aoa35_10k_total_forces.csv,2.05346770534547,9999.0,best available
+2,4a,R.2.TC1.02.4a,10,tc1_f2_4a_aoa10,outputs/convergence/csv/forces/tc1_f2_4a_aoa10_total_forces.csv,1.12968295807612,1999.0,original
+2,4a,R.2.TC1.02.4a,15,tc1_f2_4a_aoa15,outputs/convergence/csv/forces/tc1_f2_4a_aoa15_total_forces.csv,1.34063522925655,1999.0,original
+2,4a,R.2.TC1.02.4a,20,tc1_f2_4a_aoa20,outputs/convergence/csv/forces/tc1_f2_4a_aoa20_total_forces.csv,1.59413245709909,1999.0,original
+2,4a,R.2.TC1.02.4a,25,tc1_f2_4a_aoa25,outputs/convergence/csv/forces/tc1_f2_4a_aoa25_total_forces.csv,1.79329330297467,1999.0,original
+2,4a,R.2.TC1.02.4a,30,tc1_f2_4a_aoa30,outputs/convergence/csv/forces/tc1_f2_4a_aoa30_total_forces.csv,1.93147556968135,1999.0,original
+2,4a,R.2.TC1.02.4a,35,tc1_f2_4a_aoa35,outputs/convergence/csv/forces/tc1_f2_4a_aoa35_total_forces.csv,1.53798464803023,1999.0,original
+2,4b,R.2.TC1.02.4b,10,tc1_f2_4b_aoa10,outputs/convergence/csv/forces/tc1_f2_4b_aoa10_total_forces.csv,1.15699053751432,1999.0,original
+2,4b,R.2.TC1.02.4b,15,tc1_f2_4b_aoa15,outputs/convergence/csv/forces/tc1_f2_4b_aoa15_total_forces.csv,1.44968354202468,1999.0,original
+2,4b,R.2.TC1.02.4b,20,tc1_f2_4b_aoa20,outputs/convergence/csv/forces/tc1_f2_4b_aoa20_total_forces.csv,1.6061351924612,1999.0,original
+2,4b,R.2.TC1.02.4b,25,tc1_f2_4b_aoa25,outputs/convergence/csv/forces/tc1_f2_4b_aoa25_total_forces.csv,1.83035820051274,1999.0,original
+2,4b,R.2.TC1.02.4b,30,tc1_f2_4b_aoa30,outputs/convergence/csv/forces/tc1_f2_4b_aoa30_total_forces.csv,1.99325577030381,1999.0,original
+2,4b,R.2.TC1.02.4b,35,tc1_f2_4b_aoa35,outputs/convergence/csv/forces/tc1_f2_4b_aoa35_total_forces.csv,1.58198320027209,1999.0,original
+2,4c,R.2.TC1.02.4c,10,tc1_f2_4c_aoa10,outputs/convergence/csv/forces/tc1_f2_4c_aoa10_total_forces.csv,1.19202444736031,1999.0,original
+2,4c,R.2.TC1.02.4c,15,tc1_f2_4c_aoa15,outputs/convergence/csv/forces/tc1_f2_4c_aoa15_total_forces.csv,1.48738791150566,1999.0,original
+2,4c,R.2.TC1.02.4c,20,tc1_f2_4c_aoa20,outputs/convergence/csv/forces/tc1_f2_4c_aoa20_total_forces.csv,1.67026734912587,1999.0,original
+2,4c,R.2.TC1.02.4c,25,tc1_f2_4c_aoa25,outputs/convergence/csv/forces/tc1_f2_4c_aoa25_total_forces.csv,1.85543843821415,1999.0,original
+2,4c,R.2.TC1.02.4c,30,tc1_f2_4c_aoa30,outputs/convergence/csv/forces/tc1_f2_4c_aoa30_total_forces.csv,2.02844125318632,1999.0,original
+2,4c,R.2.TC1.02.4c,35,tc1_f2_4c_aoa35,outputs/convergence/csv/forces/tc1_f2_4c_aoa35_total_forces.csv,1.61515929275917,1999.0,original
+2,4d,R.2.TC1.02.4d,10,tc1_f2_4d_aoa10,outputs/convergence/csv/forces/tc1_f2_4d_aoa10_total_forces.csv,1.21592966125187,1999.0,original
+2,4d,R.2.TC1.02.4d,15,tc1_f2_4d_aoa15,outputs/convergence/csv/forces/tc1_f2_4d_aoa15_total_forces.csv,1.52027264564628,1999.0,original
+2,4d,R.2.TC1.02.4d,20,tc1_f2_4d_aoa20,outputs/convergence/csv/forces/tc1_f2_4d_aoa20_total_forces.csv,1.81169841844322,1999.0,original
+2,4d,R.2.TC1.02.4d,25,tc1_f2_4d_aoa25,outputs/convergence/csv/forces/tc1_f2_4d_aoa25_total_forces.csv,1.90297362087381,1999.0,original
+2,4d,R.2.TC1.02.4d,30,tc1_f2_4d_aoa30,outputs/convergence/csv/forces/tc1_f2_4d_aoa30_total_forces.csv,2.05630514221559,1999.0,original
+2,4d,R.2.TC1.02.4d,35,tc1_f2_4d_aoa35,outputs/convergence/csv/forces/tc1_f2_4d_aoa35_total_forces.csv,1.71378724596087,1999.0,original
+2,4e,R.2.TC1.02.4e,10,tc1_f2_4e_aoa10,outputs/convergence/csv/forces/tc1_f2_4e_aoa10_total_forces.csv,1.23149907335572,1999.0,original
+2,4e,R.2.TC1.02.4e,15,tc1_f2_4e_aoa15,outputs/convergence/csv/forces/tc1_f2_4e_aoa15_total_forces.csv,1.54031908324436,1999.0,original
+2,4e,R.2.TC1.02.4e,20,tc1_f2_4e_aoa20,outputs/convergence/csv/forces/tc1_f2_4e_aoa20_total_forces.csv,1.83698571252341,1999.0,original
+2,4e,R.2.TC1.02.4e,25,tc1_f2_4e_aoa25,outputs/convergence/csv/forces/tc1_f2_4e_aoa25_total_forces.csv,2.09766683546009,1999.0,original
+2,4e,R.2.TC1.02.4e,30,tc1_f2_4e_aoa30,outputs/convergence/csv/forces/tc1_f2_4e_aoa30_total_forces.csv,2.09458783419682,1999.0,original
+2,4e,R.2.TC1.02.4e,35,tc1_f2_4e_aoa35,outputs/convergence/csv/forces/tc1_f2_4e_aoa35_total_forces.csv,1.87855660932024,1999.0,original
+2,4f,R.2.TC1.02.4f,10,tc1_f2_4f_aoa10,outputs/convergence/csv/forces/tc1_f2_4f_aoa10_total_forces.csv,1.23875756771318,1999.0,original
+2,4f,R.2.TC1.02.4f,15,tc1_f2_4f_aoa15,outputs/convergence/csv/forces/tc1_f2_4f_aoa15_total_forces.csv,1.55359363099035,1999.0,original
+2,4f,R.2.TC1.02.4f,20,tc1_f2_4f_aoa20,outputs/convergence/csv/forces/tc1_f2_4f_aoa20_total_forces.csv,1.84684278472198,1999.0,original
+2,4f,R.2.TC1.02.4f,25,tc1_f2_4f_aoa25,outputs/convergence/csv/forces/tc1_f2_4f_aoa25_total_forces.csv,2.11661628874612,1999.0,original
+2,4f,R.2.TC1.02.4f,30,tc1_f2_4f_aoa30,outputs/convergence/csv/forces/tc1_f2_4f_aoa30_total_forces.csv,2.29602227455614,1999.0,original
+2,4f,R.2.TC1.02.4f,35,tc1_f2_4f_aoa35_10k,outputs/convergence/csv/forces/tc1_f2_4f_aoa35_10k_total_forces.csv,1.59817133959976,9999.0,best available
+3,F1_A,R.1.TC1.03.F1_A,10,tc1_f3_F1_A_aoa10,outputs/convergence/csv/forces/tc1_f3_F1_A_aoa10_total_forces.csv,1.22912084954767,1999.0,original
+3,F1_A,R.1.TC1.03.F1_A,15,tc1_f3_F1_A_aoa15,outputs/convergence/csv/forces/tc1_f3_F1_A_aoa15_total_forces.csv,1.54533003999599,1999.0,original
+3,F1_A,R.1.TC1.03.F1_A,20,tc1_f3_F1_A_aoa20,outputs/convergence/csv/forces/tc1_f3_F1_A_aoa20_total_forces.csv,1.84704317662022,1999.0,original
+3,F1_A,R.1.TC1.03.F1_A,25,tc1_f3_F1_A_aoa25,outputs/convergence/csv/forces/tc1_f3_F1_A_aoa25_total_forces.csv,2.11290427377318,1999.0,original
+3,F1_A,R.1.TC1.03.F1_A,30,tc1_f3_F1_A_aoa30,outputs/convergence/csv/forces/tc1_f3_F1_A_aoa30_total_forces.csv,2.28205681363533,1999.0,original
+3,F1_A,R.1.TC1.03.F1_A,35,tc1_f3_F1_A_aoa35,outputs/convergence/csv/forces/tc1_f3_F1_A_aoa35_total_forces.csv,1.68137807681052,1999.0,original
+3,F1_B,R.1.TC1.03.F1_B,10,tc1_f3_F1_B_aoa10_clf05,outputs/convergence/csv/forces/tc1_f3_F1_B_aoa10_clf05_total_forces.csv,1.23534426829529,1999.0,best available
+3,F1_B,R.1.TC1.03.F1_B,15,tc1_f3_F1_B_aoa15_clf05,outputs/convergence/csv/forces/tc1_f3_F1_B_aoa15_clf05_total_forces.csv,1.54603387748529,1999.0,best available
+3,F1_B,R.1.TC1.03.F1_B,20,tc1_f3_F1_B_aoa20_clf05,outputs/convergence/csv/forces/tc1_f3_F1_B_aoa20_clf05_total_forces.csv,1.84604624162683,1999.0,best available
+3,F1_B,R.1.TC1.03.F1_B,25,tc1_f3_F1_B_aoa25_clf05_10k,outputs/convergence/csv/forces/tc1_f3_F1_B_aoa25_clf05_10k_total_forces.csv,1.88890914182809,9999.0,best available
+3,F1_B,R.1.TC1.03.F1_B,30,tc1_f3_F1_B_aoa30_clf05_10k,outputs/convergence/csv/forces/tc1_f3_F1_B_aoa30_clf05_10k_total_forces.csv,2.06061927154618,9999.0,best available
+3,F1_B,R.1.TC1.03.F1_B,35,tc1_f3_F1_B_aoa35_clf05_15k_from10k,outputs/convergence/csv/forces/tc1_f3_F1_B_aoa35_clf05_15k_from10k_total_forces.csv,1.58014874652211,14999.0,best available
+3,F1_C,R.1.TC1.03.F1_C,10,tc1_f3_F1_C_aoa10,outputs/convergence/csv/forces/tc1_f3_F1_C_aoa10_total_forces.csv,1.23422211215174,1999.0,original
+3,F1_C,R.1.TC1.03.F1_C,15,tc1_f3_F1_C_aoa15,outputs/convergence/csv/forces/tc1_f3_F1_C_aoa15_total_forces.csv,1.5508730217286,1999.0,original
+3,F1_C,R.1.TC1.03.F1_C,20,tc1_f3_F1_C_aoa20,outputs/convergence/csv/forces/tc1_f3_F1_C_aoa20_total_forces.csv,1.84843763690842,1999.0,original
+3,F1_C,R.1.TC1.03.F1_C,25,tc1_f3_F1_C_aoa25_clf05_10k,outputs/convergence/csv/forces/tc1_f3_F1_C_aoa25_clf05_10k_total_forces.csv,2.11233133570415,9999.0,best available
+3,F1_C,R.1.TC1.03.F1_C,30,tc1_f3_F1_C_aoa30_clf05_10k,outputs/convergence/csv/forces/tc1_f3_F1_C_aoa30_clf05_10k_total_forces.csv,2.29880347302822,9999.0,best available
+3,F1_C,R.1.TC1.03.F1_C,35,tc1_f3_F1_C_aoa35_10k,outputs/convergence/csv/forces/tc1_f3_F1_C_aoa35_10k_total_forces.csv,1.60058582559667,9999.0,best available
+3,F1_D,R.1.TC1.03.F1_D,10,tc1_f3_F1_D_aoa10,outputs/convergence/csv/forces/tc1_f3_F1_D_aoa10_total_forces.csv,1.23695861022895,1999.0,original
+3,F1_D,R.1.TC1.03.F1_D,15,tc1_f3_F1_D_aoa15,outputs/convergence/csv/forces/tc1_f3_F1_D_aoa15_total_forces.csv,1.54904850228925,1999.0,original
+3,F1_D,R.1.TC1.03.F1_D,20,tc1_f3_F1_D_aoa20,outputs/convergence/csv/forces/tc1_f3_F1_D_aoa20_total_forces.csv,1.84482609117261,1999.0,original
+3,F1_D,R.1.TC1.03.F1_D,25,tc1_f3_F1_D_aoa25,outputs/convergence/csv/forces/tc1_f3_F1_D_aoa25_total_forces.csv,2.11611786930233,1999.0,original
+3,F1_D,R.1.TC1.03.F1_D,30,tc1_f3_F1_D_aoa30,outputs/convergence/csv/forces/tc1_f3_F1_D_aoa30_total_forces.csv,2.31409345717807,1999.0,original
+3,F1_D,R.1.TC1.03.F1_D,35,tc1_f3_F1_D_aoa35_20k,outputs/convergence/csv/forces/tc1_f3_F1_D_aoa35_20k_total_forces.csv,1.61055275324061,19999.0,best available
+4,F2_A,R.1.TC1.04.F2_A,10,tc1_f4_F2_A_aoa10,outputs/convergence/csv/forces/tc1_f4_F2_A_aoa10_total_forces.csv,1.23393994786142,1999.0,original
+4,F2_A,R.1.TC1.04.F2_A,15,tc1_f4_F2_A_aoa15,outputs/convergence/csv/forces/tc1_f4_F2_A_aoa15_total_forces.csv,1.54901001555707,1999.0,original
+4,F2_A,R.1.TC1.04.F2_A,20,tc1_f4_F2_A_aoa20,outputs/convergence/csv/forces/tc1_f4_F2_A_aoa20_total_forces.csv,1.85362328120454,1999.0,original
+4,F2_A,R.1.TC1.04.F2_A,25,tc1_f4_F2_A_aoa25,outputs/convergence/csv/forces/tc1_f4_F2_A_aoa25_total_forces.csv,2.12325911379165,1999.0,original
+4,F2_A,R.1.TC1.04.F2_A,30,tc1_f4_F2_A_aoa30,outputs/convergence/csv/forces/tc1_f4_F2_A_aoa30_total_forces.csv,2.29210510491422,1999.0,original
+4,F2_A,R.1.TC1.04.F2_A,35,tc1_f4_F2_A_aoa35,outputs/convergence/csv/forces/tc1_f4_F2_A_aoa35_total_forces.csv,1.6736849372761,1999.0,original
+4,F2_B,R.1.TC1.04.F2_B,10,tc1_f4_F2_B_aoa10_clf05,outputs/convergence/csv/forces/tc1_f4_F2_B_aoa10_clf05_total_forces.csv,1.23820834732679,1999.0,best available
+4,F2_B,R.1.TC1.04.F2_B,15,tc1_f4_F2_B_aoa15_clf05,outputs/convergence/csv/forces/tc1_f4_F2_B_aoa15_clf05_total_forces.csv,1.54928919467499,1999.0,best available
+4,F2_B,R.1.TC1.04.F2_B,20,tc1_f4_F2_B_aoa20_clf05,outputs/convergence/csv/forces/tc1_f4_F2_B_aoa20_clf05_total_forces.csv,1.85227228989313,1999.0,best available
+4,F2_B,R.1.TC1.04.F2_B,25,tc1_f4_F2_B_aoa25_clf05,outputs/convergence/csv/forces/tc1_f4_F2_B_aoa25_clf05_total_forces.csv,2.11830909624189,1999.0,best available
+4,F2_B,R.1.TC1.04.F2_B,30,tc1_f4_F2_B_aoa30_clf05_10k,outputs/convergence/csv/forces/tc1_f4_F2_B_aoa30_clf05_10k_total_forces.csv,2.28908486563698,9999.0,best available
+4,F2_B,R.1.TC1.04.F2_B,35,tc1_f4_F2_B_aoa35_clf05_10k,outputs/convergence/csv/forces/tc1_f4_F2_B_aoa35_clf05_10k_total_forces.csv,1.56869717952262,9999.0,best available
+4,F2_C,R.1.TC1.04.F2_C,10,tc1_f4_F2_C_aoa10,outputs/convergence/csv/forces/tc1_f4_F2_C_aoa10_total_forces.csv,1.24015847675005,1999.0,original
+4,F2_C,R.1.TC1.04.F2_C,15,tc1_f4_F2_C_aoa15,outputs/convergence/csv/forces/tc1_f4_F2_C_aoa15_total_forces.csv,1.55573037398343,1999.0,original
+4,F2_C,R.1.TC1.04.F2_C,20,tc1_f4_F2_C_aoa20,outputs/convergence/csv/forces/tc1_f4_F2_C_aoa20_total_forces.csv,1.85340364505379,1999.0,original
+4,F2_C,R.1.TC1.04.F2_C,25,tc1_f4_F2_C_aoa25_clf05_10k,outputs/convergence/csv/forces/tc1_f4_F2_C_aoa25_clf05_10k_total_forces.csv,2.12479659011108,9999.0,best available
+4,F2_C,R.1.TC1.04.F2_C,30,tc1_f4_F2_C_aoa30_clf05_10k,outputs/convergence/csv/forces/tc1_f4_F2_C_aoa30_clf05_10k_total_forces.csv,2.30693295851233,9999.0,best available
+4,F2_C,R.1.TC1.04.F2_C,35,tc1_f4_F2_C_aoa35_10k,outputs/convergence/csv/forces/tc1_f4_F2_C_aoa35_10k_total_forces.csv,1.5808210634505,9999.0,best available
+4,F2_D,R.1.TC1.04.F2_D,10,tc1_f4_F2_D_aoa10,outputs/convergence/csv/forces/tc1_f4_F2_D_aoa10_total_forces.csv,1.2443459139399,1999.0,original
+4,F2_D,R.1.TC1.04.F2_D,15,tc1_f4_F2_D_aoa15,outputs/convergence/csv/forces/tc1_f4_F2_D_aoa15_total_forces.csv,1.55527587873445,1999.0,original
+4,F2_D,R.1.TC1.04.F2_D,20,tc1_f4_F2_D_aoa20,outputs/convergence/csv/forces/tc1_f4_F2_D_aoa20_total_forces.csv,1.84755652923151,1999.0,original
+4,F2_D,R.1.TC1.04.F2_D,25,tc1_f4_F2_D_aoa25,outputs/convergence/csv/forces/tc1_f4_F2_D_aoa25_total_forces.csv,2.11872789517949,1999.0,original
+4,F2_D,R.1.TC1.04.F2_D,30,tc1_f4_F2_D_aoa30,outputs/convergence/csv/forces/tc1_f4_F2_D_aoa30_total_forces.csv,2.31607741202467,1999.0,original
+4,F2_D,R.1.TC1.04.F2_D,35,tc1_f4_F2_D_aoa35_20k,outputs/convergence/csv/forces/tc1_f4_F2_D_aoa35_20k_total_forces.csv,1.58970905908195,19999.0,best available

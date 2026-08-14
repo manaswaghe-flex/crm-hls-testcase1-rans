@@ -1,0 +1,10 @@
+F3/F4 Grid C AoA 25/30 CFL=0.5 10k continuation submission log
+
+target_pseudo_steps: 10000
+continuation_mode: total max_steps target
+convergence_limiting_factor: 0.5
+
+tc1_f3_F1_C_aoa25_clf05_10k: submitted | parent=tc1_f3_F1_C_aoa25 (case-5423e161-a87f-44a3-a43f-7abb9e9f598d) | child=case-ae5ee53c-9878-4ca7-a5dd-1aa9a50f3c0b | submitted
+tc1_f3_F1_C_aoa30_clf05_10k: submitted | parent=tc1_f3_F1_C_aoa30 (case-01d0ac76-5abd-4894-b6ba-a461ebe9c55a) | child=case-a08253c6-ddf9-4851-9cfc-a38450b6dc93 | submitted
+tc1_f4_F2_C_aoa25_clf05_10k: submitted | parent=tc1_f4_F2_C_aoa25 (case-82f0a740-dbdc-4261-9be4-b7a49850900e) | child=case-ccd5424e-2251-4046-ae96-d4e984e3fa00 | submitted
+tc1_f4_F2_C_aoa30_clf05_10k: submitted | parent=tc1_f4_F2_C_aoa30 (case-a9572ef9-1af7-4b28-a03a-dd85adfd20fc) | child=case-5837c64d-a9aa-4402-b078-24d4413c80c0 | submitted

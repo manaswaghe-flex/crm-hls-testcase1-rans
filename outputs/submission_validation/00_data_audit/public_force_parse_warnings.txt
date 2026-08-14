@@ -1,0 +1,3 @@
+FM.dat files parsed: 16
+Rows parsed: 423
+No malformed rows reported.

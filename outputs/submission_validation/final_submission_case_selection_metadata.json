@@ -1,0 +1,25 @@
+{
+  "candidate_audit_path": "outputs/submission_validation/relock/f1_new_continuation_candidate_audit.csv",
+  "cmy_factor": 2.4,
+  "fallbacks": 4,
+  "generation_time": "2026-08-10T12:13:11-04:00",
+  "native_30in_source_rows": 4,
+  "primary_pointwise_rows": 48,
+  "public_repo_commit": "566d364dc6d59091125c83ab20c58ded6f0c3a5b",
+  "rans_repo_commit": "d271327982984224c3beff0bc47915b1b786decd",
+  "rans_repo_dirty": true,
+  "selected_rows": 120,
+  "selection_rules": [
+    "exact family/grid/AoA key",
+    "reviewed latest-valid selection for all existing submission grids",
+    "four post-20260806 F1 leaves selected only after parent/status/quality/branch audit",
+    "native 30-inch CMy sources are not scaled again",
+    "documented fallback selections remain explicit",
+    "Pointwise families 3/4 are the sole primary validation curves",
+    "HeldenMesh families 1/2 remain submission rows only and are not optional validation curves"
+  ],
+  "selection_version": "relock-2026-08-10T12:13:11-04:00",
+  "source_selection_path": "outputs/convergence/icc/pointwise_abc_four_case_extension_recheck_20260806/updated_all_120_case_table.csv",
+  "submission_rows": 120,
+  "unresolved_ambiguities": 0
+}

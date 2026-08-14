@@ -1,0 +1,50 @@
+nominalgrid_cpcf.dat readiness check
+============================================================
+
+AoA 10: tc1_f4_F2_D_aoa10
+  registry: found
+  case_id: case-73a81257-5f0b-4c32-ba29-46a0259f8ce4
+  tar.gz: 0 | .vtu: 0 | .pvtu: 0 | .csv: 0
+  pressure-like arrays: False
+  skin-friction-like arrays: False
+  inspected:
+
+AoA 15: tc1_f4_F2_D_aoa15
+  registry: found
+  case_id: case-1d55bfd2-8236-4a26-84b0-75856cc8bdfc
+  tar.gz: 0 | .vtu: 0 | .pvtu: 0 | .csv: 0
+  pressure-like arrays: False
+  skin-friction-like arrays: False
+  inspected:
+
+AoA 20: tc1_f4_F2_D_aoa20
+  registry: found
+  case_id: case-b0d080c6-20fd-4ae8-819a-a7c4cee16f5a
+  tar.gz: 0 | .vtu: 0 | .pvtu: 0 | .csv: 0
+  pressure-like arrays: False
+  skin-friction-like arrays: False
+  inspected:
+
+AoA 25: tc1_f4_F2_D_aoa25
+  registry: found
+  case_id: case-2724953f-e6d6-4237-a440-66f5f3a97932
+  tar.gz: 0 | .vtu: 0 | .pvtu: 0 | .csv: 0
+  pressure-like arrays: False
+  skin-friction-like arrays: False
+  inspected:
+
+AoA 30: tc1_f4_F2_D_aoa30
+  registry: found
+  case_id: case-1d5426ff-9cfe-4518-95e3-5e5d38f8bd69
+  tar.gz: 0 | .vtu: 0 | .pvtu: 0 | .csv: 0
+  pressure-like arrays: False
+  skin-friction-like arrays: False
+  inspected:
+
+AoA 35: tc1_f4_F2_D_aoa35_20k
+  registry: found
+  case_id: case-6c7bb442-366c-4f17-a768-46fb30fcea66
+  tar.gz: 0 | .vtu: 0 | .pvtu: 0 | .csv: 0
+  pressure-like arrays: False
+  skin-friction-like arrays: False
+  inspected:
